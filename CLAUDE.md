@@ -116,8 +116,11 @@ Tutorial course + site done and live; repo is **public** (no LICENSE yet).
 2026-12-02 evening: 20 s LinkedIn trailer (`tutorials/trailer/hf/`, HyperFrames; assets and
 renders gitignored, local only) and fixes from an outside tester (+ New leak, drag/drop,
 Esc on Settings, fresh-clone tsc, home-folder rule for new docs). 63 unit + 31 e2e green.
-Open items: publish 0.1.0 as an early-access GitHub release (the trailer promises a free
-download; installers only in local `release/`); LICENSE; the tester's unreproduced
+v0.1.0 is published as an early-access GitHub pre-release (unsigned installers for mac
+arm64/x64, win x64, linux x86_64). Next release: bump `version`, `npm run dist` with
+`CSC_IDENTITY_AUTO_DISCOVERY=false` (`--mac --win nsis --x64 --linux AppImage --x64`), then
+`gh release create vX.Y.Z --prerelease --target <full sha> <files>` (short SHAs are rejected).
+Open items: LICENSE; the tester's unreproduced
 "reading 'replace'" toast (main now logs failing IPC calls with stacks); GitHub device-flow
 sign-in (needs an OAuth App client ID); Linux .deb (needs `homepage` in package.json);
 launch-testing Windows/Linux builds; running the CI workflow once.

@@ -31,8 +31,10 @@
 **Where we left off:** tester's "Cannot read properties of null (reading 'replace')" toast
 was not reproduced; if it shows again, the main-process console now names the failing call.
 **Open / TODO:**
-- The trailer says "Free download", but the repo has **no GitHub release** yet; the 0.1.0
-  installers exist only in `release/`. Publish an early-access pre-release before posting.
+- ~~Publish a release~~ Done: **v0.1.0 early-access pre-release** is live at
+  https://github.com/kenneth705/GitScribe/releases/tag/v0.1.0 (installers rebuilt from
+  318b6f5: mac arm64/x64 dmg, win x64 exe, linux x86_64 AppImage; unsigned, notes explain
+  the first-launch prompts). Mac build launch-checked; Windows/Linux not launch-tested.
 - Still no LICENSE.
 - Playwright `dragTo` to an off-screen binder target drags the wrong row (test artifact);
   keep source and target on screen in tests.
