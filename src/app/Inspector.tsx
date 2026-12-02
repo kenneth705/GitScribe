@@ -4,7 +4,7 @@ import { useStore } from './store';
 import { DOC_TYPES, docType, type FieldDef } from '../../core/doctypes';
 import { toDisplaySrc } from './paths';
 import { countWords } from '../../core/doc';
-import { diffWords } from 'diff';
+import { diffWordsWithSpace } from 'diff';
 import { useLinkIndex } from './useProjectDocs';
 import { useComments, replyTo, setResolved, deleteComment, revealComment, addCommentFromSelection } from './comments';
 import { openWikiTarget } from './wikiLinks';
@@ -367,7 +367,7 @@ function VersionPreview({ entry, oldBody, currentBody, onRestore, onClose }: { e
   const [mode, setMode] = useState<'changes' | 'text'>('changes');
   const oldText = useMemo(() => readable(oldBody), [oldBody]);
   const curText = useMemo(() => readable(currentBody), [currentBody]);
-  const parts = useMemo(() => (mode === 'changes' ? diffWords(oldText, curText) : []), [mode, oldText, curText]);
+  const parts = useMemo(() => (mode === 'changes' ? diffWordsWithSpace(oldText, curText) : []), [mode, oldText, curText]);
   const same = oldBody === currentBody;
   return (
     <div>
@@ -396,7 +396,11 @@ function VersionPreview({ entry, oldBody, currentBody, onRestore, onClose }: { e
         ) : same ? (
           <i className="hint">Identical to the current text.</i>
         ) : (
-          parts.map((p, i) => (p.added ? <ins key={i}>{p.value}</ins> : p.removed ? <del key={i}>{p.value}</del> : <span key={i}>{p.value}</span>))
+          parts.map((p, i) => {
+            const previous = parts[i - 1];
+            const separator = previous?.removed && p.added && !/\s$/.test(previous.value) && !/^\s/.test(p.value) ? ' ' : '';
+            return <span key={i}>{separator}{p.added ? <ins>{p.value}</ins> : p.removed ? <del>{p.value}</del> : p.value}</span>;
+          })
         )}
       </div>
       <div style={{ display: 'flex', gap: 6, marginTop: 6 }}>

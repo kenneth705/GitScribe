@@ -16,7 +16,7 @@ beforeAll(async () => {
   await createProject(root, 'Lanternfall');
   fs.writeFileSync(path.join(root, 'assets', 'mira.png'), png);
   const mira = await createDoc(root, 'Characters', 'character', 'Mira Vale');
-  await saveDoc(root, { ...mira, meta: { ...mira.meta, synopsis: 'A scout.', portrait: '../assets/mira.png', faction: 'Tide Wardens' }, body: 'Mira serves the [[Tide Wardens]].\n\n![Mira](../assets/mira.png)\n\n- **brave**\n- *quiet*' });
+  await saveDoc(root, { ...mira, meta: { ...mira.meta, synopsis: 'A scout.', portrait: '../assets/mira.png', faction: 'Tide Wardens', relationships: ['Tide Wardens: ally', 'Unknown Wanderer: rival'] }, body: 'Mira serves the [[Tide Wardens]].\n\n![Mira](../assets/mira.png)\n\n- **brave**\n- *quiet*' });
   const w = await createDoc(root, 'World/Factions', 'faction', 'Tide Wardens');
   await saveDoc(root, { ...w, body: 'Keepers of the sea walls.' });
   const d = await createDoc(root, 'Dialogue', 'dialogue', 'Meeting Mira');
@@ -57,6 +57,7 @@ describe('compile', () => {
     expect(mira).toContain('<a href="tide-wardens.html">Tide Wardens</a>');
     expect(mira).toContain('src="../assets/mira.png"');
     expect(mira).toContain('<dt>Faction</dt>');
+    expect(mira).toContain('<dt>Relationships</dt><dd><a href="tide-wardens.html">Tide Wardens</a>: ally, Unknown Wanderer: rival</dd>');
     expect(byPath['pages/tide-wardens.html']).toContain('Mentioned in');
     expect(byPath['index.html']).toContain('href="pages/mira-vale.html"');
     expect(byPath['search-index.js']).toContain('"t":"Mira Vale"');

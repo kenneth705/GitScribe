@@ -6,7 +6,7 @@ import { execFileSync } from 'node:child_process';
 import { parseDoc, serializeDoc, slugify, countWords } from '../core/doc';
 import { createProject, readBinder, createDoc, readDoc, saveDoc, moveNode, renameNode, trashNode, createFolder, listDocs } from '../core/project';
 import { importImage, resolveFromDoc } from '../core/images';
-import { mergeFolderOrder, commitAll, mergeFetched, fileHistory, snapshot, readFileAt } from '../core/git';
+import { mergeFolderOrder, commitAll, mergeFetched, fileHistory, snapshot, readFileAt, friendlyError } from '../core/git';
 
 const author = { name: 'Test Writer', email: 'writer@example.com' };
 let root: string;
@@ -109,6 +109,26 @@ describe('git', () => {
     const hist = await fileHistory(root, d.path);
     expect(hist[0].snapshot).toBe(true);
     expect(await readFileAt(root, hist[0].oid, d.path)).toContain('New body');
+  });
+
+  it('shows unchanged document snapshots only in that document history', async () => {
+    const mira = await createDoc(root, 'Characters', 'character', 'Mira');
+    const other = await createDoc(root, 'Characters', 'character', 'Other');
+    await commitAll(root, author);
+    const oid = await snapshot(root, author, mira.path, 'Before revision');
+    expect((await fileHistory(root, mira.path)).filter((entry) => entry.oid === oid)).toEqual([
+      expect.objectContaining({ oid, snapshot: true, message: 'Snapshot: Before revision — Mira' }),
+    ]);
+    expect((await fileHistory(root, other.path)).some((entry) => entry.oid === oid)).toBe(false);
+    expect(await readFileAt(root, oid, mira.path)).toBeTruthy();
+  });
+
+  it('classifies nested dual-stack connection failures as offline', () => {
+    const error = new AggregateError([
+      Object.assign(new Error('connect failed'), { code: 'ECONNREFUSED' }),
+      Object.assign(new Error('host unreachable'), { code: 'EHOSTUNREACH' }),
+    ]);
+    expect(friendlyError(error)).toMatch(/offline/i);
   });
 
   it('keeps both versions when two writers edit the same doc', async () => {
