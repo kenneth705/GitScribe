@@ -2,7 +2,7 @@
 window.COURSE = {
  "name": "GitScribe Essentials",
  "pitch": "Learn GitScribe, the Scrivener-style writing studio for game writers, from your first project to syncing with your team: one overview and short, focused lessons you can watch in any order.",
- "generated": "2026-12-02T08:06:38.562Z",
+ "generated": "2026-12-02T13:54:41.028Z",
  "lessons": [
   {
    "id": "00-overview",
@@ -20,22 +20,22 @@ window.COURSE = {
     {
      "keys": "Meta+k",
      "does": "Search the project",
-     "t": 283.113
+     "t": 283.082
     },
     {
      "keys": "Meta+s",
      "does": "Save now",
-     "t": 178.803
+     "t": 178.787
     },
     {
      "keys": "Meta+Shift+f",
      "does": "Focus mode (Esc to leave)",
-     "t": 183.158
+     "t": 183.139
     },
     {
      "keys": "Alt+Meta+m",
      "does": "Comment on the selected text",
-     "t": 573.88
+     "t": 573.928
     },
     {
      "keys": "Meta+click",
@@ -50,70 +50,70 @@ window.COURSE = {
     "11-dialogue",
     "15-sync"
    ],
-   "duration": 747.839,
+   "duration": 747.85,
    "chapters": [
     {
      "t": 5.54,
      "title": "Getting started"
     },
     {
-     "t": 85.939,
+     "t": 85.933,
      "title": "The binder and document types"
     },
     {
-     "t": 141.683,
+     "t": 141.671,
      "title": "Writing in the editor"
     },
     {
-     "t": 194.956,
+     "t": 194.937,
      "title": "The inspector"
     },
     {
-     "t": 241.386,
+     "t": 241.36,
      "title": "Corkboard, outliner and Scrivenings"
     },
     {
-     "t": 282.546,
+     "t": 282.517,
      "title": "Search and collections"
     },
     {
-     "t": 320.267,
+     "t": 320.239,
      "title": "Snapshots and history"
     },
     {
-     "t": 353.556,
+     "t": 353.607,
      "title": "Wiki links"
     },
     {
-     "t": 393.444,
+     "t": 393.496,
      "title": "Boards"
     },
     {
-     "t": 443.139,
+     "t": 443.189,
      "title": "Pins and mood boards"
     },
     {
-     "t": 474.588,
+     "t": 474.638,
      "title": "Dialogue"
     },
     {
-     "t": 526.081,
+     "t": 526.134,
      "title": "String tables"
     },
     {
-     "t": 561.496,
+     "t": 561.546,
      "title": "Comments, review and problems"
     },
     {
-     "t": 603.931,
+     "t": 603.941,
      "title": "Compile"
     },
     {
-     "t": 635.324,
+     "t": 635.335,
      "title": "GitHub sync"
     },
     {
-     "t": 706.533,
+     "t": 706.542,
      "title": "Using this course"
     }
    ],
@@ -124,387 +124,387 @@ window.COURSE = {
      "text": "GitScribe is a writing studio for game writers. Your whole story bible and every script live in one project, as plain files that are safely versioned and easy to share with your team."
     },
     {
-     "t": 18.367,
+     "t": 18.366,
      "chapter": "Getting started",
      "text": "Throughout this course we'll work in Lanternfall, a dark fantasy game where a cartographer named Mira maps a drowned city to find her missing brother."
     },
     {
-     "t": 29.124,
+     "t": 29.122,
      "chapter": "Getting started",
      "text": "Under the hood, every document is a Markdown file with a few lines of details at the top. Any text editor can open it, and it will still be readable long after this game ships."
     },
     {
-     "t": 41.695,
+     "t": 41.693,
      "chapter": "Getting started",
      "text": "The first time you open GitScribe, you land on the welcome screen. From here you create a new project, download one from GitHub, or open a folder you already have."
     },
     {
-     "t": 53.388,
+     "t": 53.385,
      "chapter": "Getting started",
      "text": "Recent projects are listed on the right. Click Lanternfall to jump back in."
     },
     {
-     "t": 59.257,
+     "t": 59.253,
      "chapter": "Getting started",
      "text": "The workspace has three columns: the binder on the left, the editor in the middle, and the inspector on the right. The status bar counts your words and confirms that everything is saved."
     },
     {
-     "t": 72.084,
+     "t": 72.08,
      "chapter": "Getting started",
      "text": "Dark is the default. The sun button switches to a light theme, and GitScribe remembers your choice."
     },
     {
-     "t": 79.976,
+     "t": 79.971,
      "chapter": "Getting started",
      "text": "Lesson one walks through setting up a project and the workspace in detail."
     },
     {
-     "t": 85.939,
+     "t": 85.933,
      "chapter": "The binder and document types",
      "text": "The binder is your table of contents, and every folder in it is a real folder on disk. Characters, World, Dialogue, Quests: the structure a game team expects is already there."
     },
     {
-     "t": 100.34,
+     "t": 100.333,
      "chapter": "The binder and document types",
      "text": "Select a folder and click New. GitScribe knows over twenty game document types, from scenes and characters to quests, factions, barks and string tables."
     },
     {
-     "t": 112.562,
+     "t": 112.553,
      "chapter": "The binder and document types",
      "text": "Pick Character, and you get a character sheet with the right fields and a starter outline. Type a name, and the file is named for you."
     },
     {
-     "t": 121.841,
+     "t": 121.831,
      "chapter": "The binder and document types",
      "text": "Fill in fields like the role, speaker ID and relationships, and the boards and the dialogue checks pick them up on their own."
     },
     {
-     "t": 130.839,
+     "t": 130.828,
      "chapter": "The binder and document types",
      "text": "Right-click any document for rename, split view and the trash. Lesson two covers the binder, drag and drop, and every document type."
     },
     {
-     "t": 141.683,
+     "t": 141.671,
      "chapter": "Writing in the editor",
      "text": "Click a scene to open it. This is The Flooded Stair, Mira's first night in the drowned quarter."
     },
     {
-     "t": 149.121,
+     "t": 149.108,
      "chapter": "Writing in the editor",
      "text": "The toolbar handles headings, bold, lists, quotes and images, and the usual Markdown shortcuts work as you type."
     },
     {
-     "t": 158.487,
+     "t": 158.472,
      "chapter": "Writing in the editor",
      "text": "Writing is just typing. Let's add a line at the end of the scene."
     },
     {
-     "t": 164.274,
+     "t": 164.259,
      "chapter": "Writing in the editor",
      "text": "Paste or drop an image, and GitScribe copies it into the project's assets folder, so the picture travels with the project wherever it goes."
     },
     {
-     "t": 174.238,
+     "t": 174.222,
      "chapter": "Writing in the editor",
      "text": "There's no save button. GitScribe saves as you type, and command S saves right away if you like the habit."
     },
     {
-     "t": 182.721,
+     "t": 182.703,
      "chapter": "Writing in the editor",
      "text": "Press shift command F for focus mode when you only want the page, and escape to bring everything back. Lesson three covers the editor, images and split view."
     },
     {
-     "t": 194.956,
+     "t": 194.937,
      "chapter": "The inspector",
      "text": "The inspector shows everything about the open document. Details holds the synopsis, status and label that feed the corkboard and the review board."
     },
     {
-     "t": 205.709,
+     "t": 205.689,
      "chapter": "The inspector",
      "text": "Below them are fields for this document type. A scene records its point of view character, its location and who appears in it."
     },
     {
-     "t": 215.247,
+     "t": 215.226,
      "chapter": "The inspector",
      "text": "This scene also has a word target, and the badge above the text tracks your progress toward it."
     },
     {
-     "t": 222.086,
+     "t": 222.063,
      "chapter": "The inspector",
      "text": "The tabs along the top hold links, comments, notes and history. Lesson four goes deeper into the inspector."
     },
     {
-     "t": 231.08,
+     "t": 231.056,
      "chapter": "The inspector",
      "text": "Notes is a scratchpad saved with the document, for research and reminders. It stays out of the text, so it never ends up in a compiled script."
     },
     {
-     "t": 241.386,
+     "t": 241.36,
      "chapter": "Corkboard, outliner and Scrivenings",
      "text": "Select a folder, and it opens as a corkboard: one index card per document, showing its synopsis."
     },
     {
-     "t": 249.534,
+     "t": 249.507,
      "chapter": "Corkboard, outliner and Scrivenings",
      "text": "The coloured stripe on each card is its label, so main story and side content stand out at a glance."
     },
     {
-     "t": 257.423,
+     "t": 257.395,
      "chapter": "Corkboard, outliner and Scrivenings",
      "text": "Drag a card to reorder your scenes, and the binder follows."
     },
     {
-     "t": 262.701,
+     "t": 262.672,
      "chapter": "Corkboard, outliner and Scrivenings",
      "text": "The outliner shows the same folder as a table you can sort by title, type, status or label."
     },
     {
-     "t": 270.394,
+     "t": 270.365,
      "chapter": "Corkboard, outliner and Scrivenings",
      "text": "And Scrivenings stitches every scene into one continuous page, so you can read Act One straight through and edit as you go. Lesson five covers all three views."
     },
     {
-     "t": 282.546,
+     "t": 282.517,
      "chapter": "Search and collections",
      "text": "Press ⌘K to search the whole project. It looks through titles, synopses, tags, notes and the text itself, and results update as you type."
     },
     {
-     "t": 294.32,
+     "t": 294.29,
      "chapter": "Search and collections",
      "text": "Filters narrow it down. type:quest lists every quest in the project."
     },
     {
-     "t": 301.32,
+     "t": 301.29,
      "chapter": "Search and collections",
      "text": "Save any search as a collection, and it waits under the binder, always up to date. Lesson six covers the full search syntax."
     },
     {
-     "t": 311.275,
+     "t": 311.246,
      "chapter": "Search and collections",
      "text": "Lanternfall already has a few, like Act One drafts. Click one, and its search runs again with the latest results."
     },
     {
-     "t": 320.267,
+     "t": 320.239,
      "chapter": "Snapshots and history",
      "text": "Everything you write is committed to git in the background, so nothing is ever really lost. Before a big rewrite, take a snapshot."
     },
     {
-     "t": 332.007,
+     "t": 332.054,
      "chapter": "Snapshots and history",
      "text": "History lists the saved versions, including your teammate's snapshots. Click one to see exactly what changed since then, word by word."
     },
     {
-     "t": 342.629,
+     "t": 342.682,
      "chapter": "Snapshots and history",
      "text": "Bringing an old version back is a single button, and GitScribe snapshots your current text first. Lesson seven walks through restoring, step by step."
     },
     {
-     "t": 353.556,
+     "t": 353.607,
      "chapter": "Wiki links",
      "text": "Type two square brackets to link to any document in the project. Pick a title from the list, and it becomes a link."
     },
     {
-     "t": 361.874,
+     "t": 361.925,
      "chapter": "Wiki links",
      "text": "Command click a link to open that document. Links to documents that don't exist yet turn red, so you can see the gaps in your story bible."
     },
     {
-     "t": 371.331,
+     "t": 371.381,
      "chapter": "Wiki links",
      "text": "The links tab shows every document that mentions Oren, and why: a link in the text, a relationship, or a field like faction."
     },
     {
-     "t": 381.382,
+     "t": 381.433,
      "chapter": "Wiki links",
      "text": "Here's a red one. In Ledger of the Drowned, Oren mentions The Sunken Archive, but nobody has written it yet. Lesson eight covers links and relationships."
     },
     {
-     "t": 393.444,
+     "t": 393.496,
      "chapter": "Boards",
      "text": "Boards read the whole project and draw it for you. The relationships board maps who is who, straight from the relationship fields on each character."
     },
     {
-     "t": 403.405,
+     "t": 403.455,
      "chapter": "Boards",
      "text": "The labels on the lines, like mentor or brother, come from those fields. Change a relationship on the character sheet, and the board redraws."
     },
     {
-     "t": 413.97,
+     "t": 414.019,
      "chapter": "Boards",
      "text": "Quest flow lays out the quests by their prerequisites, so your quest designer can see what unlocks what."
     },
     {
-     "t": 421.402,
+     "t": 421.451,
      "chapter": "Boards",
      "text": "The world timeline puts every event in your history in in-world order, so the backstory stays consistent from scene to scene."
     },
     {
-     "t": 430.485,
+     "t": 430.535,
      "chapter": "Boards",
      "text": "And the codex gathers every place, faction, item and piece of lore into one illustrated reference. Lesson nine tours every board, including story beats."
     },
     {
-     "t": 443.139,
+     "t": 443.189,
      "chapter": "Pins and mood boards",
      "text": "Environmental stories get an image you can pin clues on. Here's the Greywater Inn, a tavern that flooded in the middle of supper."
     },
     {
-     "t": 452.504,
+     "t": 452.554,
      "chapter": "Pins and mood boards",
      "text": "Click the image to drop a pin, and describe what the player should notice."
     },
     {
-     "t": 457.867,
+     "t": 457.916,
      "chapter": "Pins and mood boards",
      "text": "Every pin's note is listed under the image, so your level designer knows exactly what goes where."
     },
     {
-     "t": 465.135,
+     "t": 465.183,
      "chapter": "Pins and mood boards",
      "text": "Mood boards turn a document's images into a grid that sets the tone for the team. Lesson ten covers pins and mood boards."
     },
     {
-     "t": 474.588,
+     "t": 474.638,
      "chapter": "Dialogue",
      "text": "Dialogue scripts get their own editor. Each node starts with a heading, each line starts with its speaker, and choices are list items that jump to other nodes."
     },
     {
-     "t": 486.195,
+     "t": 486.247,
      "chapter": "Dialogue",
      "text": "Mistakes are flagged as you type. Jump to a node that doesn't exist, and the problem shows up straight away. Undo, and it's gone."
     },
     {
-     "t": 495.818,
+     "t": 495.87,
      "chapter": "Dialogue",
      "text": "The graph view shows how the conversation branches."
     },
     {
-     "t": 500.114,
+     "t": 500.167,
      "chapter": "Dialogue",
      "text": "Play test runs the scene the way the game would, with choices and variables."
     },
     {
-     "t": 506.077,
+     "t": 506.131,
      "chapter": "Dialogue",
      "text": "Starting variables let you test every branch. Set knows lantern to true and restart, and the locked question about the lantern opens up."
     },
     {
-     "t": 516.457,
+     "t": 516.51,
      "chapter": "Dialogue",
      "text": "When it's ready, export it to Yarn Spinner, Ink or JSON for your engine. Lesson eleven goes deeper into dialogue."
     },
     {
-     "t": 526.081,
+     "t": 526.134,
      "chapter": "String tables",
      "text": "String tables hold the text the player actually sees: menu labels, item names and barks, each with an ID your engine can look up."
     },
     {
-     "t": 536.92,
+     "t": 536.973,
      "chapter": "String tables",
      "text": "Each string can have a character limit. Anything that runs long turns red, long before it breaks your interface."
     },
     {
-     "t": 545.15,
+     "t": 545.202,
      "chapter": "String tables",
      "text": "You edit right in the grid. Add a string, and it gets the next free ID, ready for its text."
     },
     {
-     "t": 552.5,
+     "t": 552.551,
      "chapter": "String tables",
      "text": "Export to CSV for your localisation team, or JSON for the game. Lesson twelve covers string tables."
     },
     {
-     "t": 561.496,
+     "t": 561.546,
      "chapter": "Comments, review and problems",
      "text": "Back in The Flooded Stair, your teammates have left comments. Open the comments tab and click one to jump to the words it's about."
     },
     {
-     "t": 570.487,
+     "t": 570.536,
      "chapter": "Comments, review and problems",
      "text": "To add your own, select some words and press ⌥⌘M."
     },
     {
-     "t": 576.907,
+     "t": 576.913,
      "chapter": "Comments, review and problems",
      "text": "Teammates reply right in the thread, and once it's handled, anyone can resolve it."
     },
     {
-     "t": 582.952,
+     "t": 582.958,
      "chapter": "Comments, review and problems",
      "text": "The review board sorts every document by status. Drag a card from Draft to In Review to pass it on."
     },
     {
-     "t": 591.181,
+     "t": 591.19,
      "chapter": "Comments, review and problems",
      "text": "And the problems board collects everything that still needs fixing: broken links, strings over their limit and open comments. Lesson thirteen covers the whole review workflow."
     },
     {
-     "t": 603.931,
+     "t": 603.941,
      "chapter": "Compile",
      "text": "When it's time to share, Compile turns your project into a PDF, a Word document, a web page, a browsable lore wiki, or data files for the game."
     },
     {
-     "t": 615.281,
+     "t": 615.291,
      "chapter": "Compile",
      "text": "Choose a format and the folders to include, then compile. Lesson fourteen walks through every format."
     },
     {
-     "t": 623.258,
+     "t": 623.268,
      "chapter": "Compile",
      "text": "The lore wiki is a small website the whole team can browse, built from the same documents you write in. Compile it again after big changes, and everyone sees the latest lore."
     },
     {
-     "t": 635.324,
+     "t": 635.335,
      "chapter": "GitHub sync",
      "text": "Your project is a git repository. GitScribe commits your work every few minutes, and whenever you switch to another app."
     },
     {
-     "t": 643.978,
+     "t": 643.988,
      "chapter": "GitHub sync",
      "text": "Every commit, whether automatic, a snapshot or a sync, shows up in the history tab, so you can always see who changed what, and when."
     },
     {
-     "t": 654.823,
+     "t": 654.832,
      "chapter": "GitHub sync",
      "text": "Right now Lanternfall only lives on this computer. The status bar says it isn't connected, and the button at the top reads Connect GitHub."
     },
     {
-     "t": 665.387,
+     "t": 665.395,
      "chapter": "GitHub sync",
      "text": "To share it with your team, open Settings. Enter your name, paste a GitHub access token, and give this project its repository address."
     },
     {
-     "t": 675.772,
+     "t": 675.78,
      "chapter": "GitHub sync",
      "text": "Once it's connected, that button becomes Sync. One click pulls in your teammates' work and pushes yours."
     },
     {
-     "t": 683.833,
+     "t": 683.841,
      "chapter": "GitHub sync",
      "text": "If you both edited the same scene, nothing is lost: their version is saved right alongside yours, marked with a warning sign in the binder, so you can merge the two by hand."
     },
     {
-     "t": 695.691,
+     "t": 695.699,
      "chapter": "GitHub sync",
      "text": "You never need to type a git command or untangle a conflict marker. Lesson fifteen sets up sync step by step, with a real repository."
     },
     {
-     "t": 706.533,
+     "t": 706.542,
      "chapter": "Using this course",
      "text": "That's GitScribe in one sitting. Each lesson that follows takes one of these areas and goes deeper, in about five minutes."
     },
     {
-     "t": 715.613,
+     "t": 715.624,
      "chapter": "Using this course",
      "text": "Every lesson uses this same Lanternfall project, so the characters, quests and scripts you saw today will feel familiar as you go."
     },
     {
-     "t": 725.663,
+     "t": 725.675,
      "chapter": "Using this course",
      "text": "The companion site has every video with chapters, a searchable transcript, key takeaways and a shortcut reference. Keep it open next to the app while you write."
     },
     {
-     "t": 736.93,
+     "t": 736.942,
      "chapter": "Using this course",
      "text": "Next up: getting started, where you'll set up a project of your own."
     }
@@ -531,1073 +531,1073 @@ window.COURSE = {
      "text": "with your team."
     },
     {
-     "s": 18.454,
-     "e": 23.3,
+     "s": 18.453,
+     "e": 23.299,
      "text": "Throughout this course we'll work in Lanternfall, a dark fantasy game"
     },
     {
-     "s": 23.237,
-     "e": 27.3,
+     "s": 23.236,
+     "e": 27.299,
      "text": "where a cartographer named Mira maps a drowned city to find"
     },
     {
-     "s": 27.237,
-     "e": 28.517,
+     "s": 27.236,
+     "e": 28.516,
      "text": "her missing brother."
     },
     {
-     "s": 29.211,
-     "e": 33.274,
+     "s": 29.209,
+     "e": 33.272,
      "text": "Under the hood, every document is a Markdown file with a"
     },
     {
-     "s": 33.211,
-     "e": 35.361,
+     "s": 33.209,
+     "e": 35.359,
      "text": "few lines of details at the top."
     },
     {
-     "s": 35.559,
-     "e": 38.578,
+     "s": 35.557,
+     "e": 38.576,
      "text": "Any text editor can open it, and it will still be"
     },
     {
-     "s": 38.559,
-     "e": 41.1,
+     "s": 38.557,
+     "e": 41.098,
      "text": "readable long after this game ships."
     },
     {
-     "s": 41.844,
-     "e": 45.149,
+     "s": 41.842,
+     "e": 45.147,
      "text": "The first time you open GitScribe, you land on the welcome"
     },
     {
-     "s": 45.086,
-     "e": 46.106,
+     "s": 45.084,
+     "e": 46.104,
      "text": "screen."
     },
     {
-     "s": 46.043,
-     "e": 50.367,
+     "s": 46.041,
+     "e": 50.365,
      "text": "From here you create a new project, download one from GitHub,"
     },
     {
-     "s": 50.391,
-     "e": 52.802,
+     "s": 50.389,
+     "e": 52.8,
      "text": "or open a folder you already have."
     },
     {
-     "s": 53.475,
-     "e": 56.016,
+     "s": 53.472,
+     "e": 56.013,
      "text": "Recent projects are listed on the right."
     },
     {
-     "s": 56.171,
-     "e": 58.668,
+     "s": 56.168,
+     "e": 58.665,
      "text": "Click Lanternfall to jump back in."
     },
     {
-     "s": 59.344,
-     "e": 63.668,
+     "s": 59.34,
+     "e": 63.664,
      "text": "The workspace has three columns: the binder on the left, the"
     },
     {
-     "s": 63.605,
-     "e": 66.842,
+     "s": 63.601,
+     "e": 66.838,
      "text": "editor in the middle, and the inspector on the right."
     },
     {
-     "s": 66.996,
-     "e": 70.711,
+     "s": 66.992,
+     "e": 70.707,
      "text": "The status bar counts your words and confirms that everything is"
     },
     {
-     "s": 70.648,
-     "e": 71.494,
+     "s": 70.644,
+     "e": 71.49,
      "text": "saved."
     },
     {
-     "s": 72.258,
-     "e": 74.191,
+     "s": 72.254,
+     "e": 74.187,
      "text": "Dark is the default."
     },
     {
-     "s": 74.345,
-     "e": 78.408,
+     "s": 74.341,
+     "e": 78.404,
      "text": "The sun button switches to a light theme, and GitScribe remembers"
     },
     {
-     "s": 78.345,
-     "e": 79.364,
+     "s": 78.341,
+     "e": 79.36,
      "text": "your choice."
     },
     {
-     "s": 80.15,
-     "e": 84.213,
+     "s": 80.145,
+     "e": 84.208,
      "text": "Lesson one walks through setting up a project and the workspace"
     },
     {
-     "s": 84.106,
-     "e": 85.256,
+     "s": 84.101,
+     "e": 85.251,
      "text": "in detail."
     },
     {
-     "s": 86.026,
-     "e": 89.915,
+     "s": 86.02,
+     "e": 89.909,
      "text": "The binder is your table of contents, and every folder in"
     },
     {
-     "s": 89.852,
-     "e": 92.219,
+     "s": 89.846,
+     "e": 92.213,
      "text": "it is a real folder on disk."
     },
     {
-     "s": 92.374,
-     "e": 98.611,
+     "s": 92.368,
+     "e": 98.605,
      "text": "Characters, World, Dialogue, Quests: the structure a game team expects is"
     },
     {
-     "s": 98.548,
-     "e": 99.741,
+     "s": 98.542,
+     "e": 99.735,
      "text": "already there."
     },
     {
-     "s": 100.514,
-     "e": 103.273,
+     "s": 100.507,
+     "e": 103.266,
      "text": "Select a folder and click New."
     },
     {
-     "s": 103.21,
-     "e": 108.055,
+     "s": 103.203,
+     "e": 108.048,
      "text": "GitScribe knows over twenty game document types, from scenes and characters"
     },
     {
-     "s": 107.992,
-     "e": 111.968,
+     "s": 107.985,
+     "e": 111.961,
      "text": "to quests, factions, barks and string tables."
     },
     {
-     "s": 112.649,
-     "e": 116.016,
+     "s": 112.64,
+     "e": 116.007,
      "text": "Pick Character, and you get a character sheet with the right"
     },
     {
-     "s": 115.953,
-     "e": 118.016,
+     "s": 115.944,
+     "e": 118.007,
      "text": "fields and a starter outline."
     },
     {
-     "s": 118.127,
-     "e": 121.147,
+     "s": 118.118,
+     "e": 121.138,
      "text": "Type a name, and the file is named for you."
     },
     {
-     "s": 122.015,
-     "e": 126.861,
+     "s": 122.005,
+     "e": 126.851,
      "text": "Fill in fields like the role, speaker ID and relationships, and"
     },
     {
-     "s": 126.798,
-     "e": 129.469,
+     "s": 126.788,
+     "e": 129.459,
      "text": "the boards and the dialogue checks pick them up on their"
     },
     {
-     "s": 129.406,
-     "e": 130.165,
+     "s": 129.396,
+     "e": 130.155,
      "text": "own."
     },
     {
-     "s": 131.013,
-     "e": 135.772,
+     "s": 131.002,
+     "e": 135.761,
      "text": "Right-click any document for rename, split view and the trash."
     },
     {
-     "s": 135.969,
-     "e": 140.38,
+     "s": 135.958,
+     "e": 140.369,
      "text": "Lesson two covers the binder, drag and drop, and every document"
     },
     {
-     "s": 140.317,
-     "e": 141.076,
+     "s": 140.306,
+     "e": 141.065,
      "text": "type."
     },
     {
-     "s": 141.77,
-     "e": 143.79,
+     "s": 141.758,
+     "e": 143.778,
      "text": "Click a scene to open it."
     },
     {
-     "s": 144.031,
-     "e": 147.833,
+     "s": 144.019,
+     "e": 147.821,
      "text": "This is The Flooded Stair, Mira's first night in the drowned"
     },
     {
-     "s": 147.9,
-     "e": 148.529,
+     "s": 147.888,
+     "e": 148.517,
      "text": "quarter."
     },
     {
-     "s": 149.27,
-     "e": 154.836,
+     "s": 149.257,
+     "e": 154.823,
      "text": "The toolbar handles headings, bold, lists, quotes and images, and the"
     },
     {
-     "s": 154.773,
-     "e": 157.793,
+     "s": 154.76,
+     "e": 157.78,
      "text": "usual Markdown shortcuts work as you type."
     },
     {
-     "s": 158.748,
-     "e": 160.985,
+     "s": 158.733,
+     "e": 160.97,
      "text": "Writing is just typing."
     },
     {
-     "s": 161.183,
-     "e": 163.68,
+     "s": 161.168,
+     "e": 163.665,
      "text": "Let's add a line at the end of the scene."
     },
     {
-     "s": 164.361,
-     "e": 168.25,
+     "s": 164.346,
+     "e": 168.235,
      "text": "Paste or drop an image, and GitScribe copies it into the"
     },
     {
-     "s": 168.187,
-     "e": 172.598,
+     "s": 168.172,
+     "e": 172.583,
      "text": "project's assets folder, so the picture travels with the project wherever"
     },
     {
-     "s": 172.535,
-     "e": 173.554,
+     "s": 172.52,
+     "e": 173.539,
      "text": "it goes."
     },
     {
-     "s": 174.412,
-     "e": 176.258,
+     "s": 174.396,
+     "e": 176.242,
      "text": "There's no save button."
     },
     {
-     "s": 176.412,
-     "e": 180.823,
+     "s": 176.396,
+     "e": 180.807,
      "text": "GitScribe saves as you type, and command S saves right away"
     },
     {
-     "s": 180.76,
-     "e": 182.127,
+     "s": 180.744,
+     "e": 182.111,
      "text": "if you like the habit."
     },
     {
-     "s": 182.808,
-     "e": 186.523,
+     "s": 182.79,
+     "e": 186.505,
      "text": "Press shift command F for focus mode when you only want"
     },
     {
-     "s": 186.46,
-     "e": 189.48,
+     "s": 186.442,
+     "e": 189.462,
      "text": "the page, and escape to bring everything back."
     },
     {
-     "s": 190.112,
-     "e": 194.349,
+     "s": 190.094,
+     "e": 194.331,
      "text": "Lesson three covers the editor, images and split view."
     },
     {
-     "s": 195.043,
-     "e": 198.541,
+     "s": 195.024,
+     "e": 198.522,
      "text": "The inspector shows everything about the open document."
     },
     {
-     "s": 198.695,
-     "e": 203.802,
+     "s": 198.676,
+     "e": 203.783,
      "text": "Details holds the synopsis, status and label that feed the corkboard"
     },
     {
-     "s": 203.739,
-     "e": 205.106,
+     "s": 203.72,
+     "e": 205.087,
      "text": "and the review board."
     },
     {
-     "s": 205.796,
-     "e": 208.946,
+     "s": 205.776,
+     "e": 208.926,
      "text": "Below them are fields for this document type."
     },
     {
-     "s": 209.1,
-     "e": 213.424,
+     "s": 209.08,
+     "e": 213.404,
      "text": "A scene records its point of view character, its location and"
     },
     {
-     "s": 213.361,
-     "e": 214.642,
+     "s": 213.341,
+     "e": 214.622,
      "text": "who appears in it."
     },
     {
-     "s": 215.421,
-     "e": 218.875,
+     "s": 215.4,
+     "e": 218.854,
      "text": "This scene also has a word target, and the badge above"
     },
     {
-     "s": 218.812,
-     "e": 221.484,
+     "s": 218.791,
+     "e": 221.463,
      "text": "the text tracks your progress toward it."
     },
     {
-     "s": 222.173,
-     "e": 227.41,
+     "s": 222.15,
+     "e": 227.387,
      "text": "The tabs along the top hold links, comments, notes and history."
     },
     {
-     "s": 227.738,
-     "e": 230.497,
+     "s": 227.715,
+     "e": 230.474,
      "text": "Lesson four goes deeper into the inspector."
     },
     {
-     "s": 231.341,
-     "e": 235.317,
+     "s": 231.317,
+     "e": 235.293,
      "text": "Notes is a scratchpad saved with the document, for research and"
     },
     {
-     "s": 235.254,
-     "e": 236.534,
+     "s": 235.23,
+     "e": 236.51,
      "text": "reminders."
     },
     {
-     "s": 236.471,
-     "e": 239.317,
+     "s": 236.447,
+     "e": 239.293,
      "text": "It stays out of the text, so it never ends up"
     },
     {
-     "s": 239.21,
-     "e": 240.795,
+     "s": 239.186,
+     "e": 240.771,
      "text": "in a compiled script."
     },
     {
-     "s": 241.647,
-     "e": 245.971,
+     "s": 241.621,
+     "e": 245.945,
      "text": "Select a folder, and it opens as a corkboard: one index"
     },
     {
-     "s": 245.908,
-     "e": 248.927,
+     "s": 245.882,
+     "e": 248.901,
      "text": "card per document, showing its synopsis."
     },
     {
-     "s": 249.621,
-     "e": 253.336,
+     "s": 249.594,
+     "e": 253.309,
      "text": "The coloured stripe on each card is its label, so main"
     },
     {
-     "s": 253.273,
-     "e": 256.814,
+     "s": 253.246,
+     "e": 256.787,
      "text": "story and side content stand out at a glance."
     },
     {
-     "s": 257.597,
-     "e": 262.008,
+     "s": 257.569,
+     "e": 261.98,
      "text": "Drag a card to reorder your scenes, and the binder follows."
     },
     {
-     "s": 262.788,
-     "e": 266.155,
+     "s": 262.759,
+     "e": 266.126,
      "text": "The outliner shows the same folder as a table you can"
     },
     {
-     "s": 266.092,
-     "e": 269.808,
+     "s": 266.063,
+     "e": 269.779,
      "text": "sort by title, type, status or label."
     },
     {
-     "s": 270.543,
-     "e": 275.414,
+     "s": 270.514,
+     "e": 275.385,
      "text": "And Scrivenings stitches every scene into one continuous page, so you"
     },
     {
-     "s": 275.351,
-     "e": 279.066,
+     "s": 275.322,
+     "e": 279.037,
      "text": "can read Act One straight through and edit as you go."
     },
     {
-     "s": 279.003,
-     "e": 281.848,
+     "s": 278.974,
+     "e": 281.819,
      "text": "Lesson five covers all three views."
     },
     {
-     "s": 282.633,
-     "e": 285.739,
+     "s": 282.604,
+     "e": 285.71,
      "text": "Press command K to search the whole project."
     },
     {
-     "s": 285.85,
-     "e": 291.653,
+     "s": 285.821,
+     "e": 291.624,
      "text": "It looks through titles, synopses, tags, notes and the text itself,"
     },
     {
-     "s": 291.589,
-     "e": 293.739,
+     "s": 291.56,
+     "e": 293.71,
      "text": "and results update as you type."
     },
     {
-     "s": 294.581,
-     "e": 296.6,
+     "s": 294.551,
+     "e": 296.57,
      "text": "Filters narrow it down."
     },
     {
-     "s": 296.755,
-     "e": 300.731,
+     "s": 296.725,
+     "e": 300.701,
      "text": "Type colon quest lists every quest in the project."
     },
     {
-     "s": 301.581,
-     "e": 304.774,
+     "s": 301.551,
+     "e": 304.744,
      "text": "Save any search as a collection, and it waits under the"
     },
     {
-     "s": 304.711,
-     "e": 306.861,
+     "s": 304.681,
+     "e": 306.831,
      "text": "binder, always up to date."
     },
     {
-     "s": 307.32,
-     "e": 310.687,
+     "s": 307.29,
+     "e": 310.657,
      "text": "Lesson six covers the full search syntax."
     },
     {
-     "s": 311.362,
-     "e": 315.773,
+     "s": 311.333,
+     "e": 315.744,
      "text": "Lanternfall already has a few, like Act One drafts."
     },
     {
-     "s": 315.71,
-     "e": 319.599,
+     "s": 315.681,
+     "e": 319.57,
      "text": "Click one, and its search runs again with the latest results."
     },
     {
-     "s": 320.354,
-     "e": 324.243,
+     "s": 320.326,
+     "e": 324.215,
      "text": "Everything you write is committed to git in the background, so"
     },
     {
-     "s": 324.18,
-     "e": 326.287,
+     "s": 324.152,
+     "e": 326.259,
      "text": "nothing is ever really lost."
     },
     {
-     "s": 326.441,
-     "e": 329.46,
+     "s": 326.413,
+     "e": 329.432,
      "text": "Before a big rewrite, take a snapshot."
     },
     {
-     "s": 332.094,
-     "e": 336.853,
+     "s": 332.141,
+     "e": 336.9,
      "text": "History lists the saved versions, including your teammate's snapshots."
     },
     {
-     "s": 336.79,
-     "e": 340.505,
+     "s": 336.837,
+     "e": 340.552,
      "text": "Click one to see exactly what changed since then, word by"
     },
     {
-     "s": 340.442,
-     "e": 341.2,
+     "s": 340.489,
+     "e": 341.247,
      "text": "word."
     },
     {
-     "s": 342.716,
-     "e": 346.692,
+     "s": 342.769,
+     "e": 346.745,
      "text": "Bringing an old version back is a single button, and GitScribe"
     },
     {
-     "s": 346.629,
-     "e": 349.083,
+     "s": 346.682,
+     "e": 349.136,
      "text": "snapshots your current text first."
     },
     {
-     "s": 349.238,
-     "e": 352.953,
+     "s": 349.291,
+     "e": 353.006,
      "text": "Lesson seven walks through restoring, step by step."
     },
     {
-     "s": 353.643,
-     "e": 357.054,
+     "s": 353.694,
+     "e": 357.105,
      "text": "Type two square brackets to link to any document in the"
     },
     {
-     "s": 356.947,
-     "e": 358.141,
+     "s": 356.998,
+     "e": 358.192,
      "text": "project."
     },
     {
-     "s": 358.078,
-     "e": 361.184,
+     "s": 358.129,
+     "e": 361.235,
      "text": "Pick a title from the list, and it becomes a link."
     },
     {
-     "s": 361.961,
-     "e": 364.894,
+     "s": 362.012,
+     "e": 364.945,
      "text": "Command click a link to open that document."
     },
     {
-     "s": 364.831,
-     "e": 368.633,
+     "s": 364.882,
+     "e": 368.684,
      "text": "Links to documents that don't exist yet turn red, so you"
     },
     {
-     "s": 368.57,
-     "e": 370.72,
+     "s": 368.621,
+     "e": 370.771,
      "text": "can see the gaps in your story bible."
     },
     {
-     "s": 371.418,
-     "e": 376.264,
+     "s": 371.468,
+     "e": 376.314,
      "text": "The links tab shows every document that mentions Oren, and why:"
     },
     {
-     "s": 376.157,
-     "e": 379.829,
+     "s": 376.207,
+     "e": 379.879,
      "text": "a link in the text, a relationship, or a field like"
     },
     {
-     "s": 379.766,
-     "e": 380.785,
+     "s": 379.816,
+     "e": 380.835,
      "text": "faction."
     },
     {
-     "s": 381.469,
-     "e": 382.793,
+     "s": 381.52,
+     "e": 382.844,
      "text": "Here's a red one."
     },
     {
-     "s": 382.947,
-     "e": 387.619,
+     "s": 382.998,
+     "e": 387.67,
      "text": "In Ledger of the Drowned, Oren mentions The Sunken Archive, but"
     },
     {
-     "s": 387.643,
-     "e": 389.097,
+     "s": 387.694,
+     "e": 389.148,
      "text": "nobody has written it yet."
     },
     {
-     "s": 389.556,
-     "e": 392.836,
+     "s": 389.607,
+     "e": 392.887,
      "text": "Lesson eight covers links and relationships."
     },
     {
-     "s": 393.618,
-     "e": 396.985,
+     "s": 393.67,
+     "e": 397.037,
      "text": "Boards read the whole project and draw it for you."
     },
     {
-     "s": 396.879,
-     "e": 401.159,
+     "s": 396.931,
+     "e": 401.211,
      "text": "The relationships board maps who is who, straight from the relationship"
     },
     {
-     "s": 401.096,
-     "e": 402.811,
+     "s": 401.148,
+     "e": 402.863,
      "text": "fields on each character."
     },
     {
-     "s": 403.492,
-     "e": 407.99,
+     "s": 403.542,
+     "e": 408.04,
      "text": "The labels on the lines, like mentor or brother, come from"
     },
     {
-     "s": 407.927,
-     "e": 409.12,
+     "s": 407.977,
+     "e": 409.17,
      "text": "those fields."
     },
     {
-     "s": 409.318,
-     "e": 413.381,
+     "s": 409.368,
+     "e": 413.431,
      "text": "Change a relationship on the character sheet, and the board redraws."
     },
     {
-     "s": 414.057,
-     "e": 417.946,
+     "s": 414.106,
+     "e": 417.995,
      "text": "Quest flow lays out the quests by their prerequisites, so your"
     },
     {
-     "s": 417.883,
-     "e": 420.816,
+     "s": 417.932,
+     "e": 420.865,
      "text": "quest designer can see what unlocks what."
     },
     {
-     "s": 421.489,
-     "e": 425.552,
+     "s": 421.538,
+     "e": 425.601,
      "text": "The world timeline puts every event in your history in in-world"
     },
     {
-     "s": 425.489,
-     "e": 429.813,
+     "s": 425.538,
+     "e": 429.862,
      "text": "order, so the backstory stays consistent from scene to scene."
     },
     {
-     "s": 430.634,
-     "e": 435.418,
+     "s": 430.684,
+     "e": 435.468,
      "text": "And the codex gathers every place, faction, item and piece of"
     },
     {
-     "s": 435.355,
-     "e": 438.2,
+     "s": 435.405,
+     "e": 438.25,
      "text": "lore into one illustrated reference."
     },
     {
-     "s": 438.398,
-     "e": 442.548,
+     "s": 438.448,
+     "e": 442.598,
      "text": "Lesson nine tours every board, including story beats."
     },
     {
-     "s": 443.226,
-     "e": 447.289,
+     "s": 443.276,
+     "e": 447.339,
      "text": "Environmental stories get an image you can pin clues on."
     },
     {
-     "s": 447.269,
-     "e": 451.028,
+     "s": 447.319,
+     "e": 451.078,
      "text": "Here's the Greywater Inn, a tavern that flooded in the middle"
     },
     {
-     "s": 450.965,
-     "e": 451.811,
+     "s": 451.015,
+     "e": 451.861,
      "text": "of supper."
     },
     {
-     "s": 452.591,
-     "e": 455.784,
+     "s": 452.641,
+     "e": 455.834,
      "text": "Click the image to drop a pin, and describe what the"
     },
     {
-     "s": 455.721,
-     "e": 457.263,
+     "s": 455.771,
+     "e": 457.313,
      "text": "player should notice."
     },
     {
-     "s": 457.954,
-     "e": 461.582,
+     "s": 458.003,
+     "e": 461.631,
      "text": "Every pin's note is listed under the image, so your level"
     },
     {
-     "s": 461.519,
-     "e": 464.452,
+     "s": 461.568,
+     "e": 464.501,
      "text": "designer knows exactly what goes where."
     },
     {
-     "s": 465.309,
-     "e": 469.198,
+     "s": 465.357,
+     "e": 469.246,
      "text": "Mood boards turn a document's images into a grid that sets"
     },
     {
-     "s": 469.135,
-     "e": 470.937,
+     "s": 469.183,
+     "e": 470.985,
      "text": "the tone for the team."
     },
     {
-     "s": 470.874,
-     "e": 473.981,
+     "s": 470.922,
+     "e": 474.029,
      "text": "Lesson ten covers pins and mood boards."
     },
     {
-     "s": 474.762,
-     "e": 477.39,
+     "s": 474.812,
+     "e": 477.44,
      "text": "Dialogue scripts get their own editor."
     },
     {
-     "s": 477.545,
-     "e": 481.26,
+     "s": 477.595,
+     "e": 481.31,
      "text": "Each node starts with a heading, each line starts with its"
     },
     {
-     "s": 481.371,
-     "e": 485.608,
+     "s": 481.421,
+     "e": 485.658,
      "text": "speaker, and choices are list items that jump to other nodes."
     },
     {
-     "s": 486.282,
-     "e": 488.693,
+     "s": 486.334,
+     "e": 488.745,
      "text": "Mistakes are flagged as you type."
     },
     {
-     "s": 488.63,
-     "e": 491.823,
+     "s": 488.682,
+     "e": 491.875,
      "text": "Jump to a node that doesn't exist, and the problem shows"
     },
     {
-     "s": 491.76,
-     "e": 493.302,
+     "s": 491.812,
+     "e": 493.354,
      "text": "up straight away."
     },
     {
-     "s": 493.412,
-     "e": 495.215,
+     "s": 493.464,
+     "e": 495.267,
      "text": "Undo, and it's gone."
     },
     {
-     "s": 495.905,
-     "e": 499.533,
+     "s": 495.957,
+     "e": 499.585,
      "text": "The graph view shows how the conversation branches."
     },
     {
-     "s": 500.201,
-     "e": 503.655,
+     "s": 500.254,
+     "e": 503.708,
      "text": "Play test runs the scene the way the game would, with"
     },
     {
-     "s": 503.81,
-     "e": 505.481,
+     "s": 503.863,
+     "e": 505.534,
      "text": "choices and variables."
     },
     {
-     "s": 506.251,
-     "e": 509.575,
+     "s": 506.305,
+     "e": 509.629,
      "text": "Starting variables let you test every branch."
     },
     {
-     "s": 509.729,
-     "e": 513.966,
+     "s": 509.783,
+     "e": 514.02,
      "text": "Set knows lantern to true and restart, and the locked question"
     },
     {
-     "s": 513.903,
-     "e": 515.879,
+     "s": 513.957,
+     "e": 515.933,
      "text": "about the lantern opens up."
     },
     {
-     "s": 516.544,
-     "e": 520.955,
+     "s": 516.597,
+     "e": 521.008,
      "text": "When it's ready, export it to Yarn Spinner, Ink or JSON"
     },
     {
-     "s": 520.892,
-     "e": 522.259,
+     "s": 520.945,
+     "e": 522.312,
      "text": "for your engine."
     },
     {
-     "s": 522.631,
-     "e": 525.477,
+     "s": 522.684,
+     "e": 525.53,
      "text": "Lesson eleven goes deeper into dialogue."
     },
     {
-     "s": 526.255,
-     "e": 531.448,
+     "s": 526.308,
+     "e": 531.501,
      "text": "String tables hold the text the player actually sees: menu labels,"
     },
     {
-     "s": 531.472,
-     "e": 535.535,
+     "s": 531.525,
+     "e": 535.588,
      "text": "item names and barks, each with an ID your engine can"
     },
     {
-     "s": 535.472,
-     "e": 536.318,
+     "s": 535.525,
+     "e": 536.371,
      "text": "look up."
     },
     {
-     "s": 537.007,
-     "e": 539.505,
+     "s": 537.06,
+     "e": 539.558,
      "text": "Each string can have a character limit."
     },
     {
-     "s": 539.616,
-     "e": 543.592,
+     "s": 539.669,
+     "e": 543.645,
      "text": "Anything that runs long turns red, long before it breaks your"
     },
     {
-     "s": 543.529,
-     "e": 544.548,
+     "s": 543.582,
+     "e": 544.601,
      "text": "interface."
     },
     {
-     "s": 545.237,
-     "e": 547.039,
+     "s": 545.289,
+     "e": 547.091,
      "text": "You edit right in the grid."
     },
     {
-     "s": 547.15,
-     "e": 550.604,
+     "s": 547.202,
+     "e": 550.656,
      "text": "Add a string, and it gets the next free ID, ready"
     },
     {
-     "s": 550.541,
-     "e": 551.822,
+     "s": 550.593,
+     "e": 551.874,
      "text": "for its text."
     },
     {
-     "s": 552.587,
-     "e": 557.215,
+     "s": 552.638,
+     "e": 557.266,
      "text": "Export to CSV for your localisation team, or JSON for the"
     },
     {
-     "s": 557.109,
-     "e": 557.954,
+     "s": 557.16,
+     "e": 558.005,
      "text": "game."
     },
     {
-     "s": 558.152,
-     "e": 560.911,
+     "s": 558.203,
+     "e": 560.962,
      "text": "Lesson twelve covers string tables."
     },
     {
-     "s": 561.67,
-     "e": 565.603,
+     "s": 561.72,
+     "e": 565.653,
      "text": "Back in The Flooded Stair, your teammates have left comments."
     },
     {
-     "s": 565.757,
-     "e": 568.733,
+     "s": 565.807,
+     "e": 568.783,
      "text": "Open the comments tab and click one to jump to the"
     },
     {
-     "s": 568.626,
-     "e": 569.907,
+     "s": 568.676,
+     "e": 569.957,
      "text": "words it's about."
     },
     {
-     "s": 570.574,
-     "e": 574.985,
+     "s": 570.623,
+     "e": 575.034,
      "text": "To add your own, select some words and press option command"
     },
     {
-     "s": 575.009,
-     "e": 575.767,
+     "s": 575.058,
+     "e": 575.816,
      "text": "M."
     },
     {
-     "s": 576.994,
-     "e": 581.318,
+     "s": 577,
+     "e": 581.324,
      "text": "Teammates reply right in the thread, and once it's handled, anyone"
     },
     {
-     "s": 581.255,
-     "e": 582.361,
+     "s": 581.261,
+     "e": 582.367,
      "text": "can resolve it."
     },
     {
-     "s": 583.039,
-     "e": 586.667,
+     "s": 583.045,
+     "e": 586.673,
      "text": "The review board sorts every document by status."
     },
     {
-     "s": 586.604,
-     "e": 589.972,
+     "s": 586.61,
+     "e": 589.978,
      "text": "Drag a card from Draft to In Review to pass it"
     },
     {
-     "s": 589.909,
-     "e": 590.58,
+     "s": 589.915,
+     "e": 590.586,
      "text": "on."
     },
     {
-     "s": 591.268,
-     "e": 595.853,
+     "s": 591.277,
+     "e": 595.862,
      "text": "And the problems board collects everything that still needs fixing: broken"
     },
     {
-     "s": 595.79,
-     "e": 599.679,
+     "s": 595.799,
+     "e": 599.688,
      "text": "links, strings over their limit and open comments."
     },
     {
-     "s": 599.877,
-     "e": 603.331,
+     "s": 599.886,
+     "e": 603.34,
      "text": "Lesson thirteen covers the whole review workflow."
     },
     {
-     "s": 604.018,
-     "e": 607.82,
+     "s": 604.028,
+     "e": 607.83,
      "text": "When it's time to share, Compile turns your project into a"
     },
     {
-     "s": 607.714,
-     "e": 612.864,
+     "s": 607.724,
+     "e": 612.874,
      "text": "PDF, a Word document, a web page, a browsable lore wiki,"
     },
     {
-     "s": 612.801,
-     "e": 614.69,
+     "s": 612.811,
+     "e": 614.7,
      "text": "or data files for the game."
     },
     {
-     "s": 615.368,
-     "e": 619.779,
+     "s": 615.378,
+     "e": 619.789,
      "text": "Choose a format and the folders to include, then compile."
     },
     {
-     "s": 619.716,
-     "e": 622.648,
+     "s": 619.726,
+     "e": 622.658,
      "text": "Lesson fourteen walks through every format."
     },
     {
-     "s": 623.345,
-     "e": 626.625,
+     "s": 623.355,
+     "e": 626.635,
      "text": "The lore wiki is a small website the whole team can"
     },
     {
-     "s": 626.736,
-     "e": 630.104,
+     "s": 626.746,
+     "e": 630.114,
      "text": "browse, built from the same documents you write in."
     },
     {
-     "s": 630.171,
-     "e": 633.93,
+     "s": 630.181,
+     "e": 633.94,
      "text": "Compile it again after big changes, and everyone sees the latest"
     },
     {
-     "s": 633.954,
-     "e": 634.538,
+     "s": 633.964,
+     "e": 634.548,
      "text": "lore."
     },
     {
-     "s": 635.411,
-     "e": 638.039,
+     "s": 635.422,
+     "e": 638.05,
      "text": "Your project is a git repository."
     },
     {
-     "s": 638.194,
-     "e": 642.344,
+     "s": 638.205,
+     "e": 642.355,
      "text": "GitScribe commits your work every few minutes, and whenever you switch"
     },
     {
-     "s": 642.281,
-     "e": 643.387,
+     "s": 642.292,
+     "e": 643.398,
      "text": "to another app."
     },
     {
-     "s": 644.152,
-     "e": 649.345,
+     "s": 644.162,
+     "e": 649.355,
      "text": "Every commit, whether automatic, a snapshot or a sync, shows up"
     },
     {
-     "s": 649.239,
-     "e": 652.737,
+     "s": 649.249,
+     "e": 652.747,
      "text": "in the history tab, so you can always see who changed"
     },
     {
-     "s": 652.674,
-     "e": 654.215,
+     "s": 652.684,
+     "e": 654.225,
      "text": "what, and when."
     },
     {
-     "s": 654.997,
-     "e": 658.973,
+     "s": 655.006,
+     "e": 658.982,
      "text": "Right now Lanternfall only lives on this computer."
     },
     {
-     "s": 658.866,
-     "e": 662.103,
+     "s": 658.875,
+     "e": 662.112,
      "text": "The status bar says it isn't connected, and the button at"
     },
     {
-     "s": 662.04,
-     "e": 664.799,
+     "s": 662.049,
+     "e": 664.808,
      "text": "the top reads Connect GitHub."
     },
     {
-     "s": 665.536,
-     "e": 668.45,
+     "s": 665.544,
+     "e": 668.458,
      "text": "To share it with your team, open Settings."
     },
     {
-     "s": 668.604,
-     "e": 672.841,
+     "s": 668.612,
+     "e": 672.849,
      "text": "Enter your name, paste a GitHub access token, and give this"
     },
     {
-     "s": 672.778,
-     "e": 675.189,
+     "s": 672.786,
+     "e": 675.197,
      "text": "project its repository address."
     },
     {
-     "s": 675.946,
-     "e": 679.357,
+     "s": 675.954,
+     "e": 679.365,
      "text": "Once it's connected, that button becomes Sync."
     },
     {
-     "s": 679.511,
-     "e": 683.226,
+     "s": 679.519,
+     "e": 683.234,
      "text": "One click pulls in your teammates' work and pushes yours."
     },
     {
-     "s": 683.92,
-     "e": 688.331,
+     "s": 683.928,
+     "e": 688.339,
      "text": "If you both edited the same scene, nothing is lost: their"
     },
     {
-     "s": 688.268,
-     "e": 692.244,
+     "s": 688.276,
+     "e": 692.252,
      "text": "version is saved right alongside yours, marked with a warning sign"
     },
     {
-     "s": 692.137,
-     "e": 695.113,
+     "s": 692.145,
+     "e": 695.121,
      "text": "in the binder, so you can merge the two by hand."
     },
     {
-     "s": 695.778,
-     "e": 698.971,
+     "s": 695.786,
+     "e": 698.979,
      "text": "You never need to type a git command or untangle a"
     },
     {
-     "s": 698.908,
-     "e": 700.276,
+     "s": 698.916,
+     "e": 700.284,
      "text": "conflict marker."
     },
     {
-     "s": 700.474,
-     "e": 704.537,
+     "s": 700.482,
+     "e": 704.545,
      "text": "Lesson fifteen sets up sync step by step, with a real"
     },
     {
-     "s": 704.474,
-     "e": 705.841,
+     "s": 704.482,
+     "e": 705.849,
      "text": "repository."
     },
     {
-     "s": 706.707,
-     "e": 709.074,
+     "s": 706.716,
+     "e": 709.083,
      "text": "That's GitScribe in one sitting."
     },
     {
-     "s": 709.229,
-     "e": 712.683,
+     "s": 709.238,
+     "e": 712.692,
      "text": "Each lesson that follows takes one of these areas and goes"
     },
     {
-     "s": 712.62,
-     "e": 715.031,
+     "s": 712.629,
+     "e": 715.04,
      "text": "deeper, in about five minutes."
     },
     {
-     "s": 715.7,
-     "e": 721.241,
+     "s": 715.711,
+     "e": 721.252,
      "text": "Every lesson uses this same Lanternfall project, so the characters, quests"
     },
     {
-     "s": 721.178,
-     "e": 724.98,
+     "s": 721.189,
+     "e": 724.991,
      "text": "and scripts you saw today will feel familiar as you go."
     },
     {
-     "s": 725.812,
-     "e": 730.943,
+     "s": 725.824,
+     "e": 730.955,
      "text": "The companion site has every video with chapters, a searchable transcript,"
     },
     {
-     "s": 730.88,
-     "e": 733.9,
+     "s": 730.892,
+     "e": 733.912,
      "text": "key takeaways and a shortcut reference."
     },
     {
-     "s": 733.837,
-     "e": 736.335,
+     "s": 733.849,
+     "e": 736.347,
      "text": "Keep it open next to the app while you write."
     },
     {
-     "s": 737.104,
-     "e": 741.08,
+     "s": 737.116,
+     "e": 741.092,
      "text": "Next up: getting started, where you'll set up a project of"
     },
     {
-     "s": 741.017,
-     "e": 741.95,
+     "s": 741.029,
+     "e": 741.962,
      "text": "your own."
     }
    ],
@@ -1640,52 +1640,52 @@ window.COURSE = {
     "03-editor",
     "15-sync"
    ],
-   "duration": 286.485,
+   "duration": 286.515,
    "chapters": [
     {
-     "t": 5.53,
+     "t": 5.532,
      "title": "The welcome screen"
     },
     {
-     "t": 65.128,
+     "t": 65.127,
      "title": "Creating a project"
     },
     {
-     "t": 107.15,
+     "t": 107.149,
      "title": "What a project is on disk"
     },
     {
-     "t": 155.776,
+     "t": 155.774,
      "title": "A tour of the workspace"
     },
     {
-     "t": 230.842,
+     "t": 230.87,
      "title": "Theme and settings"
     }
    ],
    "transcript": [
     {
-     "t": 5.53,
+     "t": 5.532,
      "chapter": "The welcome screen",
      "text": "In this lesson you will create your first GitScribe project, see what it looks like on your disk, and take a tour of the workspace."
     },
     {
-     "t": 14.446,
+     "t": 14.448,
      "chapter": "The welcome screen",
      "text": "This is the welcome screen. On the left are three ways in. Start a new project, download one your team already keeps on GitHub, or open a project folder that is already on this computer."
     },
     {
-     "t": 28.329,
+     "t": 28.331,
      "chapter": "The welcome screen",
      "text": "On the right is your list of recent projects. One click reopens any of them, and the gear opens your settings."
     },
     {
-     "t": 36.388,
+     "t": 36.389,
      "chapter": "The welcome screen",
      "text": "If your studio already has a writing project on GitHub, choose Download from GitHub and paste the address of the repository."
     },
     {
-     "t": 45.299,
+     "t": 45.3,
      "chapter": "The welcome screen",
      "text": "For a private repository, add your GitHub access token in Settings first. This link takes you straight there."
     },
@@ -1695,190 +1695,190 @@ window.COURSE = {
      "text": "Then click Choose folder and download. GitScribe downloads the project and its history into a folder you pick, and opens it. We will just go back for now."
     },
     {
-     "t": 65.128,
+     "t": 65.127,
      "chapter": "Creating a project",
      "text": "To start fresh, click New project and give it a name. I will call mine Tidewater."
     },
     {
-     "t": 72.475,
+     "t": 72.474,
      "chapter": "Creating a project",
      "text": "Click Choose folder and create, then pick a folder in the window that opens, such as Documents. GitScribe creates a Tidewater folder inside it."
     },
     {
-     "t": 83.143,
+     "t": 83.144,
      "chapter": "Creating a project",
      "text": "And here is the new project. The binder is already filled with folders for the writing a game needs: concept, narrative, the manuscript, characters, the world, dialogue, quests, and the strings your engine displays."
     },
     {
-     "t": 100.234,
+     "t": 100.233,
      "chapter": "Creating a project",
      "text": "There is even a Start here document inside the manuscript, so you have somewhere to begin typing."
     },
     {
-     "t": 107.15,
+     "t": 107.149,
      "chapter": "What a project is on disk",
      "text": "Here is what makes GitScribe different. Every folder in the binder is a real folder on your disk, and every document is a plain Markdown file."
     },
     {
-     "t": 117.82,
+     "t": 117.818,
      "chapter": "What a project is on disk",
      "text": "The details you fill in, like status and tags, are stored at the top of that same file. Pictures you add are copied into an assets folder next to your writing."
     },
     {
-     "t": 129.345,
+     "t": 129.343,
      "chapter": "What a project is on disk",
      "text": "The whole project is also a git repository, the version control that programmers use. GitScribe saves as you type, records a version every few minutes, and can back everything up to GitHub. You never have to touch git yourself."
     },
     {
-     "t": 145.297,
+     "t": 145.295,
      "chapter": "What a project is on disk",
      "text": "Because it is all plain text, nothing is locked inside the app. Any text editor can open your files, and your engine tools can read them too."
     },
     {
-     "t": 155.776,
+     "t": 155.774,
      "chapter": "A tour of the workspace",
      "text": "To see a project with real writing in it, I will close this one with the house button, and open Lanternfall, the demo project we use throughout this course."
     },
     {
-     "t": 166.445,
+     "t": 166.442,
      "chapter": "A tour of the workspace",
      "text": "I will open a scene from act one, Lanterns on the Water."
     },
     {
-     "t": 171.547,
+     "t": 171.543,
      "chapter": "A tour of the workspace",
      "text": "Across the top is the top bar. It holds the project name, a switch for folder views, and buttons for focus mode, the inspector, the theme, compile, and settings."
     },
     {
-     "t": 184.72,
+     "t": 184.715,
      "chapter": "A tour of the workspace",
      "text": "At the far right is Connect GitHub. Once your project is linked to a GitHub repository, it becomes the Sync button."
     },
     {
-     "t": 193.452,
+     "t": 193.448,
      "chapter": "A tour of the workspace",
      "text": "On the left, the binder holds every document in the project. In the middle is the editor, where you write."
     },
     {
-     "t": 201.33,
+     "t": 201.325,
      "chapter": "A tour of the workspace",
      "text": "On the right, the inspector shows the details of the open document: its synopsis, status, tags, and fields that depend on what kind of document it is."
     },
     {
-     "t": 212.938,
+     "t": 212.933,
      "chapter": "A tour of the workspace",
      "text": "And the status bar along the bottom counts your words, tracks this writing session, and tells you whether everything is saved."
     },
     {
-     "t": 222.696,
+     "t": 222.724,
      "chapter": "A tour of the workspace",
      "text": "When you want more room to write, the inspector button hides that right-hand panel. Click it again to bring it back."
     },
     {
-     "t": 230.842,
+     "t": 230.87,
      "chapter": "Theme and settings",
      "text": "GitScribe opens in a dark theme. If you prefer a light page, click the sun, and the whole app switches to a light theme. Click the moon to switch back."
     },
     {
-     "t": 241.598,
+     "t": 241.627,
      "chapter": "Theme and settings",
      "text": "Now open Settings with the gear. Put your name and email here. They label every version you save, so your team can see who wrote what."
     },
     {
-     "t": 251.384,
+     "t": 251.413,
      "chapter": "Theme and settings",
      "text": "Below that are GitHub access and this project's repository address, for backing up and syncing. We will set those up in the sync lesson, so leave them empty for now."
     },
     {
-     "t": 263.254,
+     "t": 263.284,
      "chapter": "Theme and settings",
      "text": "Click Save, and you are ready to write."
     },
     {
-     "t": 267.143,
+     "t": 267.173,
      "chapter": "Theme and settings",
      "text": "That is the basics: a project is a folder of plain text with a history behind it, and the workspace has five parts. Next, we will dig into the binder and the document types built for game writing."
     }
    ],
    "cues": [
     {
-     "s": 5.679,
-     "e": 10.115,
+     "s": 5.681,
+     "e": 10.117,
      "text": "In this lesson you will create your first GitScribe project, see"
     },
     {
-     "s": 10.008,
-     "e": 12.637,
+     "s": 10.01,
+     "e": 12.639,
      "text": "what it looks like on your disk, and take a tour"
     },
     {
-     "s": 12.53,
-     "e": 13.854,
+     "s": 12.532,
+     "e": 13.856,
      "text": "of the workspace."
     },
     {
-     "s": 14.62,
-     "e": 16.422,
+     "s": 14.622,
+     "e": 16.424,
      "text": "This is the welcome screen."
     },
     {
-     "s": 16.533,
-     "e": 18.813,
+     "s": 16.535,
+     "e": 18.815,
      "text": "On the left are three ways in."
     },
     {
-     "s": 18.968,
-     "e": 22.77,
+     "s": 18.97,
+     "e": 22.772,
      "text": "Start a new project, download one your team already keeps on"
     },
     {
-     "s": 22.707,
-     "e": 26.77,
+     "s": 22.709,
+     "e": 26.772,
      "text": "GitHub, or open a project folder that is already on this"
     },
     {
-     "s": 26.707,
-     "e": 27.726,
+     "s": 26.709,
+     "e": 27.728,
      "text": "computer."
     },
     {
-     "s": 28.416,
-     "e": 31.305,
+     "s": 28.418,
+     "e": 31.307,
      "text": "On the right is your list of recent projects."
     },
     {
-     "s": 31.459,
-     "e": 34.914,
+     "s": 31.461,
+     "e": 34.916,
      "text": "One click reopens any of them, and the gear opens your"
     },
     {
-     "s": 34.851,
-     "e": 35.783,
+     "s": 34.853,
+     "e": 35.785,
      "text": "settings."
     },
     {
-     "s": 36.475,
-     "e": 40.712,
+     "s": 36.476,
+     "e": 40.713,
      "text": "If your studio already has a writing project on GitHub, choose"
     },
     {
-     "s": 40.736,
-     "e": 44.712,
+     "s": 40.737,
+     "e": 44.713,
      "text": "Download from GitHub and paste the address of the repository."
     },
     {
-     "s": 45.473,
-     "e": 50.232,
+     "s": 45.474,
+     "e": 50.233,
      "text": "For a private repository, add your GitHub access token in Settings"
     },
     {
-     "s": 50.169,
-     "e": 51.014,
+     "s": 50.17,
+     "e": 51.015,
      "text": "first."
     },
     {
-     "s": 51.125,
-     "e": 53.449,
+     "s": 51.126,
+     "e": 53.45,
      "text": "This link takes you straight there."
     },
     {
@@ -1902,333 +1902,333 @@ window.COURSE = {
      "text": "We will just go back for now."
     },
     {
-     "s": 65.277,
-     "e": 69.452,
+     "s": 65.276,
+     "e": 69.451,
      "text": "To start fresh, click New project and give it a name."
     },
     {
-     "s": 69.389,
-     "e": 71.8,
+     "s": 69.388,
+     "e": 71.799,
      "text": "I will call mine Tidewater."
     },
     {
-     "s": 72.562,
-     "e": 76.408,
+     "s": 72.561,
+     "e": 76.407,
      "text": "Click Choose folder and create, then pick a folder in the"
     },
     {
-     "s": 76.301,
-     "e": 79.016,
+     "s": 76.3,
+     "e": 79.015,
      "text": "window that opens, such as Documents."
     },
     {
-     "s": 79.171,
-     "e": 82.538,
+     "s": 79.17,
+     "e": 82.537,
      "text": "GitScribe creates a Tidewater folder inside it."
     },
     {
-     "s": 83.23,
-     "e": 85.206,
+     "s": 83.231,
+     "e": 85.207,
      "text": "And here is the new project."
     },
     {
-     "s": 85.752,
-     "e": 88.902,
+     "s": 85.753,
+     "e": 88.903,
      "text": "The binder is already filled with folders for the writing a"
     },
     {
-     "s": 88.795,
-     "e": 97.467,
+     "s": 88.796,
+     "e": 97.468,
      "text": "game needs: concept, narrative, the manuscript, characters, the world, dialogue, quests,"
     },
     {
-     "s": 97.404,
-     "e": 99.641,
+     "s": 97.405,
+     "e": 99.642,
      "text": "and the strings your engine displays."
     },
     {
-     "s": 100.408,
-     "e": 104.558,
+     "s": 100.407,
+     "e": 104.557,
      "text": "There is even a Start here document inside the manuscript, so"
     },
     {
-     "s": 104.495,
-     "e": 106.558,
+     "s": 104.494,
+     "e": 106.557,
      "text": "you have somewhere to begin typing."
     },
     {
-     "s": 107.237,
-     "e": 109.822,
+     "s": 107.236,
+     "e": 109.821,
      "text": "Here is what makes GitScribe different."
     },
     {
-     "s": 110.02,
-     "e": 113.126,
+     "s": 110.019,
+     "e": 113.125,
      "text": "Every folder in the binder is a real folder on your"
     },
     {
-     "s": 113.063,
-     "e": 117.126,
+     "s": 113.062,
+     "e": 117.125,
      "text": "disk, and every document is a plain Markdown file."
     },
     {
-     "s": 117.907,
-     "e": 122.318,
+     "s": 117.905,
+     "e": 122.316,
      "text": "The details you fill in, like status and tags, are stored"
     },
     {
-     "s": 122.211,
-     "e": 124.579,
+     "s": 122.209,
+     "e": 124.577,
      "text": "at the top of that same file."
     },
     {
-     "s": 124.516,
-     "e": 127.883,
+     "s": 124.514,
+     "e": 127.881,
      "text": "Pictures you add are copied into an assets folder next to"
     },
     {
-     "s": 127.82,
-     "e": 128.753,
+     "s": 127.818,
+     "e": 128.751,
      "text": "your writing."
     },
     {
-     "s": 129.432,
-     "e": 133.843,
+     "s": 129.43,
+     "e": 133.841,
      "text": "The whole project is also a git repository, the version control"
     },
     {
-     "s": 133.78,
-     "e": 135.582,
+     "s": 133.778,
+     "e": 135.58,
      "text": "that programmers use."
     },
     {
-     "s": 135.519,
-     "e": 140.017,
+     "s": 135.517,
+     "e": 140.015,
      "text": "GitScribe saves as you type, records a version every few minutes,"
     },
     {
-     "s": 139.954,
-     "e": 142.452,
+     "s": 139.952,
+     "e": 142.45,
      "text": "and can back everything up to GitHub."
     },
     {
-     "s": 142.432,
-     "e": 144.712,
+     "s": 142.43,
+     "e": 144.71,
      "text": "You never have to touch git yourself."
     },
     {
-     "s": 145.384,
-     "e": 149.36,
+     "s": 145.382,
+     "e": 149.358,
      "text": "Because it is all plain text, nothing is locked inside the"
     },
     {
-     "s": 149.297,
-     "e": 150.317,
+     "s": 149.295,
+     "e": 150.315,
      "text": "app."
     },
     {
-     "s": 150.297,
-     "e": 153.882,
+     "s": 150.295,
+     "e": 153.88,
      "text": "Any text editor can open your files, and your engine tools"
     },
     {
-     "s": 153.819,
-     "e": 155.099,
+     "s": 153.817,
+     "e": 155.097,
      "text": "can read them too."
     },
     {
-     "s": 155.925,
-     "e": 159.23,
+     "s": 155.923,
+     "e": 159.228,
      "text": "To see a project with real writing in it, I will"
     },
     {
-     "s": 159.167,
-     "e": 163.23,
+     "s": 159.165,
+     "e": 163.228,
      "text": "close this one with the house button, and open Lanternfall, the"
     },
     {
-     "s": 163.167,
-     "e": 165.839,
+     "s": 163.165,
+     "e": 165.837,
      "text": "demo project we use throughout this course."
     },
     {
-     "s": 166.532,
-     "e": 170.204,
+     "s": 166.529,
+     "e": 170.201,
      "text": "I will open a scene from act one, Lanterns on the"
     },
     {
-     "s": 170.097,
-     "e": 170.943,
+     "s": 170.094,
+     "e": 170.94,
      "text": "Water."
     },
     {
-     "s": 171.92,
-     "e": 173.871,
+     "s": 171.916,
+     "e": 173.867,
      "text": "Across the top is the top bar."
     },
     {
-     "s": 174.243,
-     "e": 178.219,
+     "s": 174.239,
+     "e": 178.215,
      "text": "It holds the project name, a switch for folder views, and"
     },
     {
-     "s": 178.243,
-     "e": 184.132,
+     "s": 178.239,
+     "e": 184.128,
      "text": "buttons for focus mode, the inspector, the theme, compile, and settings."
     },
     {
-     "s": 184.869,
-     "e": 187.74,
+     "s": 184.864,
+     "e": 187.735,
      "text": "At the far right is Connect GitHub."
     },
     {
-     "s": 187.677,
-     "e": 191.74,
+     "s": 187.672,
+     "e": 191.735,
      "text": "Once your project is linked to a GitHub repository, it becomes"
     },
     {
-     "s": 191.677,
-     "e": 192.87,
+     "s": 191.672,
+     "e": 192.865,
      "text": "the Sync button."
     },
     {
-     "s": 193.539,
-     "e": 197.95,
+     "s": 193.535,
+     "e": 197.946,
      "text": "On the left, the binder holds every document in the project."
     },
     {
-     "s": 197.887,
-     "e": 200.732,
+     "s": 197.883,
+     "e": 200.728,
      "text": "In the middle is the editor, where you write."
     },
     {
-     "s": 201.417,
-     "e": 204.958,
+     "s": 201.412,
+     "e": 204.953,
      "text": "On the right, the inspector shows the details of the open"
     },
     {
-     "s": 204.895,
-     "e": 210.784,
+     "s": 204.89,
+     "e": 210.779,
      "text": "document: its synopsis, status, tags, and fields that depend on what"
     },
     {
-     "s": 210.721,
-     "e": 212.35,
+     "s": 210.716,
+     "e": 212.345,
      "text": "kind of document it is."
     },
     {
-     "s": 213.087,
-     "e": 216.914,
+     "s": 213.082,
+     "e": 216.909,
      "text": "And the status bar along the bottom counts your words, tracks"
     },
     {
-     "s": 216.851,
-     "e": 220.566,
+     "s": 216.846,
+     "e": 220.561,
      "text": "this writing session, and tells you whether everything is saved."
     },
     {
-     "s": 222.783,
-     "e": 226.672,
+     "s": 222.811,
+     "e": 226.7,
      "text": "When you want more room to write, the inspector button hides"
     },
     {
-     "s": 226.609,
-     "e": 228.02,
+     "s": 226.637,
+     "e": 228.048,
      "text": "that right-hand panel."
     },
     {
-     "s": 228.174,
-     "e": 230.237,
+     "s": 228.202,
+     "e": 230.265,
      "text": "Click it again to bring it back."
     },
     {
-     "s": 231.016,
-     "e": 233.601,
+     "s": 231.044,
+     "e": 233.629,
      "text": "GitScribe opens in a dark theme."
     },
     {
-     "s": 233.538,
-     "e": 236.731,
+     "s": 233.566,
+     "e": 236.759,
      "text": "If you prefer a light page, click the sun, and the"
     },
     {
-     "s": 236.668,
-     "e": 239.166,
+     "s": 236.696,
+     "e": 239.194,
      "text": "whole app switches to a light theme."
     },
     {
-     "s": 239.103,
-     "e": 240.992,
+     "s": 239.131,
+     "e": 241.02,
      "text": "Click the moon to switch back."
     },
     {
-     "s": 241.685,
-     "e": 243.922,
+     "s": 241.714,
+     "e": 243.951,
      "text": "Now open Settings with the gear."
     },
     {
-     "s": 244.033,
-     "e": 246.052,
+     "s": 244.062,
+     "e": 246.081,
      "text": "Put your name and email here."
     },
     {
-     "s": 246.207,
-     "e": 249.661,
+     "s": 246.236,
+     "e": 249.69,
      "text": "They label every version you save, so your team can see"
     },
     {
-     "s": 249.598,
-     "e": 250.791,
+     "s": 249.627,
+     "e": 250.82,
      "text": "who wrote what."
     },
     {
-     "s": 251.471,
-     "e": 256.664,
+     "s": 251.5,
+     "e": 256.693,
      "text": "Below that are GitHub access and this project's repository address, for"
     },
     {
-     "s": 256.601,
-     "e": 258.273,
+     "s": 256.63,
+     "e": 258.302,
      "text": "backing up and syncing."
     },
     {
-     "s": 258.427,
-     "e": 261.447,
+     "s": 258.456,
+     "e": 261.476,
      "text": "We will set those up in the sync lesson, so leave"
     },
     {
-     "s": 261.384,
-     "e": 262.664,
+     "s": 261.413,
+     "e": 262.693,
      "text": "them empty for now."
     },
     {
-     "s": 263.341,
-     "e": 266.447,
+     "s": 263.371,
+     "e": 266.477,
      "text": "Click Save, and you are ready to write."
     },
     {
-     "s": 267.317,
-     "e": 271.032,
+     "s": 267.347,
+     "e": 271.062,
      "text": "That is the basics: a project is a folder of plain"
     },
     {
-     "s": 270.969,
-     "e": 274.684,
+     "s": 270.999,
+     "e": 274.714,
      "text": "text with a history behind it, and the workspace has five"
     },
     {
-     "s": 274.708,
-     "e": 275.641,
+     "s": 274.738,
+     "e": 275.671,
      "text": "parts."
     },
     {
-     "s": 275.839,
-     "e": 279.293,
+     "s": 275.869,
+     "e": 279.323,
      "text": "Next, we will dig into the binder and the document types"
     },
     {
-     "s": 279.23,
-     "e": 280.684,
+     "s": 279.26,
+     "e": 280.714,
      "text": "built for game writing."
     }
    ],
@@ -2258,7 +2258,7 @@ window.COURSE = {
     {
      "keys": "Enter",
      "does": "Confirm a rename (Esc cancels)",
-     "t": 211.841
+     "t": 211.853
     }
    ],
    "related": [
@@ -2267,560 +2267,560 @@ window.COURSE = {
     "05-folder-views",
     "06-search"
    ],
-   "duration": 279.518,
+   "duration": 279.527,
    "chapters": [
     {
-     "t": 5.533,
+     "t": 5.538,
      "title": "Finding your way"
     },
     {
-     "t": 67.317,
+     "t": 67.32,
      "title": "Game document types"
     },
     {
-     "t": 158.37,
+     "t": 158.378,
      "title": "Folders and order"
     },
     {
-     "t": 203.559,
+     "t": 203.571,
      "title": "Rename, trash and the context menu"
     },
     {
-     "t": 242.505,
+     "t": 242.516,
      "title": "Collections"
     }
    ],
    "transcript": [
     {
-     "t": 5.533,
+     "t": 5.538,
      "chapter": "Finding your way",
      "text": "The binder is where your whole project lives. In this lesson you will learn to move around it, create game documents from templates, and keep everything organised."
     },
     {
-     "t": 16.965,
+     "t": 16.971,
      "chapter": "Finding your way",
      "text": "Click a folder to select it. The main area shows everything inside it as cards, which is great for getting an overview."
     },
     {
-     "t": 25.71,
+     "t": 25.716,
      "chapter": "Finding your way",
      "text": "To open a folder in the binder itself, click the small arrow beside it. Folders only expand from the arrow, so clicking a name never reshuffles your tree."
     },
     {
-     "t": 36.889,
+     "t": 36.894,
      "chapter": "Finding your way",
      "text": "Click a document to open it in the editor. Each one has an icon showing what kind of document it is: Mira Vale is a character."
     },
     {
-     "t": 46.341,
+     "t": 46.346,
      "chapter": "Finding your way",
      "text": "The coloured dot at the end of a row is the document's label, like main story or side content. You will set those in the inspector."
     },
     {
-     "t": 56.39,
+     "t": 56.394,
      "chapter": "Finding your way",
      "text": "Above the tree are the search box and the Boards list, which open visual views like the quest flow and the relationship map. Both have lessons of their own."
     },
     {
-     "t": 67.317,
+     "t": 67.32,
      "chapter": "Game document types",
      "text": "Now let's add someone new. With the Characters folder selected, click New."
     },
     {
-     "t": 73.702,
+     "t": 73.705,
      "chapter": "Game document types",
      "text": "This menu is grouped the way a game's writing is: concept, narrative, characters, the world, dialogue, quests, and text for the engine, like string tables and codex entries."
     },
     {
-     "t": 87.747,
+     "t": 87.751,
      "chapter": "Game document types",
      "text": "Pick Character, and type a name. This is Wick Tallow, a lamplighter's apprentice."
     },
     {
-     "t": 94.928,
+     "t": 94.932,
      "chapter": "Game document types",
      "text": "The new document arrives with a template: headings for want versus need, voice, backstory and arc, so you never start from a blank page."
     },
     {
-     "t": 106.283,
+     "t": 106.289,
      "chapter": "Game document types",
      "text": "And the inspector shows fields made for characters: a portrait, a role, a faction, the speaker ID used in dialogue scripts, and relationships."
     },
     {
-     "t": 117.638,
+     "t": 117.647,
      "chapter": "Game document types",
      "text": "Every type works this way. Select the Quests folder, choose New, then Quest. I will call it Light the Harbour."
     },
     {
-     "t": 127.261,
+     "t": 127.27,
      "chapter": "Game document types",
      "text": "This time the template has a hook, objectives and fail states, and the inspector asks for the quest giver, prerequisites and rewards."
     },
     {
-     "t": 137.485,
+     "t": 137.494,
      "chapter": "Game document types",
      "text": "Not sure which type to pick? Start with a note or plain text. You can change the type at any time in the inspector."
     },
     {
-     "t": 145.797,
+     "t": 145.806,
      "chapter": "Game document types",
      "text": "A new document always goes into the folder you have selected. If nothing is selected, it goes to its type's home folder, so a new location lands in World, under Locations."
     },
     {
-     "t": 158.37,
+     "t": 158.378,
      "chapter": "Folders and order",
      "text": "Folders keep big projects manageable. Right-click the Quests folder and choose New folder. It opens ready to rename, so I will type Side Quests."
     },
     {
-     "t": 170.067,
+     "t": 170.076,
      "chapter": "Folders and order",
      "text": "Folders can nest as deep as you like. The demo keeps its scenes in an Act One folder, inside the manuscript, so each act stays tidy."
     },
     {
-     "t": 180.369,
+     "t": 180.379,
      "chapter": "Folders and order",
      "text": "Now drag Light the Harbour onto the new folder to file it inside."
     },
     {
-     "t": 185.985,
+     "t": 185.996,
      "chapter": "Folders and order",
      "text": "Dragging also sets the order. Drop near the top edge of a row to place a document before it. I will move Wick up, just under his mentor Oren Hask."
     },
     {
-     "t": 197.769,
+     "t": 197.779,
      "chapter": "Folders and order",
      "text": "That order is saved in the project, so your whole team sees the same binder."
     },
     {
-     "t": 203.559,
+     "t": 203.571,
      "chapter": "Rename, trash and the context menu",
      "text": "To rename anything, double-click it, or right-click and choose Rename. I will rename the new folder to Optional Quests. The folder on disk is renamed to match."
     },
     {
-     "t": 216.39,
+     "t": 216.401,
      "chapter": "Rename, trash and the context menu",
      "text": "Right-click a document for everything else. You can add a document or folder right here, open it in a split beside the one you are writing, or rename it."
     },
     {
-     "t": 227.232,
+     "t": 227.243,
      "chapter": "Rename, trash and the context menu",
      "text": "And at the bottom, Move to trash. GitScribe asks you to confirm, then moves the file into the project's hidden trash folder. It is kept there, and in the project history, so nothing is lost and it can be recovered."
     },
     {
-     "t": 242.505,
+     "t": 242.516,
      "chapter": "Collections",
      "text": "Below the tree are your collections: saved searches that gather documents from across the project."
     },
     {
-     "t": 249.678,
+     "t": 249.688,
      "chapter": "Collections",
      "text": "Click Act One drafts, and the binder lists every scene in the manuscript. Clear the search to get your tree back. You will learn to build your own in the search lesson."
     },
     {
-     "t": 260.432,
+     "t": 260.442,
      "chapter": "Collections",
      "text": "So that is the binder: folders you can click into or expand, templates for every kind of game document, and drag and drop to keep it all in order. Next, we will start writing in the editor."
     }
    ],
    "cues": [
     {
-     "s": 5.62,
-     "e": 8.813,
+     "s": 5.625,
+     "e": 8.818,
      "text": "The binder is where your whole project lives."
     },
     {
-     "s": 8.924,
-     "e": 12.379,
+     "s": 8.929,
+     "e": 12.384,
      "text": "In this lesson you will learn to move around it, create"
     },
     {
-     "s": 12.316,
-     "e": 16.379,
+     "s": 12.321,
+     "e": 16.384,
      "text": "game documents from templates, and keep everything organised."
     },
     {
-     "s": 17.052,
-     "e": 19.289,
+     "s": 17.058,
+     "e": 19.295,
      "text": "Click a folder to select it."
     },
     {
-     "s": 19.226,
-     "e": 23.202,
+     "s": 19.232,
+     "e": 23.208,
      "text": "The main area shows everything inside it as cards, which is"
     },
     {
-     "s": 23.226,
-     "e": 25.028,
+     "s": 23.232,
+     "e": 25.034,
      "text": "great for getting an overview."
     },
     {
-     "s": 25.797,
-     "e": 29.338,
+     "s": 25.803,
+     "e": 29.344,
      "text": "To open a folder in the binder itself, click the small"
     },
     {
-     "s": 29.362,
-     "e": 30.903,
+     "s": 29.368,
+     "e": 30.909,
      "text": "arrow beside it."
     },
     {
-     "s": 30.84,
-     "e": 34.903,
+     "s": 30.846,
+     "e": 34.909,
      "text": "Folders only expand from the arrow, so clicking a name never"
     },
     {
-     "s": 34.84,
-     "e": 36.295,
+     "s": 34.846,
+     "e": 36.301,
      "text": "reshuffles your tree."
     },
     {
-     "s": 36.976,
-     "e": 39.822,
+     "s": 36.981,
+     "e": 39.827,
      "text": "Click a document to open it in the editor."
     },
     {
-     "s": 39.759,
-     "e": 42.865,
+     "s": 39.764,
+     "e": 42.87,
      "text": "Each one has an icon showing what kind of document it"
     },
     {
-     "s": 42.802,
-     "e": 45.735,
+     "s": 42.807,
+     "e": 45.74,
      "text": "is: Mira Vale is a character."
     },
     {
-     "s": 46.428,
-     "e": 49.013,
+     "s": 46.433,
+     "e": 49.018,
      "text": "The coloured dot at the end of a row is the"
     },
     {
-     "s": 49.08,
-     "e": 53.621,
+     "s": 49.085,
+     "e": 53.626,
      "text": "document's label, like main story or side content."
     },
     {
-     "s": 53.515,
-     "e": 55.795,
+     "s": 53.52,
+     "e": 55.8,
      "text": "You will set those in the inspector."
     },
     {
-     "s": 56.477,
-     "e": 60.279,
+     "s": 56.481,
+     "e": 60.283,
      "text": "Above the tree are the search box and the Boards list,"
     },
     {
-     "s": 60.216,
-     "e": 63.931,
+     "s": 60.22,
+     "e": 63.935,
      "text": "which open visual views like the quest flow and the relationship"
     },
     {
-     "s": 63.868,
-     "e": 64.801,
+     "s": 63.872,
+     "e": 64.805,
      "text": "map."
     },
     {
-     "s": 64.738,
-     "e": 66.714,
+     "s": 64.742,
+     "e": 66.718,
      "text": "Both have lessons of their own."
     },
     {
-     "s": 67.491,
-     "e": 69.597,
+     "s": 67.494,
+     "e": 69.6,
      "text": "Now let's add someone new."
     },
     {
-     "s": 69.752,
-     "e": 73.119,
+     "s": 69.755,
+     "e": 73.122,
      "text": "With the Characters folder selected, click New."
     },
     {
-     "s": 73.876,
-     "e": 78.2,
+     "s": 73.879,
+     "e": 78.203,
      "text": "This menu is grouped the way a game's writing is: concept,"
     },
     {
-     "s": 78.137,
-     "e": 84.809,
+     "s": 78.14,
+     "e": 84.812,
      "text": "narrative, characters, the world, dialogue, quests, and text for the engine,"
     },
     {
-     "s": 84.745,
-     "e": 87.156,
+     "s": 84.748,
+     "e": 87.159,
      "text": "like string tables and codex entries."
     },
     {
-     "s": 87.834,
-     "e": 90.419,
+     "s": 87.838,
+     "e": 90.423,
      "text": "Pick Character, and type a name."
     },
     {
-     "s": 90.617,
-     "e": 94.332,
+     "s": 90.621,
+     "e": 94.336,
      "text": "This is Wick Tallow, a lamplighter's apprentice."
     },
     {
-     "s": 95.015,
-     "e": 99.426,
+     "s": 95.019,
+     "e": 99.43,
      "text": "The new document arrives with a template: headings for want versus"
     },
     {
-     "s": 99.363,
-     "e": 104.469,
+     "s": 99.367,
+     "e": 104.473,
      "text": "need, voice, backstory and arc, so you never start from a"
     },
     {
-     "s": 104.45,
-     "e": 105.6,
+     "s": 104.454,
+     "e": 105.604,
      "text": "blank page."
     },
     {
-     "s": 106.37,
-     "e": 110.868,
+     "s": 106.376,
+     "e": 110.874,
      "text": "And the inspector shows fields made for characters: a portrait, a"
     },
     {
-     "s": 110.805,
-     "e": 115.824,
+     "s": 110.811,
+     "e": 115.83,
      "text": "role, a faction, the speaker ID used in dialogue scripts, and"
     },
     {
-     "s": 115.761,
-     "e": 117.042,
+     "s": 115.767,
+     "e": 117.048,
      "text": "relationships."
     },
     {
-     "s": 117.725,
-     "e": 119.701,
+     "s": 117.734,
+     "e": 119.71,
      "text": "Every type works this way."
     },
     {
-     "s": 119.899,
-     "e": 124.136,
+     "s": 119.908,
+     "e": 124.145,
      "text": "Select the Quests folder, choose New, then Quest."
     },
     {
-     "s": 124.247,
-     "e": 126.658,
+     "s": 124.256,
+     "e": 126.667,
      "text": "I will call it Light the Harbour."
     },
     {
-     "s": 127.435,
-     "e": 132.368,
+     "s": 127.444,
+     "e": 132.377,
      "text": "This time the template has a hook, objectives and fail states,"
     },
     {
-     "s": 132.261,
-     "e": 136.889,
+     "s": 132.27,
+     "e": 136.898,
      "text": "and the inspector asks for the quest giver, prerequisites and rewards."
     },
     {
-     "s": 137.659,
-     "e": 139.505,
+     "s": 137.668,
+     "e": 139.514,
      "text": "Not sure which type to pick?"
     },
     {
-     "s": 139.659,
-     "e": 142.157,
+     "s": 139.668,
+     "e": 142.166,
      "text": "Start with a note or plain text."
     },
     {
-     "s": 142.05,
-     "e": 145.2,
+     "s": 142.059,
+     "e": 145.209,
      "text": "You can change the type at any time in the inspector."
     },
     {
-     "s": 145.884,
-     "e": 149.773,
+     "s": 145.893,
+     "e": 149.782,
      "text": "A new document always goes into the folder you have selected."
     },
     {
-     "s": 149.884,
-     "e": 153.947,
+     "s": 149.893,
+     "e": 153.956,
      "text": "If nothing is selected, it goes to its type's home folder,"
     },
     {
-     "s": 153.884,
-     "e": 157.773,
+     "s": 153.893,
+     "e": 157.782,
      "text": "so a new location lands in World, under Locations."
     },
     {
-     "s": 158.544,
-     "e": 161.39,
+     "s": 158.552,
+     "e": 161.398,
      "text": "Folders keep big projects manageable."
     },
     {
-     "s": 161.587,
-     "e": 165.085,
+     "s": 161.595,
+     "e": 165.093,
      "text": "Right-click the Quests folder and choose New folder."
     },
     {
-     "s": 165.24,
-     "e": 169.477,
+     "s": 165.248,
+     "e": 169.485,
      "text": "It opens ready to rename, so I will type Side Quests."
     },
     {
-     "s": 170.241,
-     "e": 172.826,
+     "s": 170.25,
+     "e": 172.835,
      "text": "Folders can nest as deep as you like."
     },
     {
-     "s": 172.937,
-     "e": 176.565,
+     "s": 172.946,
+     "e": 176.574,
      "text": "The demo keeps its scenes in an Act One folder, inside"
     },
     {
-     "s": 176.458,
-     "e": 179.782,
+     "s": 176.467,
+     "e": 179.791,
      "text": "the manuscript, so each act stays tidy."
     },
     {
-     "s": 180.543,
-     "e": 184.171,
+     "s": 180.553,
+     "e": 184.181,
      "text": "Now drag Light the Harbour onto the new folder to file"
     },
     {
-     "s": 184.065,
-     "e": 185.302,
+     "s": 184.075,
+     "e": 185.312,
      "text": "it inside."
     },
     {
-     "s": 186.159,
-     "e": 188.222,
+     "s": 186.17,
+     "e": 188.233,
      "text": "Dragging also sets the order."
     },
     {
-     "s": 188.681,
-     "e": 191.265,
+     "s": 188.692,
+     "e": 191.276,
      "text": "Drop near the top edge of a row to place a"
     },
     {
-     "s": 191.202,
-     "e": 192.7,
+     "s": 191.213,
+     "e": 192.711,
      "text": "document before it."
     },
     {
-     "s": 192.855,
-     "e": 197.178,
+     "s": 192.866,
+     "e": 197.189,
      "text": "I will move Wick up, just under his mentor Oren Hask."
     },
     {
-     "s": 197.943,
-     "e": 201.484,
+     "s": 197.953,
+     "e": 201.494,
      "text": "That order is saved in the project, so your whole team"
     },
     {
-     "s": 201.421,
-     "e": 202.962,
+     "s": 201.431,
+     "e": 202.972,
      "text": "sees the same binder."
     },
     {
-     "s": 203.646,
-     "e": 208.97,
+     "s": 203.658,
+     "e": 208.982,
      "text": "To rename anything, double-click it, or right-click and choose Rename."
     },
     {
-     "s": 209.124,
-     "e": 212.492,
+     "s": 209.136,
+     "e": 212.504,
      "text": "I will rename the new folder to Optional Quests."
     },
     {
-     "s": 212.863,
-     "e": 215.796,
+     "s": 212.875,
+     "e": 215.808,
      "text": "The folder on disk is renamed to match."
     },
     {
-     "s": 216.564,
-     "e": 219.497,
+     "s": 216.575,
+     "e": 219.508,
      "text": "Right-click a document for everything else."
     },
     {
-     "s": 219.433,
-     "e": 222.975,
+     "s": 219.444,
+     "e": 222.986,
      "text": "You can add a document or folder right here, open it"
     },
     {
-     "s": 222.912,
-     "e": 226.192,
+     "s": 222.923,
+     "e": 226.203,
      "text": "in a split beside the one you are writing, or rename"
     },
     {
-     "s": 226.086,
-     "e": 226.627,
+     "s": 226.097,
+     "e": 226.638,
      "text": "it."
     },
     {
-     "s": 227.381,
-     "e": 229.991,
+     "s": 227.392,
+     "e": 230.002,
      "text": "And at the bottom, Move to trash."
     },
     {
-     "s": 230.189,
-     "e": 233.73,
+     "s": 230.2,
+     "e": 233.741,
      "text": "GitScribe asks you to confirm, then moves the file into the"
     },
     {
-     "s": 233.667,
-     "e": 235.991,
+     "s": 233.678,
+     "e": 236.002,
      "text": "project's hidden trash folder."
     },
     {
-     "s": 235.884,
-     "e": 239.556,
+     "s": 235.895,
+     "e": 239.567,
      "text": "It is kept there, and in the project history, so nothing"
     },
     {
-     "s": 239.493,
-     "e": 241.904,
+     "s": 239.504,
+     "e": 241.915,
      "text": "is lost and it can be recovered."
     },
     {
-     "s": 242.679,
-     "e": 247.525,
+     "s": 242.69,
+     "e": 247.536,
      "text": "Below the tree are your collections: saved searches that gather documents"
     },
     {
-     "s": 247.462,
-     "e": 249.09,
+     "s": 247.473,
+     "e": 249.101,
      "text": "from across the project."
     },
     {
-     "s": 249.765,
-     "e": 253.48,
+     "s": 249.775,
+     "e": 253.49,
      "text": "Click Act One drafts, and the binder lists every scene in"
     },
     {
-     "s": 253.374,
-     "e": 254.35,
+     "s": 253.384,
+     "e": 254.36,
      "text": "the manuscript."
     },
     {
-     "s": 254.635,
-     "e": 256.698,
+     "s": 254.645,
+     "e": 256.708,
      "text": "Clear the search to get your tree back."
     },
     {
-     "s": 256.982,
-     "e": 259.828,
+     "s": 256.992,
+     "e": 259.838,
      "text": "You will learn to build your own in the search lesson."
     },
     {
-     "s": 260.606,
-     "e": 264.408,
+     "s": 260.616,
+     "e": 264.418,
      "text": "So that is the binder: folders you can click into or"
     },
     {
-     "s": 264.345,
-     "e": 268.843,
+     "s": 264.355,
+     "e": 268.853,
      "text": "expand, templates for every kind of game document, and drag and"
     },
     {
-     "s": 268.78,
-     "e": 271.104,
+     "s": 268.79,
+     "e": 271.114,
      "text": "drop to keep it all in order."
     },
     {
-     "s": 271.041,
-     "e": 273.712,
+     "s": 271.051,
+     "e": 273.722,
      "text": "Next, we will start writing in the editor."
     }
    ],
@@ -2845,12 +2845,12 @@ window.COURSE = {
     {
      "keys": "Meta+b",
      "does": "Bold",
-     "t": 83.606
+     "t": 83.594
     },
     {
      "keys": "Meta+i",
      "does": "Italic",
-     "t": 36.88
+     "t": 36.885
     },
     {
      "keys": "Meta+u",
@@ -2860,17 +2860,17 @@ window.COURSE = {
     {
      "keys": "Meta+s",
      "does": "Save now",
-     "t": 180.452
+     "t": 180.448
     },
     {
      "keys": "Meta+z",
      "does": "Undo",
-     "t": 63.906
+     "t": 63.907
     },
     {
      "keys": "Meta+Shift+f",
      "does": "Focus mode (Esc exits)",
-     "t": 214.663
+     "t": 214.656
     }
    ],
    "related": [
@@ -2878,62 +2878,62 @@ window.COURSE = {
     "04-inspector",
     "08-wiki-links"
    ],
-   "duration": 279.528,
+   "duration": 279.523,
    "chapters": [
     {
-     "t": 5.536,
+     "t": 5.539,
      "title": "Formatting text"
     },
     {
-     "t": 89.295,
+     "t": 89.294,
      "title": "Markdown shortcuts"
     },
     {
-     "t": 124.486,
+     "t": 124.485,
      "title": "Images"
     },
     {
-     "t": 167.433,
+     "t": 167.43,
      "title": "Saving and spelling"
     },
     {
-     "t": 212.226,
+     "t": 212.221,
      "title": "Focus, split and theme"
     }
    ],
    "transcript": [
     {
-     "t": 5.536,
+     "t": 5.539,
      "chapter": "Formatting text",
      "text": "The editor is where the writing happens. In this lesson you will format text, add images, and see how GitScribe keeps your work safe while you type. Every scene, character and quest uses this same editor. I have opened a scene from act one, The Inn That Waited."
     },
     {
-     "t": 25.746,
+     "t": 25.748,
      "chapter": "Formatting text",
      "text": "It works like any word processor. Double-click a word, then use the toolbar to make it bold."
     },
     {
-     "t": 32.838,
+     "t": 32.84,
      "chapter": "Formatting text",
      "text": "Or use the shortcuts you already know. Command I for italic, command U for underline."
     },
     {
-     "t": 40.276,
+     "t": 40.278,
      "chapter": "Formatting text",
      "text": "The toolbar also has headings, lists, quotes, links and dividers, plus undo and redo at the end."
     },
     {
-     "t": 49.727,
+     "t": 49.729,
      "chapter": "Formatting text",
      "text": "And the paragraph button, at the far left, turns any heading or list back into plain text."
     },
     {
-     "t": 56.992,
+     "t": 56.994,
      "chapter": "Formatting text",
      "text": "The code block keeps text exactly as typed, like a line of game data for the engine team. I will undo that for now."
     },
     {
-     "t": 65.9,
+     "t": 65.902,
      "chapter": "Formatting text",
      "text": "The link button links to a web page. To link to another document in your project, like a character or a location, you type two square brackets instead. That gets its own lesson."
     },
@@ -2943,7 +2943,7 @@ window.COURSE = {
      "text": "Undo works on anything you change in the text. Say I bold a word by accident. Command Z undoes it, and shift command Z puts it back."
     },
     {
-     "t": 89.295,
+     "t": 89.294,
      "chapter": "Markdown shortcuts",
      "text": "Faster still, you can type Markdown and the editor formats it as you go. At the end of the scene, I will add notes for the level designer."
     },
@@ -2958,7 +2958,7 @@ window.COURSE = {
      "text": "A dash and a space start a bulleted list. Press Enter twice to leave it."
     },
     {
-     "t": 109.956,
+     "t": 109.955,
      "chapter": "Markdown shortcuts",
      "text": "And a greater-than sign makes a quote, handy for a line you want to stand out."
     },
@@ -2968,185 +2968,185 @@ window.COURSE = {
      "text": "Behind the scenes, all of this is saved as plain Markdown, so it reads cleanly in any text editor, or on GitHub."
     },
     {
-     "t": 124.486,
+     "t": 124.485,
      "chapter": "Images",
      "text": "Images go straight into the text. Copy a picture from anywhere, and paste it."
     },
     {
-     "t": 130.875,
+     "t": 130.874,
      "chapter": "Images",
      "text": "Or drag one in from your desktop. Drop it below the text, and it is added at the end."
     },
     {
-     "t": 137.372,
+     "t": 137.37,
      "chapter": "Images",
      "text": "Either way, GitScribe copies the file into the project's assets folder and links to it, so the image travels with your writing when you sync."
     },
     {
-     "t": 147.077,
+     "t": 147.075,
      "chapter": "Images",
      "text": "Images work this way in every kind of document: concept art in a pitch, a map in a location, reference shots in your research folder."
     },
     {
-     "t": 157.386,
+     "t": 157.382,
      "chapter": "Images",
      "text": "One tip: very large images, over five megabytes, make a project slow to sync, so GitScribe reminds you to shrink them."
     },
     {
-     "t": 167.433,
+     "t": 167.43,
      "chapter": "Saving and spelling",
      "text": "Notice there is no save button. Watch the status bar while I add a word. It says Unsaved, then Saved a moment after I stop typing."
     },
     {
-     "t": 178.45,
+     "t": 178.447,
      "chapter": "Saving and spelling",
      "text": "If you like the reassurance, command S saves right away. A version is also recorded every few minutes, and whenever you switch to another app, so you can always go back."
     },
     {
-     "t": 190.597,
+     "t": 190.593,
      "chapter": "Saving and spelling",
      "text": "Next to that, the session counter has been adding up the words I typed in this lesson, a small reward for every sitting."
     },
     {
-     "t": 198.918,
+     "t": 198.913,
      "chapter": "Saving and spelling",
      "text": "Spelling is checked as you write. A misspelled word gets a red underline. Right-click it, and your system's spelling menu offers suggestions."
     },
     {
-     "t": 208.964,
+     "t": 208.957,
      "chapter": "Saving and spelling",
      "text": "I will just fix it by hand."
     },
     {
-     "t": 212.226,
+     "t": 212.221,
      "chapter": "Focus, split and theme",
      "text": "When you just want to write, press shift command F for focus mode. The binder, inspector and toolbar disappear, and only the page is left. Press Escape to come back, or use the circle button in the top bar."
     },
     {
-     "t": 227.584,
+     "t": 227.579,
      "chapter": "Focus, split and theme",
      "text": "To write with a reference beside you, right-click another document in the binder, like Mira Vale, and choose Open in split."
     },
     {
-     "t": 236.854,
+     "t": 236.85,
      "chapter": "Focus, split and theme",
      "text": "Now her voice notes sit next to your scene, and both sides are fully editable. The toolbar follows your cursor, so it formats whichever side you clicked last. Close the split when you are done."
     },
     {
-     "t": 249.852,
+     "t": 249.849,
      "chapter": "Focus, split and theme",
      "text": "And if you prefer writing on a light page, the sun button switches the whole app to a light theme. GitScribe remembers your choice. I will switch back to dark."
     },
     {
-     "t": 260.869,
+     "t": 260.866,
      "chapter": "Focus, split and theme",
      "text": "That is the editor: formatting, Markdown shortcuts, images, and saving you never have to think about. Next, we will look at the inspector and the details behind each document."
     }
    ],
    "cues": [
     {
-     "s": 5.623,
-     "e": 8.512,
+     "s": 5.626,
+     "e": 8.515,
      "text": "The editor is where the writing happens."
     },
     {
-     "s": 8.666,
-     "e": 12.99,
+     "s": 8.669,
+     "e": 12.993,
      "text": "In this lesson you will format text, add images, and see"
     },
     {
-     "s": 12.927,
-     "e": 15.947,
+     "s": 12.93,
+     "e": 15.95,
      "text": "how GitScribe keeps your work safe while you type."
     },
     {
-     "s": 16.406,
-     "e": 21.034,
+     "s": 16.409,
+     "e": 21.037,
      "text": "Every scene, character and quest uses this same editor."
     },
     {
-     "s": 21.188,
-     "e": 24.295,
+     "s": 21.191,
+     "e": 24.298,
      "text": "I have opened a scene from act one, The Inn That"
     },
     {
-     "s": 24.232,
-     "e": 25.164,
+     "s": 24.235,
+     "e": 25.167,
      "text": "Waited."
     },
     {
-     "s": 25.833,
-     "e": 28.2,
+     "s": 25.835,
+     "e": 28.202,
      "text": "It works like any word processor."
     },
     {
-     "s": 28.355,
-     "e": 32.244,
+     "s": 28.357,
+     "e": 32.246,
      "text": "Double-click a word, then use the toolbar to make it bold."
     },
     {
-     "s": 32.925,
-     "e": 35.51,
+     "s": 32.927,
+     "e": 35.512,
      "text": "Or use the shortcuts you already know."
     },
     {
-     "s": 35.621,
-     "e": 39.684,
+     "s": 35.623,
+     "e": 39.686,
      "text": "Command I for italic, command U for underline."
     },
     {
-     "s": 40.425,
-     "e": 46.774,
+     "s": 40.427,
+     "e": 46.776,
      "text": "The toolbar also has headings, lists, quotes, links and dividers, plus"
     },
     {
-     "s": 46.798,
-     "e": 49.122,
+     "s": 46.8,
+     "e": 49.124,
      "text": "undo and redo at the end."
     },
     {
-     "s": 49.814,
-     "e": 54.051,
+     "s": 49.816,
+     "e": 54.053,
      "text": "And the paragraph button, at the far left, turns any heading"
     },
     {
-     "s": 53.988,
-     "e": 56.399,
+     "s": 53.99,
+     "e": 56.401,
      "text": "or list back into plain text."
     },
     {
-     "s": 57.079,
-     "e": 61.055,
+     "s": 57.081,
+     "e": 61.057,
      "text": "The code block keeps text exactly as typed, like a line"
     },
     {
-     "s": 60.949,
-     "e": 63.099,
+     "s": 60.951,
+     "e": 63.101,
      "text": "of game data for the engine team."
     },
     {
-     "s": 63.253,
-     "e": 65.316,
+     "s": 63.255,
+     "e": 65.318,
      "text": "I will undo that for now."
     },
     {
-     "s": 66.074,
-     "e": 68.702,
+     "s": 66.076,
+     "e": 68.704,
      "text": "The link button links to a web page."
     },
     {
-     "s": 68.857,
-     "e": 72.485,
+     "s": 68.859,
+     "e": 72.487,
      "text": "To link to another document in your project, like a character"
     },
     {
-     "s": 72.422,
-     "e": 76.354,
+     "s": 72.424,
+     "e": 76.356,
      "text": "or a location, you type two square brackets instead."
     },
     {
-     "s": 76.509,
-     "e": 78.224,
+     "s": 76.511,
+     "e": 78.226,
      "text": "That gets its own lesson."
     },
     {
@@ -3165,23 +3165,23 @@ window.COURSE = {
      "text": "Command Z undoes it, and shift command Z puts it back."
     },
     {
-     "s": 89.469,
-     "e": 93.793,
+     "s": 89.468,
+     "e": 93.792,
      "text": "Faster still, you can type Markdown and the editor formats it"
     },
     {
-     "s": 93.73,
-     "e": 94.923,
+     "s": 93.729,
+     "e": 94.922,
      "text": "as you go."
     },
     {
-     "s": 94.86,
-     "e": 97.445,
+     "s": 94.859,
+     "e": 97.444,
      "text": "At the end of the scene, I will add notes for"
     },
     {
-     "s": 97.338,
-     "e": 98.662,
+     "s": 97.337,
+     "e": 98.661,
      "text": "the level designer."
     },
     {
@@ -3200,13 +3200,13 @@ window.COURSE = {
      "text": "Press Enter twice to leave it."
     },
     {
-     "s": 110.105,
-     "e": 113.671,
+     "s": 110.104,
+     "e": 113.67,
      "text": "And a greater-than sign makes a quote, handy for a line"
     },
     {
-     "s": 113.565,
-     "e": 115.063,
+     "s": 113.564,
+     "e": 115.062,
      "text": "you want to stand out."
     },
     {
@@ -3220,238 +3220,238 @@ window.COURSE = {
      "text": "so it reads cleanly in any text editor, or on GitHub."
     },
     {
-     "s": 124.573,
-     "e": 127.158,
+     "s": 124.572,
+     "e": 127.157,
      "text": "Images go straight into the text."
     },
     {
-     "s": 127.269,
-     "e": 130.288,
+     "s": 127.268,
+     "e": 130.287,
      "text": "Copy a picture from anywhere, and paste it."
     },
     {
-     "s": 130.962,
-     "e": 133.025,
+     "s": 130.961,
+     "e": 133.024,
      "text": "Or drag one in from your desktop."
     },
     {
-     "s": 133.31,
-     "e": 136.155,
+     "s": 133.309,
+     "e": 136.154,
      "text": "Drop it below the text, and it is added at the"
     },
     {
-     "s": 136.092,
-     "e": 136.764,
+     "s": 136.091,
+     "e": 136.763,
      "text": "end."
     },
     {
-     "s": 137.459,
-     "e": 142.305,
+     "s": 137.457,
+     "e": 142.303,
      "text": "Either way, GitScribe copies the file into the project's assets folder"
     },
     {
-     "s": 142.242,
-     "e": 145.522,
+     "s": 142.24,
+     "e": 145.52,
      "text": "and links to it, so the image travels with your writing"
     },
     {
-     "s": 145.459,
-     "e": 146.479,
+     "s": 145.457,
+     "e": 146.477,
      "text": "when you sync."
     },
     {
-     "s": 147.164,
-     "e": 151.488,
+     "s": 147.162,
+     "e": 151.486,
      "text": "Images work this way in every kind of document: concept art"
     },
     {
-     "s": 151.381,
-     "e": 155.401,
+     "s": 151.379,
+     "e": 155.399,
      "text": "in a pitch, a map in a location, reference shots in"
     },
     {
-     "s": 155.338,
-     "e": 156.792,
+     "s": 155.336,
+     "e": 156.79,
      "text": "your research folder."
     },
     {
-     "s": 157.56,
-     "e": 163.014,
+     "s": 157.556,
+     "e": 163.01,
      "text": "One tip: very large images, over five megabytes, make a project"
     },
     {
-     "s": 162.951,
-     "e": 166.84,
+     "s": 162.947,
+     "e": 166.836,
      "text": "slow to sync, so GitScribe reminds you to shrink them."
     },
     {
-     "s": 167.694,
-     "e": 170.061,
+     "s": 167.691,
+     "e": 170.058,
      "text": "Notice there is no save button."
     },
     {
-     "s": 170.216,
-     "e": 172.887,
+     "s": 170.213,
+     "e": 172.884,
      "text": "Watch the status bar while I add a word."
     },
     {
-     "s": 172.998,
-     "e": 177.844,
+     "s": 172.995,
+     "e": 177.841,
      "text": "It says Unsaved, then Saved a moment after I stop typing."
     },
     {
-     "s": 178.537,
-     "e": 182.904,
+     "s": 178.534,
+     "e": 182.901,
      "text": "If you like the reassurance, command S saves right away."
     },
     {
-     "s": 183.059,
-     "e": 186.861,
+     "s": 183.056,
+     "e": 186.858,
      "text": "A version is also recorded every few minutes, and whenever you"
     },
     {
-     "s": 186.841,
-     "e": 189.904,
+     "s": 186.838,
+     "e": 189.901,
      "text": "switch to another app, so you can always go back."
     },
     {
-     "s": 190.771,
-     "e": 194.138,
+     "s": 190.767,
+     "e": 194.134,
      "text": "Next to that, the session counter has been adding up the"
     },
     {
-     "s": 194.119,
-     "e": 197.53,
+     "s": 194.115,
+     "e": 197.526,
      "text": "words I typed in this lesson, a small reward for every"
     },
     {
-     "s": 197.467,
-     "e": 198.312,
+     "s": 197.463,
+     "e": 198.308,
      "text": "sitting."
     },
     {
-     "s": 199.092,
-     "e": 201.068,
+     "s": 199.087,
+     "e": 201.063,
      "text": "Spelling is checked as you write."
     },
     {
-     "s": 201.353,
-     "e": 204.111,
+     "s": 201.348,
+     "e": 204.106,
      "text": "A misspelled word gets a red underline."
     },
     {
-     "s": 204.222,
-     "e": 208.372,
+     "s": 204.217,
+     "e": 208.367,
      "text": "Right-click it, and your system's spelling menu offers suggestions."
     },
     {
-     "s": 209.225,
-     "e": 211.375,
+     "s": 209.218,
+     "e": 211.368,
      "text": "I will just fix it by hand."
     },
     {
-     "s": 212.313,
-     "e": 216.115,
+     "s": 212.308,
+     "e": 216.11,
      "text": "When you just want to write, press shift command F for"
     },
     {
-     "s": 216.052,
-     "e": 217.419,
+     "s": 216.047,
+     "e": 217.414,
      "text": "focus mode."
     },
     {
-     "s": 217.313,
-     "e": 221.941,
+     "s": 217.308,
+     "e": 221.936,
      "text": "The binder, inspector and toolbar disappear, and only the page is"
     },
     {
-     "s": 221.878,
-     "e": 222.898,
+     "s": 221.873,
+     "e": 222.893,
      "text": "left."
     },
     {
-     "s": 222.835,
-     "e": 225.941,
+     "s": 222.83,
+     "e": 225.936,
      "text": "Press Escape to come back, or use the circle button in"
     },
     {
-     "s": 225.878,
-     "e": 226.985,
+     "s": 225.873,
+     "e": 226.98,
      "text": "the top bar."
     },
     {
-     "s": 227.671,
-     "e": 231.734,
+     "s": 227.666,
+     "e": 231.729,
      "text": "To write with a reference beside you, right-click another document in"
     },
     {
-     "s": 231.627,
-     "e": 236.256,
+     "s": 231.622,
+     "e": 236.251,
      "text": "the binder, like Mira Vale, and choose Open in split."
     },
     {
-     "s": 237.028,
-     "e": 240.308,
+     "s": 237.024,
+     "e": 240.304,
      "text": "Now her voice notes sit next to your scene, and both"
     },
     {
-     "s": 240.245,
-     "e": 242.308,
+     "s": 240.241,
+     "e": 242.304,
      "text": "sides are fully editable."
     },
     {
-     "s": 242.245,
-     "e": 246.134,
+     "s": 242.241,
+     "e": 246.13,
      "text": "The toolbar follows your cursor, so it formats whichever side you"
     },
     {
-     "s": 246.115,
-     "e": 247.352,
+     "s": 246.111,
+     "e": 247.348,
      "text": "clicked last."
     },
     {
-     "s": 247.289,
-     "e": 249.265,
+     "s": 247.285,
+     "e": 249.261,
      "text": "Close the split when you are done."
     },
     {
-     "s": 250.001,
-     "e": 253.132,
+     "s": 249.998,
+     "e": 253.129,
      "text": "And if you prefer writing on a light page, the sun"
     },
     {
-     "s": 253.069,
-     "e": 255.959,
+     "s": 253.066,
+     "e": 255.956,
      "text": "button switches the whole app to a light theme."
     },
     {
-     "s": 256.113,
-     "e": 258.306,
+     "s": 256.11,
+     "e": 258.303,
      "text": "GitScribe remembers your choice."
     },
     {
-     "s": 258.461,
-     "e": 260.263,
+     "s": 258.458,
+     "e": 260.26,
      "text": "I will switch back to dark."
     },
     {
-     "s": 261.043,
-     "e": 267.193,
+     "s": 261.04,
+     "e": 267.19,
      "text": "That is the editor: formatting, Markdown shortcuts, images, and saving you"
     },
     {
-     "s": 267.217,
-     "e": 269.193,
+     "s": 267.214,
+     "e": 269.19,
      "text": "never have to think about."
     },
     {
-     "s": 269.13,
-     "e": 272.584,
+     "s": 269.127,
+     "e": 272.581,
      "text": "Next, we will look at the inspector and the details behind"
     },
     {
-     "s": 272.521,
-     "e": 273.715,
+     "s": 272.518,
+     "e": 273.712,
      "text": "each document."
     }
    ],
@@ -3476,7 +3476,7 @@ window.COURSE = {
     {
      "keys": "Enter",
      "does": "Add a tag or list item",
-     "t": 82.879
+     "t": 82.946
     },
     {
      "keys": "Backspace",
@@ -3491,37 +3491,37 @@ window.COURSE = {
     "08-wiki-links",
     "13-review"
    ],
-   "duration": 280.842,
+   "duration": 280.884,
    "chapters": [
     {
-     "t": 5.536,
+     "t": 5.538,
      "title": "Details at a glance"
     },
     {
-     "t": 78.699,
+     "t": 78.74,
      "title": "Tags and types"
     },
     {
-     "t": 114.548,
+     "t": 114.585,
      "title": "Fields for each type"
     },
     {
-     "t": 198.295,
+     "t": 198.331,
      "title": "Notes and the other tabs"
     },
     {
-     "t": 224.378,
+     "t": 224.413,
      "title": "Word targets"
     }
    ],
    "transcript": [
     {
-     "t": 5.536,
+     "t": 5.538,
      "chapter": "Details at a glance",
      "text": "The inspector on the right holds everything about a document that is not the text itself. In this lesson, we will fill it in for a rough scene, Bells Beneath, and then for a character."
     },
     {
-     "t": 18.366,
+     "t": 18.367,
      "chapter": "Details at a glance",
      "text": "Start with the synopsis: a sentence or two on what happens. It shows on the corkboard cards, so you can scan a whole act without opening a single scene."
     },
@@ -3536,155 +3536,155 @@ window.COURSE = {
      "text": "One status is special. Locked marks the text as final: it becomes read-only until someone unlocks it, while the inspector fields stay editable. The review lesson covers that."
     },
     {
-     "t": 54.613,
+     "t": 54.612,
      "chapter": "Details at a glance",
      "text": "The label says what kind of content it is: main story, side content, world, a placeholder, or cut. Each label has a colour, shown as a dot in the binder."
     },
     {
-     "t": 68.105,
+     "t": 68.133,
      "chapter": "Details at a glance",
      "text": "Watch the dot as I switch this scene to Main story. It is really optional, though, so I will set it back to Side content."
     },
     {
-     "t": 78.699,
+     "t": 78.74,
      "chapter": "Tags and types",
      "text": "Tags are free-form keywords. Type one and press Enter. They are useful for searches, like every scene tagged with the bell."
     },
     {
-     "t": 88.666,
+     "t": 88.706,
      "chapter": "Tags and types",
      "text": "To remove one, click its little cross, or press backspace in the empty box."
     },
     {
-     "t": 95.055,
+     "t": 95.094,
      "chapter": "Tags and types",
      "text": "The type says what kind of document this is. If you started something as a note and it grew into a scene, change it here, and the fields below change to match."
     },
     {
-     "t": 106.326,
+     "t": 106.364,
      "chapter": "Tags and types",
      "text": "A scene, for example, asks for a point of view character, a location, and the characters who appear in it."
     },
     {
-     "t": 114.548,
+     "t": 114.585,
      "chapter": "Fields for each type",
      "text": "Let's look at a character. I will open Mira Vale."
     },
     {
-     "t": 119.286,
+     "t": 119.323,
      "chapter": "Fields for each type",
      "text": "Characters get a portrait. To replace it, click Remove, then click the empty box and pick a picture in the window that opens."
     },
     {
-     "t": 128.56,
+     "t": 128.597,
      "chapter": "Fields for each type",
      "text": "Role and speaker ID are plain text. The speaker ID is the name used in dialogue scripts, so lines written for Mira find their way back to this page."
     },
     {
-     "t": 139.823,
+     "t": 139.86,
      "chapter": "Fields for each type",
      "text": "Faction is a link field. You type the title of another document, here The Lamplighters, and GitScribe connects the two."
     },
     {
-     "t": 149.194,
+     "t": 149.231,
      "chapter": "Fields for each type",
      "text": "Relationships are a list. Each one is a name, a colon, and how they relate. I will add Sister Ilse, who Mira does not trust."
     },
     {
-     "t": 160.121,
+     "t": 160.16,
      "chapter": "Fields for each type",
      "text": "These connections feed the relationship map and the Links tab, which you will meet in later lessons."
     },
     {
-     "t": 167.13,
+     "t": 167.167,
      "chapter": "Fields for each type",
      "text": "Quests work the same way. In The Bell of Saint Aurel, the quest giver is Sister Ilse, and the prerequisites list the two quests the player must finish first."
     },
     {
-     "t": 178.735,
+     "t": 178.772,
      "chapter": "Fields for each type",
      "text": "Fill those in, and the quest flow board can draw your quests in the order the player unlocks them. Rewards, like The Warden's Key, are a simple list."
     },
     {
-     "t": 189.299,
+     "t": 189.336,
      "chapter": "Fields for each type",
      "text": "Every one of these fields is saved as plain text at the top of the document's Markdown file, so nothing is hidden in a database."
     },
     {
-     "t": 198.295,
+     "t": 198.331,
      "chapter": "Notes and the other tabs",
      "text": "The Notes tab is a scratch pad for the document: research, reminders, ideas you are not ready to use. It is saved with the document, but it is not part of the text you compile."
     },
     {
-     "t": 211.551,
+     "t": 211.586,
      "chapter": "Notes and the other tabs",
      "text": "The other tabs get their own lessons. Links shows what connects to this document, Comments holds your team's review notes, and History lets you compare and restore older versions."
     },
     {
-     "t": 224.378,
+     "t": 224.413,
      "chapter": "Word targets",
      "text": "Back to our scene, and the Details tab. Writing to a length? Put a word target here. I will aim for six hundred words."
     },
     {
-     "t": 234.337,
+     "t": 234.372,
      "chapter": "Word targets",
      "text": "Right next to it, Words shows how many you have now."
     },
     {
-     "t": 239.244,
+     "t": 239.279,
      "chapter": "Word targets",
      "text": "A progress bar appears under the title, and fills as you write."
     },
     {
-     "t": 244.433,
+     "t": 244.468,
      "chapter": "Word targets",
      "text": "For a goal across everything you write today, click the session counter in the status bar, and enter a number. I will set five hundred."
     },
     {
-     "t": 254.413,
+     "t": 254.455,
      "chapter": "Word targets",
      "text": "Now the status bar shows your progress toward that goal as you work."
     },
     {
-     "t": 259.401,
+     "t": 259.442,
      "chapter": "Word targets",
      "text": "That is the inspector: a synopsis, status and tags for every document, fields shaped to each type, notes, and targets to keep you moving. Next, we will see all that come together in the corkboard and outliner."
     }
    ],
    "cues": [
     {
-     "s": 5.623,
-     "e": 9.338,
+     "s": 5.625,
+     "e": 9.34,
      "text": "The inspector on the right holds everything about a document that"
     },
     {
-     "s": 9.319,
-     "e": 11.512,
+     "s": 9.321,
+     "e": 11.514,
      "text": "is not the text itself."
     },
     {
-     "s": 11.449,
-     "e": 14.121,
+     "s": 11.451,
+     "e": 14.123,
      "text": "In this lesson, we will fill it in for a rough"
     },
     {
-     "s": 14.058,
-     "e": 17.773,
+     "s": 14.06,
+     "e": 17.775,
      "text": "scene, Bells Beneath, and then for a character."
     },
     {
-     "s": 18.627,
-     "e": 23.038,
+     "s": 18.628,
+     "e": 23.039,
      "text": "Start with the synopsis: a sentence or two on what happens."
     },
     {
-     "s": 22.975,
-     "e": 25.994,
+     "s": 22.976,
+     "e": 25.995,
      "text": "It shows on the corkboard cards, so you can scan a"
     },
     {
-     "s": 25.975,
-     "e": 28.603,
+     "s": 25.976,
+     "e": 28.604,
      "text": "whole act without opening a single scene."
     },
     {
@@ -3723,348 +3723,348 @@ window.COURSE = {
      "text": "The review lesson covers that."
     },
     {
-     "s": 54.7,
-     "e": 58.937,
+     "s": 54.699,
+     "e": 58.936,
      "text": "The label says what kind of content it is: main story,"
     },
     {
-     "s": 58.874,
-     "e": 62.937,
+     "s": 58.873,
+     "e": 62.936,
      "text": "side content, world, a placeholder, or cut."
     },
     {
-     "s": 63.309,
-     "e": 66.415,
+     "s": 63.308,
+     "e": 66.414,
      "text": "Each label has a colour, shown as a dot in the"
     },
     {
-     "s": 66.352,
-     "e": 67.198,
+     "s": 66.351,
+     "e": 67.197,
      "text": "binder."
     },
     {
-     "s": 68.279,
-     "e": 71.864,
+     "s": 68.307,
+     "e": 71.892,
      "text": "Watch the dot as I switch this scene to Main story."
     },
     {
-     "s": 72.018,
-     "e": 75.125,
+     "s": 72.046,
+     "e": 75.153,
      "text": "It is really optional, though, so I will set it back"
     },
     {
-     "s": 75.062,
-     "e": 76.342,
+     "s": 75.09,
+     "e": 76.37,
      "text": "to Side content."
     },
     {
-     "s": 78.786,
-     "e": 81.284,
+     "s": 78.827,
+     "e": 81.325,
      "text": "Tags are free-form keywords."
     },
     {
-     "s": 81.395,
-     "e": 83.501,
+     "s": 81.436,
+     "e": 83.542,
      "text": "Type one and press Enter."
     },
     {
-     "s": 83.656,
-     "e": 87.371,
+     "s": 83.697,
+     "e": 87.412,
      "text": "They are useful for searches, like every scene tagged with the"
     },
     {
-     "s": 87.308,
-     "e": 88.066,
+     "s": 87.349,
+     "e": 88.107,
      "text": "bell."
     },
     {
-     "s": 88.753,
-     "e": 93.251,
+     "s": 88.793,
+     "e": 93.291,
      "text": "To remove one, click its little cross, or press backspace in"
     },
     {
-     "s": 93.188,
-     "e": 94.468,
+     "s": 93.228,
+     "e": 94.508,
      "text": "the empty box."
     },
     {
-     "s": 95.142,
-     "e": 98.118,
+     "s": 95.181,
+     "e": 98.157,
      "text": "The type says what kind of document this is."
     },
     {
-     "s": 98.272,
-     "e": 101.031,
+     "s": 98.311,
+     "e": 101.07,
      "text": "If you started something as a note and it grew into"
     },
     {
-     "s": 100.968,
-     "e": 104.944,
+     "s": 101.007,
+     "e": 104.983,
      "text": "a scene, change it here, and the fields below change to"
     },
     {
-     "s": 104.881,
-     "e": 105.727,
+     "s": 104.92,
+     "e": 105.766,
      "text": "match."
     },
     {
-     "s": 106.413,
-     "e": 110.737,
+     "s": 106.451,
+     "e": 110.775,
      "text": "A scene, for example, asks for a point of view character,"
     },
     {
-     "s": 110.63,
-     "e": 113.954,
+     "s": 110.668,
+     "e": 113.992,
      "text": "a location, and the characters who appear in it."
     },
     {
-     "s": 114.722,
-     "e": 116.176,
+     "s": 114.759,
+     "e": 116.213,
      "text": "Let's look at a character."
     },
     {
-     "s": 116.635,
-     "e": 118.698,
+     "s": 116.672,
+     "e": 118.735,
      "text": "I will open Mira Vale."
     },
     {
-     "s": 119.373,
-     "e": 121.262,
+     "s": 119.41,
+     "e": 121.299,
      "text": "Characters get a portrait."
     },
     {
-     "s": 121.373,
-     "e": 125.784,
+     "s": 121.41,
+     "e": 125.821,
      "text": "To replace it, click Remove, then click the empty box and"
     },
     {
-     "s": 125.721,
-     "e": 127.958,
+     "s": 125.758,
+     "e": 127.995,
      "text": "pick a picture in the window that opens."
     },
     {
-     "s": 128.734,
-     "e": 131.927,
+     "s": 128.771,
+     "e": 131.964,
      "text": "Role and speaker ID are plain text."
     },
     {
-     "s": 132.038,
-     "e": 135.927,
+     "s": 132.075,
+     "e": 135.964,
      "text": "The speaker ID is the name used in dialogue scripts, so"
     },
     {
-     "s": 135.951,
-     "e": 139.232,
+     "s": 135.988,
+     "e": 139.269,
      "text": "lines written for Mira find their way back to this page."
     },
     {
-     "s": 139.997,
-     "e": 142.06,
+     "s": 140.034,
+     "e": 142.097,
      "text": "Faction is a link field."
     },
     {
-     "s": 142.171,
-     "e": 146.582,
+     "s": 142.208,
+     "e": 146.619,
      "text": "You type the title of another document, here The Lamplighters, and"
     },
     {
-     "s": 146.606,
-     "e": 148.495,
+     "s": 146.643,
+     "e": 148.532,
      "text": "GitScribe connects the two."
     },
     {
-     "s": 149.281,
-     "e": 151.518,
+     "s": 149.318,
+     "e": 151.555,
      "text": "Relationships are a list."
     },
     {
-     "s": 151.629,
-     "e": 155.257,
+     "s": 151.666,
+     "e": 155.294,
      "text": "Each one is a name, a colon, and how they relate."
     },
     {
-     "s": 155.629,
-     "e": 159.518,
+     "s": 155.666,
+     "e": 159.555,
      "text": "I will add Sister Ilse, who Mira does not trust."
     },
     {
-     "s": 160.208,
-     "e": 164.706,
+     "s": 160.247,
+     "e": 164.745,
      "text": "These connections feed the relationship map and the Links tab, which"
     },
     {
-     "s": 164.599,
-     "e": 166.532,
+     "s": 164.638,
+     "e": 166.571,
      "text": "you will meet in later lessons."
     },
     {
-     "s": 167.217,
-     "e": 169.715,
+     "s": 167.254,
+     "e": 169.752,
      "text": "Quests work the same way."
     },
     {
-     "s": 169.652,
-     "e": 172.845,
+     "s": 169.689,
+     "e": 172.882,
      "text": "In The Bell of Saint Aurel, the quest giver is Sister"
     },
     {
-     "s": 172.782,
-     "e": 177.019,
+     "s": 172.819,
+     "e": 177.056,
      "text": "Ilse, and the prerequisites list the two quests the player must"
     },
     {
-     "s": 176.956,
-     "e": 178.15,
+     "s": 176.993,
+     "e": 178.187,
      "text": "finish first."
     },
     {
-     "s": 178.909,
-     "e": 182.102,
+     "s": 178.946,
+     "e": 182.139,
      "text": "Fill those in, and the quest flow board can draw your"
     },
     {
-     "s": 182.039,
-     "e": 184.755,
+     "s": 182.076,
+     "e": 184.792,
      "text": "quests in the order the player unlocks them."
     },
     {
-     "s": 184.909,
-     "e": 188.711,
+     "s": 184.946,
+     "e": 188.748,
      "text": "Rewards, like The Warden's Key, are a simple list."
     },
     {
-     "s": 189.386,
-     "e": 192.579,
+     "s": 189.423,
+     "e": 192.616,
      "text": "Every one of these fields is saved as plain text at"
     },
     {
-     "s": 192.516,
-     "e": 196.492,
+     "s": 192.553,
+     "e": 196.529,
      "text": "the top of the document's Markdown file, so nothing is hidden"
     },
     {
-     "s": 196.386,
-     "e": 197.71,
+     "s": 196.423,
+     "e": 197.747,
      "text": "in a database."
     },
     {
-     "s": 198.382,
-     "e": 202.706,
+     "s": 198.418,
+     "e": 202.742,
      "text": "The Notes tab is a scratch pad for the document: research,"
     },
     {
-     "s": 202.686,
-     "e": 206.054,
+     "s": 202.722,
+     "e": 206.09,
      "text": "reminders, ideas you are not ready to use."
     },
     {
-     "s": 206.208,
-     "e": 209.228,
+     "s": 206.244,
+     "e": 209.264,
      "text": "It is saved with the document, but it is not part"
     },
     {
-     "s": 209.121,
-     "e": 210.88,
+     "s": 209.157,
+     "e": 210.916,
      "text": "of the text you compile."
     },
     {
-     "s": 211.638,
-     "e": 214.223,
+     "s": 211.673,
+     "e": 214.258,
      "text": "The other tabs get their own lessons."
     },
     {
-     "s": 214.334,
-     "e": 218.831,
+     "s": 214.369,
+     "e": 218.866,
      "text": "Links shows what connects to this document, Comments holds your team's"
     },
     {
-     "s": 218.855,
-     "e": 223.788,
+     "s": 218.89,
+     "e": 223.823,
      "text": "review notes, and History lets you compare and restore older versions."
     },
     {
-     "s": 224.552,
-     "e": 227.571,
+     "s": 224.587,
+     "e": 227.606,
      "text": "Back to our scene, and the Details tab."
     },
     {
-     "s": 227.943,
-     "e": 229.354,
+     "s": 227.978,
+     "e": 229.389,
      "text": "Writing to a length?"
     },
     {
-     "s": 229.421,
-     "e": 230.876,
+     "s": 229.456,
+     "e": 230.911,
      "text": "Put a word target here."
     },
     {
-     "s": 231.161,
-     "e": 233.745,
+     "s": 231.196,
+     "e": 233.78,
      "text": "I will aim for six hundred words."
     },
     {
-     "s": 234.511,
-     "e": 238.661,
+     "s": 234.546,
+     "e": 238.696,
      "text": "Right next to it, Words shows how many you have now."
     },
     {
-     "s": 239.331,
-     "e": 243.133,
+     "s": 239.366,
+     "e": 243.168,
      "text": "A progress bar appears under the title, and fills as you"
     },
     {
-     "s": 243.07,
-     "e": 243.829,
+     "s": 243.105,
+     "e": 243.864,
      "text": "write."
     },
     {
-     "s": 244.607,
-     "e": 248.67,
+     "s": 244.642,
+     "e": 248.705,
      "text": "For a goal across everything you write today, click the session"
     },
     {
-     "s": 248.607,
-     "e": 251.887,
+     "s": 248.642,
+     "e": 251.922,
      "text": "counter in the status bar, and enter a number."
     },
     {
-     "s": 251.781,
-     "e": 253.626,
+     "s": 251.816,
+     "e": 253.661,
      "text": "I will set five hundred."
     },
     {
-     "s": 254.587,
-     "e": 258.041,
+     "s": 254.629,
+     "e": 258.083,
      "text": "Now the status bar shows your progress toward that goal as"
     },
     {
-     "s": 257.978,
-     "e": 258.824,
+     "s": 258.02,
+     "e": 258.866,
      "text": "you work."
     },
     {
-     "s": 259.575,
-     "e": 264.594,
+     "s": 259.616,
+     "e": 264.635,
      "text": "That is the inspector: a synopsis, status and tags for every"
     },
     {
-     "s": 264.531,
-     "e": 269.377,
+     "s": 264.572,
+     "e": 269.418,
      "text": "document, fields shaped to each type, notes, and targets to keep"
     },
     {
-     "s": 269.314,
-     "e": 270.594,
+     "s": 269.355,
+     "e": 270.635,
      "text": "you moving."
     },
     {
-     "s": 270.531,
-     "e": 273.899,
+     "s": 270.572,
+     "e": 273.94,
      "text": "Next, we will see all that come together in the corkboard"
     },
     {
-     "s": 273.836,
-     "e": 275.029,
+     "s": 273.877,
+     "e": 275.07,
      "text": "and outliner."
     }
    ],
@@ -4094,7 +4094,7 @@ window.COURSE = {
     {
      "keys": "Meta+Shift+f",
      "does": "Focus mode (works in Scrivenings too)",
-     "t": 232.151
+     "t": 232.13
     }
    ],
    "related": [
@@ -4102,26 +4102,26 @@ window.COURSE = {
     "04-inspector",
     "09-boards"
    ],
-   "duration": 295.041,
+   "duration": 295.023,
    "chapters": [
     {
      "t": 5.534,
      "title": "A folder at a glance"
     },
     {
-     "t": 42.174,
+     "t": 42.162,
      "title": "The corkboard"
     },
     {
-     "t": 119.916,
+     "t": 119.898,
      "title": "The outliner"
     },
     {
-     "t": 195.513,
+     "t": 195.491,
      "title": "Scrivenings"
     },
     {
-     "t": 269.039,
+     "t": 269.021,
      "title": "Recap"
     }
    ],
@@ -4132,137 +4132,137 @@ window.COURSE = {
      "text": "Writing one scene at a time is great, until you need to see how the scenes fit together. In this lesson you will look at a whole folder three ways: as a corkboard, as an outliner, and as one long Scrivenings page."
     },
     {
-     "t": 21.49,
+     "t": 21.489,
      "chapter": "A folder at a glance",
      "text": "To get there, just click a folder in the binder. Manuscript is selected right now. Its only item is a subfolder, Act One, so it shows up as a card with its item count."
     },
     {
-     "t": 34.06,
+     "t": 34.059,
      "chapter": "A folder at a glance",
      "text": "Click a folder card to step inside. Here is Act One of Lanternfall, with five scenes."
     },
     {
-     "t": 42.174,
+     "t": 42.162,
      "chapter": "The corkboard",
      "text": "GitScribe opens a folder on the corkboard. Every document becomes an index card, like the ones you might pin above your desk."
     },
     {
-     "t": 50.915,
+     "t": 50.904,
      "chapter": "The corkboard",
      "text": "The card shows the title, then the synopsis, the one-line summary you wrote in the inspector. That is often all you need to remember what a scene does."
     },
     {
-     "t": 61.585,
+     "t": 61.573,
      "chapter": "The corkboard",
      "text": "Along the bottom you get the document type and its status, so you can tell at a glance which scenes are approved and which are still drafts."
     },
     {
-     "t": 70.95,
+     "t": 70.938,
      "chapter": "The corkboard",
      "text": "The coloured stripe is the label. Red marks the main story; blue marks side content, like this optional night scene, Bells Beneath."
     },
     {
-     "t": 81.173,
+     "t": 81.16,
      "chapter": "The corkboard",
      "text": "Now the useful part. Say you want that night scene to happen right after the first trip into the Quarter. Drag its card and drop it on the scene it should come before."
     },
     {
-     "t": 92.269,
+     "t": 92.255,
      "chapter": "The corkboard",
      "text": "The cards rearrange, and so does the binder. The order is saved in the project, so when you sync, your teammates see Act One in the same order you do."
     },
     {
-     "t": 103.282,
+     "t": 103.266,
      "chapter": "The corkboard",
      "text": "Click any card to open that scene in the editor. Click the folder again to come back to the board."
     },
     {
-     "t": 110.375,
+     "t": 110.358,
      "chapter": "The corkboard",
      "text": "Notice the synopsis field here in the inspector. That is where the card text comes from, so if you change it, the card changes too."
     },
     {
-     "t": 119.916,
+     "t": 119.898,
      "chapter": "The outliner",
      "text": "When you want details instead of cards, switch to the outliner. It is the same folder as a table: title, synopsis, type, status and label, one row per document."
     },
     {
-     "t": 133.374,
+     "t": 133.355,
      "chapter": "The outliner",
      "text": "Click a column heading to sort. Sorting by status puts every draft together, so you can see what still needs work before a review."
     },
     {
-     "t": 142.912,
+     "t": 142.893,
      "chapter": "The outliner",
      "text": "Sort by label to separate the main story from side content. Click the same heading again to reverse the order, and a third time to go back to your binder order."
     },
     {
-     "t": 154.182,
+     "t": 154.161,
      "chapter": "The outliner",
      "text": "The synopsis column is worth a second look. Reading it top to bottom gives you the plot of the whole act in a few seconds, which is handy before a pitch or a review meeting."
     },
     {
-     "t": 165.966,
+     "t": 165.944,
      "chapter": "The outliner",
      "text": "One thing to know: while a column is sorted, the outliner shows a flat list and skips subfolders. Here on Manuscript, the scenes sit inside Act One. Sort by title, and only the folder is left."
     },
     {
-     "t": 181.241,
+     "t": 181.219,
      "chapter": "The outliner",
      "text": "Click Title twice more to turn sorting off, and the full tree is back."
     },
     {
-     "t": 187.115,
+     "t": 187.092,
      "chapter": "The outliner",
      "text": "Like the corkboard, clicking a row opens that document. Click Act One in the binder to come back to the folder."
     },
     {
-     "t": 195.513,
+     "t": 195.491,
      "chapter": "Scrivenings",
      "text": "The third view is Scrivenings, a name borrowed from Scrivener. It shows every document in the folder as one continuous page."
     },
     {
-     "t": 205.22,
+     "t": 205.198,
      "chapter": "Scrivenings",
      "text": "This is how you read Act One straight through, the way a player would experience it, and catch the seams between scenes."
     },
     {
-     "t": 213.962,
+     "t": 213.94,
      "chapter": "Scrivenings",
      "text": "Each scene starts with a divider showing its title. Click the title to open just that scene on its own."
     },
     {
-     "t": 221.741,
+     "t": 221.719,
      "chapter": "Scrivenings",
      "text": "And you can write right here. Click into any section and type, with the same toolbar as the normal editor."
     },
     {
-     "t": 229.627,
+     "t": 229.607,
      "chapter": "Scrivenings",
      "text": "For a distraction-free read, press shift command F for focus mode. The binder slides away and Act One reads like a manuscript. Press escape to come back."
     },
     {
-     "t": 241.58,
+     "t": 241.559,
      "chapter": "Scrivenings",
      "text": "Behind the scenes, nothing is merged. Each section still saves to its own Markdown file, so the history, the comments and the binder stay exactly as they were."
     },
     {
-     "t": 253.81,
+     "t": 253.791,
      "chapter": "Scrivenings",
      "text": "Open the scene on its own, and there is the new line, saved in that file."
     },
     {
-     "t": 259.596,
+     "t": 259.578,
      "chapter": "Scrivenings",
      "text": "A small tip: comments only work in the single-document editor, so open a scene on its own when you want to leave a note on a line."
     },
     {
-     "t": 269.039,
+     "t": 269.021,
      "chapter": "Recap",
      "text": "So: click a folder for the corkboard and drag cards to reorder, switch to the outliner to sort, and use Scrivenings to read and write the whole folder as one page."
     },
     {
-     "t": 281.186,
+     "t": 281.168,
      "chapter": "Recap",
      "text": "Next, you will learn to find anything in your project with search, and save the searches you use most as collections."
     }
@@ -4294,398 +4294,398 @@ window.COURSE = {
      "text": "Scrivenings page."
     },
     {
-     "s": 21.577,
-     "e": 24.423,
+     "s": 21.576,
+     "e": 24.422,
      "text": "To get there, just click a folder in the binder."
     },
     {
-     "s": 24.968,
-     "e": 27.118,
+     "s": 24.967,
+     "e": 27.117,
      "text": "Manuscript is selected right now."
     },
     {
-     "s": 27.229,
-     "e": 31.292,
+     "s": 27.228,
+     "e": 31.291,
      "text": "Its only item is a subfolder, Act One, so it shows"
     },
     {
-     "s": 31.229,
-     "e": 33.466,
+     "s": 31.228,
+     "e": 33.465,
      "text": "up as a card with its item count."
     },
     {
-     "s": 34.147,
-     "e": 36.688,
+     "s": 34.146,
+     "e": 36.687,
      "text": "Click a folder card to step inside."
     },
     {
-     "s": 36.843,
-     "e": 40.819,
+     "s": 36.842,
+     "e": 40.818,
      "text": "Here is Act One of Lanternfall, with five scenes."
     },
     {
-     "s": 42.261,
-     "e": 44.933,
+     "s": 42.249,
+     "e": 44.921,
      "text": "GitScribe opens a folder on the corkboard."
     },
     {
-     "s": 45.304,
-     "e": 48.933,
+     "s": 45.292,
+     "e": 48.921,
      "text": "Every document becomes an index card, like the ones you might"
     },
     {
-     "s": 48.87,
-     "e": 50.324,
+     "s": 48.858,
+     "e": 50.312,
      "text": "pin above your desk."
     },
     {
-     "s": 51.002,
-     "e": 55.674,
+     "s": 50.991,
+     "e": 55.663,
      "text": "The card shows the title, then the synopsis, the one-line summary"
     },
     {
-     "s": 55.611,
-     "e": 57.5,
+     "s": 55.6,
+     "e": 57.489,
      "text": "you wrote in the inspector."
     },
     {
-     "s": 57.437,
-     "e": 60.195,
+     "s": 57.426,
+     "e": 60.184,
      "text": "That is often all you need to remember what a scene"
     },
     {
-     "s": 60.132,
-     "e": 60.978,
+     "s": 60.121,
+     "e": 60.967,
      "text": "does."
     },
     {
-     "s": 61.883,
-     "e": 65.561,
+     "s": 61.871,
+     "e": 65.549,
      "text": "Along the bottom you get the document type and its status,"
     },
     {
-     "s": 65.498,
-     "e": 68.518,
+     "s": 65.486,
+     "e": 68.506,
      "text": "so you can tell at a glance which scenes are approved"
     },
     {
-     "s": 68.455,
-     "e": 70.257,
+     "s": 68.443,
+     "e": 70.245,
      "text": "and which are still drafts."
     },
     {
-     "s": 71.099,
-     "e": 73.187,
+     "s": 71.087,
+     "e": 73.175,
      "text": "The coloured stripe is the label."
     },
     {
-     "s": 73.646,
-     "e": 77.883,
+     "s": 73.634,
+     "e": 77.871,
      "text": "Red marks the main story; blue marks side content, like this"
     },
     {
-     "s": 77.82,
-     "e": 80.578,
+     "s": 77.808,
+     "e": 80.566,
      "text": "optional night scene, Bells Beneath."
     },
     {
-     "s": 81.434,
-     "e": 82.801,
+     "s": 81.421,
+     "e": 82.788,
      "text": "Now the useful part."
     },
     {
-     "s": 83.26,
-     "e": 86.106,
+     "s": 83.247,
+     "e": 86.093,
      "text": "Say you want that night scene to happen right after the"
     },
     {
-     "s": 86.043,
-     "e": 87.714,
+     "s": 86.03,
+     "e": 87.701,
      "text": "first trip into the Quarter."
     },
     {
-     "s": 87.869,
-     "e": 90.714,
+     "s": 87.856,
+     "e": 90.701,
      "text": "Drag its card and drop it on the scene it should"
     },
     {
-     "s": 90.651,
-     "e": 91.671,
+     "s": 90.638,
+     "e": 91.658,
      "text": "come before."
     },
     {
-     "s": 92.356,
-     "e": 96.071,
+     "s": 92.342,
+     "e": 96.057,
      "text": "The cards rearrange, and so does the binder."
     },
     {
-     "s": 96.008,
-     "e": 99.289,
+     "s": 95.994,
+     "e": 99.275,
      "text": "The order is saved in the project, so when you sync,"
     },
     {
-     "s": 99.226,
-     "e": 102.68,
+     "s": 99.212,
+     "e": 102.666,
      "text": "your teammates see Act One in the same order you do."
     },
     {
-     "s": 103.369,
-     "e": 106.606,
+     "s": 103.353,
+     "e": 106.59,
      "text": "Click any card to open that scene in the editor."
     },
     {
-     "s": 106.76,
-     "e": 109.693,
+     "s": 106.744,
+     "e": 109.677,
      "text": "Click the folder again to come back to the board."
     },
     {
-     "s": 110.549,
-     "e": 113.699,
+     "s": 110.532,
+     "e": 113.682,
      "text": "Notice the synopsis field here in the inspector."
     },
     {
-     "s": 113.853,
-     "e": 116.873,
+     "s": 113.836,
+     "e": 116.856,
      "text": "That is where the card text comes from, so if you"
     },
     {
-     "s": 116.81,
-     "e": 119.047,
+     "s": 116.793,
+     "e": 119.03,
      "text": "change it, the card changes too."
     },
     {
-     "s": 120.003,
-     "e": 124.327,
+     "s": 119.985,
+     "e": 124.309,
      "text": "When you want details instead of cards, switch to the outliner."
     },
     {
-     "s": 124.438,
-     "e": 129.631,
+     "s": 124.42,
+     "e": 129.613,
      "text": "It is the same folder as a table: title, synopsis, type,"
     },
     {
-     "s": 129.568,
-     "e": 132.762,
+     "s": 129.55,
+     "e": 132.744,
      "text": "status and label, one row per document."
     },
     {
-     "s": 133.461,
-     "e": 135.35,
+     "s": 133.442,
+     "e": 135.331,
      "text": "Click a column heading to sort."
     },
     {
-     "s": 135.896,
-     "e": 139.872,
+     "s": 135.877,
+     "e": 139.853,
      "text": "Sorting by status puts every draft together, so you can see"
     },
     {
-     "s": 139.809,
-     "e": 142.307,
+     "s": 139.79,
+     "e": 142.288,
      "text": "what still needs work before a review."
     },
     {
-     "s": 143.086,
-     "e": 147.366,
+     "s": 143.067,
+     "e": 147.347,
      "text": "Sort by label to separate the main story from side content."
     },
     {
-     "s": 147.521,
-     "e": 151.062,
+     "s": 147.502,
+     "e": 151.043,
      "text": "Click the same heading again to reverse the order, and a"
     },
     {
-     "s": 150.999,
-     "e": 153.584,
+     "s": 150.98,
+     "e": 153.565,
      "text": "third time to go back to your binder order."
     },
     {
-     "s": 154.269,
-     "e": 157.549,
+     "s": 154.248,
+     "e": 157.528,
      "text": "The synopsis column is worth a second look."
     },
     {
-     "s": 157.747,
-     "e": 160.506,
+     "s": 157.726,
+     "e": 160.485,
      "text": "Reading it top to bottom gives you the plot of the"
     },
     {
-     "s": 160.486,
-     "e": 163.636,
+     "s": 160.465,
+     "e": 163.615,
      "text": "whole act in a few seconds, which is handy before a"
     },
     {
-     "s": 163.66,
-     "e": 165.375,
+     "s": 163.639,
+     "e": 165.354,
      "text": "pitch or a review meeting."
     },
     {
-     "s": 166.14,
-     "e": 170.377,
+     "s": 166.118,
+     "e": 170.355,
      "text": "One thing to know: while a column is sorted, the outliner"
     },
     {
-     "s": 170.357,
-     "e": 173.594,
+     "s": 170.335,
+     "e": 173.572,
      "text": "shows a flat list and skips subfolders."
     },
     {
-     "s": 173.531,
-     "e": 177.507,
+     "s": 173.509,
+     "e": 177.485,
      "text": "Here on Manuscript, the scenes sit inside Act One."
     },
     {
-     "s": 177.444,
-     "e": 180.638,
+     "s": 177.422,
+     "e": 180.616,
      "text": "Sort by title, and only the folder is left."
     },
     {
-     "s": 181.328,
-     "e": 185.217,
+     "s": 181.306,
+     "e": 185.195,
      "text": "Click Title twice more to turn sorting off, and the full"
     },
     {
-     "s": 185.154,
-     "e": 186.434,
+     "s": 185.132,
+     "e": 186.412,
      "text": "tree is back."
     },
     {
-     "s": 187.289,
-     "e": 191.352,
+     "s": 187.266,
+     "e": 191.329,
      "text": "Like the corkboard, clicking a row opens that document."
     },
     {
-     "s": 191.463,
-     "e": 194.178,
+     "s": 191.44,
+     "e": 194.155,
      "text": "Click Act One in the binder to come back to the"
     },
     {
-     "s": 194.072,
-     "e": 194.917,
+     "s": 194.049,
+     "e": 194.894,
      "text": "folder."
     },
     {
-     "s": 195.6,
-     "e": 199.967,
+     "s": 195.578,
+     "e": 199.945,
      "text": "The third view is Scrivenings, a name borrowed from Scrivener."
     },
     {
-     "s": 200.122,
-     "e": 204.62,
+     "s": 200.1,
+     "e": 204.598,
      "text": "It shows every document in the folder as one continuous page."
     },
     {
-     "s": 205.394,
-     "e": 208.761,
+     "s": 205.372,
+     "e": 208.739,
      "text": "This is how you read Act One straight through, the way"
     },
     {
-     "s": 208.698,
-     "e": 213.283,
+     "s": 208.676,
+     "e": 213.261,
      "text": "a player would experience it, and catch the seams between scenes."
     },
     {
-     "s": 214.049,
-     "e": 217.155,
+     "s": 214.027,
+     "e": 217.133,
      "text": "Each scene starts with a divider showing its title."
     },
     {
-     "s": 217.614,
-     "e": 221.069,
+     "s": 217.592,
+     "e": 221.047,
      "text": "Click the title to open just that scene on its own."
     },
     {
-     "s": 221.89,
-     "e": 223.587,
+     "s": 221.868,
+     "e": 223.565,
      "text": "And you can write right here."
     },
     {
-     "s": 223.741,
-     "e": 227.63,
+     "s": 223.719,
+     "e": 227.608,
      "text": "Click into any section and type, with the same toolbar as"
     },
     {
-     "s": 227.524,
-     "e": 228.934,
+     "s": 227.502,
+     "e": 228.912,
      "text": "the normal editor."
     },
     {
-     "s": 229.714,
-     "e": 234.777,
+     "s": 229.694,
+     "e": 234.757,
      "text": "For a distraction-free read, press shift command F for focus mode."
     },
     {
-     "s": 234.931,
-     "e": 239.125,
+     "s": 234.911,
+     "e": 239.105,
      "text": "The binder slides away and Act One reads like a manuscript."
     },
     {
-     "s": 239.192,
-     "e": 240.994,
+     "s": 239.172,
+     "e": 240.974,
      "text": "Press escape to come back."
     },
     {
-     "s": 241.667,
-     "e": 244.947,
+     "s": 241.646,
+     "e": 244.926,
      "text": "Behind the scenes, nothing is merged."
     },
     {
-     "s": 244.884,
-     "e": 248.773,
+     "s": 244.863,
+     "e": 248.752,
      "text": "Each section still saves to its own Markdown file, so the"
     },
     {
-     "s": 248.71,
-     "e": 253.208,
+     "s": 248.689,
+     "e": 253.187,
      "text": "history, the comments and the binder stay exactly as they were."
     },
     {
-     "s": 253.897,
-     "e": 256.83,
+     "s": 253.878,
+     "e": 256.811,
      "text": "Open the scene on its own, and there is the new"
     },
     {
-     "s": 256.767,
-     "e": 259.003,
+     "s": 256.748,
+     "e": 258.984,
      "text": "line, saved in that file."
     },
     {
-     "s": 259.683,
-     "e": 264.876,
+     "s": 259.665,
+     "e": 264.858,
      "text": "A small tip: comments only work in the single-document editor, so"
     },
     {
-     "s": 264.857,
-     "e": 267.137,
+     "s": 264.839,
+     "e": 267.119,
      "text": "open a scene on its own when you want to leave"
     },
     {
-     "s": 267.031,
-     "e": 268.442,
+     "s": 267.013,
+     "e": 268.424,
      "text": "a note on a line."
     },
     {
-     "s": 269.213,
-     "e": 273.102,
+     "s": 269.195,
+     "e": 273.084,
      "text": "So: click a folder for the corkboard and drag cards to"
     },
     {
-     "s": 273.039,
-     "e": 277.537,
+     "s": 273.021,
+     "e": 277.519,
      "text": "reorder, switch to the outliner to sort, and use Scrivenings to"
     },
     {
-     "s": 277.474,
-     "e": 280.493,
+     "s": 277.456,
+     "e": 280.475,
      "text": "read and write the whole folder as one page."
     },
     {
-     "s": 281.36,
-     "e": 284.988,
+     "s": 281.342,
+     "e": 284.97,
      "text": "Next, you will learn to find anything in your project with"
     },
     {
-     "s": 284.925,
-     "e": 289.249,
+     "s": 284.907,
+     "e": 289.231,
      "text": "search, and save the searches you use most as collections."
     }
    ],
@@ -4710,12 +4710,12 @@ window.COURSE = {
     {
      "keys": "Meta+k",
      "does": "Focus and select project search",
-     "t": 27.512
+     "t": 27.532
     },
     {
      "keys": "Escape",
      "does": "Clear the search and show the binder again",
-     "t": 209.054
+     "t": 209.033
     }
    ],
    "related": [
@@ -4723,565 +4723,565 @@ window.COURSE = {
     "05-folder-views",
     "13-review"
    ],
-   "duration": 286.595,
+   "duration": 286.573,
    "chapters": [
     {
-     "t": 5.538,
+     "t": 5.537,
      "title": "Finding anything"
     },
     {
-     "t": 32.85,
+     "t": 32.848,
      "title": "Searching the project"
     },
     {
-     "t": 99.813,
+     "t": 99.788,
      "title": "Filters"
     },
     {
-     "t": 194.842,
+     "t": 194.82,
      "title": "Collections"
     },
     {
-     "t": 256.627,
+     "t": 256.606,
      "title": "Recap"
     }
    ],
    "transcript": [
     {
-     "t": 5.538,
+     "t": 5.537,
      "chapter": "Finding anything",
      "text": "A game script grows fast. Characters, quests, lore, barks, dozens of scenes. In this lesson you will learn to find any of it in a couple of seconds, and to keep the searches you use every day."
     },
     {
-     "t": 21.153,
+     "t": 21.151,
      "chapter": "Finding anything",
      "text": "Search lives at the top of the binder. You can click it, but the quickest way is ⌘K, which works whenever the binder is showing, even while you are typing in a scene."
     },
     {
-     "t": 32.85,
+     "t": 32.848,
      "chapter": "Searching the project",
      "text": "Just start typing. Let's look for everything about the Warden, the villain of Lanternfall."
     },
     {
-     "t": 39.859,
+     "t": 39.86,
      "chapter": "Searching the project",
      "text": "The binder turns into a list of results. Thirteen documents mention the Warden: his character sheet, his key, quests, story beats, even a line of dialogue."
     },
     {
-     "t": 52.695,
+     "t": 52.694,
      "chapter": "Searching the project",
      "text": "Each result shows the title, a snippet with your words highlighted, and the folder it lives in, so you can pick the right one without opening them all."
     },
     {
-     "t": 62.661,
+     "t": 62.66,
      "chapter": "Searching the project",
      "text": "Results are ranked. A match in the title counts most, then the synopsis and tags, then the text. That is why the Warden's key and his character sheet sit at the top."
     },
     {
-     "t": 75.235,
+     "t": 75.232,
      "chapter": "Searching the project",
      "text": "Click a result to open it. The results stay put, so you can step through them one by one, and the document you have open stays highlighted in the list."
     },
     {
-     "t": 85.628,
+     "t": 85.624,
      "chapter": "Searching the project",
      "text": "Search reads more than the text. It also looks at synopses, tags and document notes. It matches the start of words, so a few letters are enough, and it forgives small typos."
     },
     {
-     "t": 99.813,
+     "t": 99.788,
      "chapter": "Filters",
      "text": "Words find things. Filters narrow them down. Type the word type, a colon, and a document type, like character."
     },
     {
-     "t": 110.375,
+     "t": 110.351,
      "chapter": "Filters",
      "text": "That lists all six characters, and nothing else, sorted by title. Add a word, and both must match: only the characters who have something to do with the Warden."
     },
     {
-     "t": 122.437,
+     "t": 122.414,
      "chapter": "Filters",
      "text": "Status works the same way. Status draft, in Manuscript, shows only the scenes that are still drafts. In takes a folder path from the top of the project."
     },
     {
-     "t": 134.495,
+     "t": 134.471,
      "chapter": "Filters",
      "text": "So for a folder inside a folder, write the whole path: in World slash Locations lists just the four places."
     },
     {
-     "t": 144.028,
+     "t": 144.006,
      "chapter": "Filters",
      "text": "There are filters for tags and labels too. If a value has a space in it, put it in quotes, like label, side content."
     },
     {
-     "t": 154.37,
+     "t": 154.349,
      "chapter": "Filters",
      "text": "Tags are the filters you make yourself. Open Bells Beneath, add the tag needs-pass in the inspector, and press return."
     },
     {
-     "t": 164.588,
+     "t": 164.566,
      "chapter": "Filters",
      "text": "Now tag needs-pass finds two scenes. That is a quick way to mark work for later, without moving anything."
     },
     {
-     "t": 172.819,
+     "t": 172.795,
      "chapter": "Filters",
      "text": "One last rule. Different filters must all match, but the same filter twice means either one. So status draft, status idea, finds both."
     },
     {
-     "t": 185.396,
+     "t": 185.373,
      "chapter": "Filters",
      "text": "That is a real to-do list: fourteen documents across the project that are still rough, from story beats to scenes."
     },
     {
-     "t": 194.842,
+     "t": 194.82,
      "chapter": "Collections",
      "text": "You will want this list again tomorrow. Click Save as collection, and give it a name."
     },
     {
-     "t": 201.511,
+     "t": 201.489,
      "chapter": "Collections",
      "text": "It appears under Collections, at the bottom of the binder, next to two the team already made."
     },
     {
-     "t": 208.438,
+     "t": 208.417,
      "chapter": "Collections",
      "text": "Press escape to clear the search, and the binder comes back."
     },
     {
-     "t": 213.172,
+     "t": 213.153,
      "chapter": "Collections",
      "text": "Click a collection any time, and it runs the search again, live. A collection is a saved question, not a copy, so as scenes move from draft to revised, they drop off the list on their own."
     },
     {
-     "t": 226.882,
+     "t": 226.862,
      "chapter": "Collections",
      "text": "Clicking a collection also puts its search in the box, so you can see what it really does. The team's collection called Act One drafts is simply type scene, in Manuscript: every scene, whatever its status. The name is only a label, so pick names that say what the search finds."
     },
     {
-     "t": 246.583,
+     "t": 246.562,
      "chapter": "Collections",
      "text": "Collections are stored in the project, so everyone who syncs gets them. The small cross removes one; your documents are never touched."
     },
     {
-     "t": 256.627,
+     "t": 256.606,
      "chapter": "Recap",
      "text": "To recap: ⌘K to search, words to find, filters like type, status, tag, label and in to narrow it down, and Save as collection for the searches you use every day."
     },
     {
-     "t": 272.318,
+     "t": 272.298,
      "chapter": "Recap",
      "text": "Next up: snapshots and history, and how GitScribe keeps every version of your work without you ever thinking about it."
     }
    ],
    "cues": [
     {
-     "s": 5.687,
-     "e": 7.862,
+     "s": 5.686,
+     "e": 7.861,
      "text": "A game script grows fast."
     },
     {
-     "s": 8.234,
-     "e": 13.514,
+     "s": 8.233,
+     "e": 13.513,
      "text": "Characters, quests, lore, barks, dozens of scenes."
     },
     {
-     "s": 13.451,
-     "e": 16.123,
+     "s": 13.45,
+     "e": 16.122,
      "text": "In this lesson you will learn to find any of it"
     },
     {
-     "s": 16.016,
-     "e": 19.079,
+     "s": 16.015,
+     "e": 19.078,
      "text": "in a couple of seconds, and to keep the searches you"
     },
     {
-     "s": 19.103,
-     "e": 20.471,
+     "s": 19.102,
+     "e": 20.47,
      "text": "use every day."
     },
     {
-     "s": 21.414,
-     "e": 23.912,
+     "s": 21.412,
+     "e": 23.91,
      "text": "Search lives at the top of the binder."
     },
     {
-     "s": 23.849,
-     "e": 27.651,
+     "s": 23.847,
+     "e": 27.649,
      "text": "You can click it, but the quickest way is command K,"
     },
     {
-     "s": 27.588,
-     "e": 30.955,
+     "s": 27.586,
+     "e": 30.953,
      "text": "which works whenever the binder is showing, even while you are"
     },
     {
-     "s": 30.979,
-     "e": 32.26,
+     "s": 30.977,
+     "e": 32.258,
      "text": "typing in a scene."
     },
     {
-     "s": 32.937,
-     "e": 34.522,
+     "s": 32.935,
+     "e": 34.52,
      "text": "Just start typing."
     },
     {
-     "s": 34.676,
-     "e": 39.261,
+     "s": 34.674,
+     "e": 39.259,
      "text": "Let's look for everything about the Warden, the villain of Lanternfall."
     },
     {
-     "s": 39.946,
-     "e": 42.879,
+     "s": 39.947,
+     "e": 42.88,
      "text": "The binder turns into a list of results."
     },
     {
-     "s": 43.076,
-     "e": 49.226,
+     "s": 43.077,
+     "e": 49.227,
      "text": "Thirteen documents mention the Warden: his character sheet, his key, quests,"
     },
     {
-     "s": 49.163,
-     "e": 52.096,
+     "s": 49.164,
+     "e": 52.097,
      "text": "story beats, even a line of dialogue."
     },
     {
-     "s": 52.869,
-     "e": 57.28,
+     "s": 52.868,
+     "e": 57.279,
      "text": "Each result shows the title, a snippet with your words highlighted,"
     },
     {
-     "s": 57.217,
-     "e": 59.802,
+     "s": 57.216,
+     "e": 59.801,
      "text": "and the folder it lives in, so you can pick the"
     },
     {
-     "s": 59.738,
-     "e": 61.975,
+     "s": 59.737,
+     "e": 61.974,
      "text": "right one without opening them all."
     },
     {
-     "s": 62.748,
-     "e": 64.463,
+     "s": 62.747,
+     "e": 64.462,
      "text": "Results are ranked."
     },
     {
-     "s": 64.574,
-     "e": 68.289,
+     "s": 64.573,
+     "e": 68.288,
      "text": "A match in the title counts most, then the synopsis and"
     },
     {
-     "s": 68.226,
-     "e": 70.42,
+     "s": 68.225,
+     "e": 70.419,
      "text": "tags, then the text."
     },
     {
-     "s": 70.574,
-     "e": 73.768,
+     "s": 70.573,
+     "e": 73.767,
      "text": "That is why the Warden's key and his character sheet sit"
     },
     {
-     "s": 73.661,
-     "e": 74.637,
+     "s": 73.66,
+     "e": 74.636,
      "text": "at the top."
     },
     {
-     "s": 75.322,
-     "e": 77.385,
+     "s": 75.319,
+     "e": 77.382,
      "text": "Click a result to open it."
     },
     {
-     "s": 77.278,
-     "e": 80.342,
+     "s": 77.275,
+     "e": 80.339,
      "text": "The results stay put, so you can step through them one"
     },
     {
-     "s": 80.278,
-     "e": 84.255,
+     "s": 80.275,
+     "e": 84.252,
      "text": "by one, and the document you have open stays highlighted in"
     },
     {
-     "s": 84.148,
-     "e": 85.037,
+     "s": 84.145,
+     "e": 85.034,
      "text": "the list."
     },
     {
-     "s": 85.889,
-     "e": 88.213,
+     "s": 85.885,
+     "e": 88.209,
      "text": "Search reads more than the text."
     },
     {
-     "s": 88.324,
-     "e": 92.387,
+     "s": 88.32,
+     "e": 92.383,
      "text": "It also looks at synopses, tags and document notes."
     },
     {
-     "s": 92.498,
-     "e": 95.604,
+     "s": 92.494,
+     "e": 95.6,
      "text": "It matches the start of words, so a few letters are"
     },
     {
-     "s": 95.541,
-     "e": 98.474,
+     "s": 95.537,
+     "e": 98.47,
      "text": "enough, and it forgives small typos."
     },
     {
-     "s": 100.074,
-     "e": 101.92,
+     "s": 100.049,
+     "e": 101.895,
      "text": "Words find things."
     },
     {
-     "s": 102.074,
-     "e": 104.224,
+     "s": 102.049,
+     "e": 104.199,
      "text": "Filters narrow them down."
     },
     {
-     "s": 104.422,
-     "e": 108.92,
+     "s": 104.397,
+     "e": 108.895,
      "text": "Type the word type, a colon, and a document type, like"
     },
     {
-     "s": 109.03,
-     "e": 109.789,
+     "s": 109.005,
+     "e": 109.764,
      "text": "character."
     },
     {
-     "s": 110.462,
-     "e": 115.221,
+     "s": 110.438,
+     "e": 115.197,
      "text": "That lists all six characters, and nothing else, sorted by title."
     },
     {
-     "s": 115.679,
-     "e": 119.742,
+     "s": 115.655,
+     "e": 119.718,
      "text": "Add a word, and both must match: only the characters who"
     },
     {
-     "s": 119.679,
-     "e": 121.829,
+     "s": 119.655,
+     "e": 121.805,
      "text": "have something to do with the Warden."
     },
     {
-     "s": 122.611,
-     "e": 124.63,
+     "s": 122.588,
+     "e": 124.607,
      "text": "Status works the same way."
     },
     {
-     "s": 124.785,
-     "e": 129.37,
+     "s": 124.762,
+     "e": 129.347,
      "text": "Status draft, in Manuscript, shows only the scenes that are still"
     },
     {
-     "s": 129.437,
-     "e": 130.5,
+     "s": 129.414,
+     "e": 130.477,
      "text": "drafts."
     },
     {
-     "s": 130.437,
-     "e": 133.891,
+     "s": 130.414,
+     "e": 133.868,
      "text": "In takes a folder path from the top of the project."
     },
     {
-     "s": 134.669,
-     "e": 139.254,
+     "s": 134.645,
+     "e": 139.23,
      "text": "So for a folder inside a folder, write the whole path:"
     },
     {
-     "s": 139.191,
-     "e": 143.428,
+     "s": 139.167,
+     "e": 143.404,
      "text": "in World slash Locations lists just the four places."
     },
     {
-     "s": 144.115,
-     "e": 146.787,
+     "s": 144.093,
+     "e": 146.765,
      "text": "There are filters for tags and labels too."
     },
     {
-     "s": 147.158,
-     "e": 149.743,
+     "s": 147.136,
+     "e": 149.721,
      "text": "If a value has a space in it, put it in"
     },
     {
-     "s": 149.68,
-     "e": 153.221,
+     "s": 149.658,
+     "e": 153.199,
      "text": "quotes, like label, side content."
     },
     {
-     "s": 154.457,
-     "e": 157.303,
+     "s": 154.436,
+     "e": 157.282,
      "text": "Tags are the filters you make yourself."
     },
     {
-     "s": 157.848,
-     "e": 162.868,
+     "s": 157.827,
+     "e": 162.847,
      "text": "Open Bells Beneath, add the tag needs-pass in the inspector, and"
     },
     {
-     "s": 162.848,
-     "e": 163.998,
+     "s": 162.827,
+     "e": 163.977,
      "text": "press return."
     },
     {
-     "s": 164.675,
-     "e": 168.129,
+     "s": 164.653,
+     "e": 168.107,
      "text": "Now tag needs-pass finds two scenes."
     },
     {
-     "s": 168.066,
-     "e": 170.912,
+     "s": 168.044,
+     "e": 170.89,
      "text": "That is a quick way to mark work for later, without"
     },
     {
-     "s": 170.849,
-     "e": 172.129,
+     "s": 170.827,
+     "e": 172.107,
      "text": "moving anything."
     },
     {
-     "s": 172.993,
-     "e": 174.404,
+     "s": 172.969,
+     "e": 174.38,
      "text": "One last rule."
     },
     {
-     "s": 174.558,
-     "e": 179.23,
+     "s": 174.534,
+     "e": 179.206,
      "text": "Different filters must all match, but the same filter twice means"
     },
     {
-     "s": 179.167,
-     "e": 180.447,
+     "s": 179.143,
+     "e": 180.423,
      "text": "either one."
     },
     {
-     "s": 180.384,
-     "e": 184.795,
+     "s": 180.36,
+     "e": 184.771,
      "text": "So status draft, status idea, finds both."
     },
     {
-     "s": 185.657,
-     "e": 190.589,
+     "s": 185.634,
+     "e": 190.566,
      "text": "That is a real to-do list: fourteen documents across the project"
     },
     {
-     "s": 190.483,
-     "e": 194.242,
+     "s": 190.46,
+     "e": 194.219,
      "text": "that are still rough, from story beats to scenes."
     },
     {
-     "s": 195.016,
-     "e": 197.383,
+     "s": 194.994,
+     "e": 197.361,
      "text": "You will want this list again tomorrow."
     },
     {
-     "s": 197.538,
-     "e": 200.905,
+     "s": 197.516,
+     "e": 200.883,
      "text": "Click Save as collection, and give it a name."
     },
     {
-     "s": 201.598,
-     "e": 205.661,
+     "s": 201.576,
+     "e": 205.639,
      "text": "It appears under Collections, at the bottom of the binder, next"
     },
     {
-     "s": 205.598,
-     "e": 207.748,
+     "s": 205.576,
+     "e": 207.726,
      "text": "to two the team already made."
     },
     {
-     "s": 208.525,
-     "e": 212.501,
+     "s": 208.504,
+     "e": 212.48,
      "text": "Press escape to clear the search, and the binder comes back."
     },
     {
-     "s": 213.259,
-     "e": 216.974,
+     "s": 213.24,
+     "e": 216.955,
      "text": "Click a collection any time, and it runs the search again,"
     },
     {
-     "s": 216.911,
-     "e": 218.105,
+     "s": 216.892,
+     "e": 218.086,
      "text": "live."
     },
     {
-     "s": 218.042,
-     "e": 221.931,
+     "s": 218.023,
+     "e": 221.912,
      "text": "A collection is a saved question, not a copy, so as"
     },
     {
-     "s": 221.868,
-     "e": 225.409,
+     "s": 221.849,
+     "e": 225.39,
      "text": "scenes move from draft to revised, they drop off the list"
     },
     {
-     "s": 225.302,
-     "e": 226.279,
+     "s": 225.283,
+     "e": 226.26,
      "text": "on their own."
     },
     {
-     "s": 226.969,
-     "e": 230.597,
+     "s": 226.949,
+     "e": 230.577,
      "text": "Clicking a collection also puts its search in the box, so"
     },
     {
-     "s": 230.491,
-     "e": 232.38,
+     "s": 230.471,
+     "e": 232.36,
      "text": "you can see what it really does."
     },
     {
-     "s": 232.534,
-     "e": 237.554,
+     "s": 232.514,
+     "e": 237.534,
      "text": "The team's collection called Act One drafts is simply type scene,"
     },
     {
-     "s": 237.491,
-     "e": 241.249,
+     "s": 237.471,
+     "e": 241.229,
      "text": "in Manuscript: every scene, whatever its status."
     },
     {
-     "s": 241.404,
-     "e": 244.51,
+     "s": 241.384,
+     "e": 244.49,
      "text": "The name is only a label, so pick names that say"
     },
     {
-     "s": 244.447,
-     "e": 245.989,
+     "s": 244.427,
+     "e": 245.969,
      "text": "what the search finds."
     },
     {
-     "s": 246.67,
-     "e": 250.733,
+     "s": 246.649,
+     "e": 250.712,
      "text": "Collections are stored in the project, so everyone who syncs gets"
     },
     {
-     "s": 250.67,
-     "e": 251.516,
+     "s": 250.649,
+     "e": 251.495,
      "text": "them."
     },
     {
-     "s": 251.453,
-     "e": 256.037,
+     "s": 251.432,
+     "e": 256.016,
      "text": "The small cross removes one; your documents are never touched."
     },
     {
-     "s": 256.714,
-     "e": 262.342,
+     "s": 256.693,
+     "e": 262.321,
      "text": "To recap: command K to search, words to find, filters like"
     },
     {
-     "s": 262.41,
-     "e": 268.168,
+     "s": 262.389,
+     "e": 268.147,
      "text": "type, status, tag, label and in to narrow it down, and"
     },
     {
-     "s": 268.192,
-     "e": 271.734,
+     "s": 268.171,
+     "e": 271.713,
      "text": "Save as collection for the searches you use every day."
     },
     {
-     "s": 272.492,
-     "e": 277.946,
+     "s": 272.472,
+     "e": 277.926,
      "text": "Next up: snapshots and history, and how GitScribe keeps every version"
     },
     {
-     "s": 277.84,
-     "e": 280.816,
+     "s": 277.82,
+     "e": 280.796,
      "text": "of your work without you ever thinking about it."
     }
    ],
@@ -5306,7 +5306,7 @@ window.COURSE = {
     {
      "keys": "Meta+s",
      "does": "Save now (normally not needed)",
-     "t": 40.276
+     "t": 40.269
     },
     {
      "keys": "Enter",
@@ -5319,579 +5319,579 @@ window.COURSE = {
     "13-review",
     "15-sync"
    ],
-   "duration": 276.256,
+   "duration": 276.262,
    "chapters": [
     {
-     "t": 5.537,
+     "t": 5.539,
      "title": "Every version, kept"
     },
     {
-     "t": 27.102,
+     "t": 27.105,
      "title": "Automatic saves"
     },
     {
-     "t": 69.036,
+     "t": 69.031,
      "title": "Named snapshots"
     },
     {
-     "t": 118.175,
+     "t": 118.159,
      "title": "Comparing versions"
     },
     {
-     "t": 188.952,
+     "t": 188.937,
      "title": "Restoring"
     },
     {
-     "t": 250.259,
+     "t": 250.262,
      "title": "Recap"
     }
    ],
    "transcript": [
     {
-     "t": 5.537,
+     "t": 5.539,
      "chapter": "Every version, kept",
      "text": "Every writer has deleted a paragraph and wanted it back a week later. In GitScribe, you can always get it back. This lesson shows you where your old versions live, how to name the important ones, and how to bring one back."
     },
     {
-     "t": 21.231,
+     "t": 21.233,
      "chapter": "Every version, kept",
      "text": "We will use The Flooded Stair, a scene that has been through a few drafts already."
     },
     {
-     "t": 27.102,
+     "t": 27.105,
      "chapter": "Automatic saves",
      "text": "First, the part you never have to do. Everything you type is saved to disk about a second after you pause. Look at the status bar: Saved."
     },
     {
-     "t": 38.361,
+     "t": 38.355,
      "chapter": "Automatic saves",
      "text": "If you like to be sure, ⌘S saves right away, but you never need it."
     },
     {
-     "t": 44.945,
+     "t": 44.939,
      "chapter": "Automatic saves",
      "text": "On top of that, GitScribe records a version of the whole project every few minutes, whenever you switch to another app, and when you quit. No buttons, and no need to know anything about git."
     },
     {
-     "t": 57.94,
+     "t": 57.935,
      "chapter": "Automatic saves",
      "text": "Those versions are listed here, newest first. Each one shows what was saved, when, and who saved it. This scene has four versions so far."
     },
     {
-     "t": 69.036,
+     "t": 69.031,
      "chapter": "Named snapshots",
      "text": "The camera icon marks a snapshot: a version with a name you chose, like First draft. Snapshots are save points that are easy to find again."
     },
     {
-     "t": 79.789,
+     "t": 79.786,
      "chapter": "Named snapshots",
      "text": "Let's make a change worth naming. Priya asked for one more sense in the second paragraph, so let's add a smell."
     },
     {
-     "t": 88.912,
+     "t": 88.896,
      "chapter": "Named snapshots",
      "text": "Now type a name in the snapshot box, something your future self will understand, and press return."
     },
     {
-     "t": 96.263,
+     "t": 96.248,
      "chapter": "Named snapshots",
      "text": "The new snapshot goes to the top of the list. A good habit is to take one before any big rewrite, or before you send a scene out for review."
     },
     {
-     "t": 106.57,
+     "t": 106.555,
      "chapter": "Named snapshots",
      "text": "One detail: a snapshot saves the whole project, not just this scene. Each document's History tab simply lists the versions in which that document changed."
     },
     {
-     "t": 118.175,
+     "t": 118.159,
      "chapter": "Comparing versions",
      "text": "Click any version to compare it with the text you have now. Here is the first draft."
     },
     {
-     "t": 124.217,
+     "t": 124.2,
      "chapter": "Comparing versions",
      "text": "Changes since shows every word that is different. Green is what you have added since then, and red, struck through, is what you have taken out."
     },
     {
-     "t": 135.146,
+     "t": 135.128,
      "chapter": "Comparing versions",
      "text": "You can see the whole revision at a glance: the ferry now leaves without waiting, the dark feels like cloth, and the last line has its bell."
     },
     {
-     "t": 145.905,
+     "t": 145.886,
      "chapter": "Comparing versions",
      "text": "Switch to Old text to read that version as it was, without the markup."
     },
     {
-     "t": 151.946,
+     "t": 151.928,
      "chapter": "Comparing versions",
      "text": "You can compare against any version, not just snapshots. Click After Priya's notes to see exactly what the last polish pass changed: a couple of lines, and the smell we just added."
     },
     {
-     "t": 164.944,
+     "t": 164.927,
      "chapter": "Comparing versions",
      "text": "Back on the first draft, switch to Old text again and you can pick out a single line."
     },
     {
-     "t": 171.526,
+     "t": 171.51,
      "chapter": "Comparing versions",
      "text": "This is handy when you only want one line back. Say you miss the moment where Mira counts the steps. Select that sentence here, and copy it with ⌘C."
     },
     {
-     "t": 182.453,
+     "t": 182.438,
      "chapter": "Comparing versions",
      "text": "Then click where it belongs in the scene, and paste with ⌘V. No restore needed."
     },
     {
-     "t": 188.952,
+     "t": 188.937,
      "chapter": "Restoring",
      "text": "Now the rescue. Say you get carried away and cut the whole last paragraph."
     },
     {
-     "t": 195.25,
+     "t": 195.235,
      "chapter": "Restoring",
      "text": "A day later, you miss it. Click your snapshot, and the comparison shows the missing paragraph in red."
     },
     {
-     "t": 204.629,
+     "t": 204.613,
      "chapter": "Restoring",
      "text": "Restore this version puts that text back in the editor. GitScribe asks you to confirm first."
     },
     {
-     "t": 213.622,
+     "t": 213.628,
      "chapter": "Restoring",
      "text": "The last paragraph is back, and the smell you added is still there, because that is the version you saved. The sentence we pasted afterwards is gone, but the safety snapshot you are about to meet still has it."
     },
     {
-     "t": 228.094,
+     "t": 228.099,
      "chapter": "Restoring",
      "text": "Look at the list. Before restoring, GitScribe quietly took a safety snapshot of the text you had. So even a restore can be undone: click that snapshot and restore it."
     },
     {
-     "t": 241.087,
+     "t": 241.091,
      "chapter": "Restoring",
      "text": "Nothing in history is ever thrown away, and it all travels with the project when you sync, so your teammates see the same history."
     },
     {
-     "t": 250.259,
+     "t": 250.262,
      "chapter": "Recap",
      "text": "So: GitScribe saves and records versions for you. Name the moments that matter with a snapshot, click any version to compare, and restore without fear."
     },
     {
-     "t": 262.315,
+     "t": 262.319,
      "chapter": "Recap",
      "text": "In the next lesson, you will connect your documents with wiki links, so characters, places and quests point to each other."
     }
    ],
    "cues": [
     {
-     "s": 5.624,
-     "e": 9.252,
+     "s": 5.626,
+     "e": 9.254,
      "text": "Every writer has deleted a paragraph and wanted it back a"
     },
     {
-     "s": 9.189,
-     "e": 10.252,
+     "s": 9.191,
+     "e": 10.254,
      "text": "week later."
     },
     {
-     "s": 10.407,
-     "e": 13.426,
+     "s": 10.409,
+     "e": 13.428,
      "text": "In GitScribe, you can always get it back."
     },
     {
-     "s": 13.624,
-     "e": 17.165,
+     "s": 13.626,
+     "e": 17.167,
      "text": "This lesson shows you where your old versions live, how to"
     },
     {
-     "s": 17.102,
-     "e": 20.644,
+     "s": 17.104,
+     "e": 20.646,
      "text": "name the important ones, and how to bring one back."
     },
     {
-     "s": 21.405,
-     "e": 24.598,
+     "s": 21.407,
+     "e": 24.6,
      "text": "We will use The Flooded Stair, a scene that has been"
     },
     {
-     "s": 24.535,
-     "e": 26.511,
+     "s": 24.537,
+     "e": 26.513,
      "text": "through a few drafts already."
     },
     {
-     "s": 27.276,
-     "e": 29.948,
+     "s": 27.279,
+     "e": 29.951,
      "text": "First, the part you never have to do."
     },
     {
-     "s": 30.493,
-     "e": 33.687,
+     "s": 30.496,
+     "e": 33.69,
      "text": "Everything you type is saved to disk about a second after"
     },
     {
-     "s": 33.624,
-     "e": 34.643,
+     "s": 33.627,
+     "e": 34.646,
      "text": "you pause."
     },
     {
-     "s": 34.754,
-     "e": 37.513,
+     "s": 34.757,
+     "e": 37.516,
      "text": "Look at the status bar: Saved."
     },
     {
-     "s": 38.448,
-     "e": 42.946,
+     "s": 38.442,
+     "e": 42.94,
      "text": "If you like to be sure, command S saves right away,"
     },
     {
-     "s": 42.883,
-     "e": 44.25,
+     "s": 42.877,
+     "e": 44.244,
      "text": "but you never need it."
     },
     {
-     "s": 45.094,
-     "e": 48.573,
+     "s": 45.088,
+     "e": 48.567,
      "text": "On top of that, GitScribe records a version of the whole"
     },
     {
-     "s": 48.684,
-     "e": 52.66,
+     "s": 48.678,
+     "e": 52.654,
      "text": "project every few minutes, whenever you switch to another app, and"
     },
     {
-     "s": 52.554,
-     "e": 53.791,
+     "s": 52.548,
+     "e": 53.785,
      "text": "when you quit."
     },
     {
-     "s": 53.815,
-     "e": 57.356,
+     "s": 53.809,
+     "e": 57.35,
      "text": "No buttons, and no need to know anything about git."
     },
     {
-     "s": 58.027,
-     "e": 61.351,
+     "s": 58.022,
+     "e": 61.346,
      "text": "Those versions are listed here, newest first."
     },
     {
-     "s": 61.505,
-     "e": 65.916,
+     "s": 61.5,
+     "e": 65.911,
      "text": "Each one shows what was saved, when, and who saved it."
     },
     {
-     "s": 65.853,
-     "e": 68.438,
+     "s": 65.848,
+     "e": 68.433,
      "text": "This scene has four versions so far."
     },
     {
-     "s": 69.123,
-     "e": 73.186,
+     "s": 69.118,
+     "e": 73.181,
      "text": "The camera icon marks a snapshot: a version with a name"
     },
     {
-     "s": 73.166,
-     "e": 75.882,
+     "s": 73.161,
+     "e": 75.877,
      "text": "you chose, like First draft."
     },
     {
-     "s": 75.819,
-     "e": 79.186,
+     "s": 75.814,
+     "e": 79.181,
      "text": "Snapshots are save points that are easy to find again."
     },
     {
-     "s": 79.876,
-     "e": 82.026,
+     "s": 79.873,
+     "e": 82.023,
      "text": "Let's make a change worth naming."
     },
     {
-     "s": 82.572,
-     "e": 86.461,
+     "s": 82.569,
+     "e": 86.458,
      "text": "Priya asked for one more sense in the second paragraph, so"
     },
     {
-     "s": 86.572,
-     "e": 88.026,
+     "s": 86.569,
+     "e": 88.023,
      "text": "let's add a smell."
     },
     {
-     "s": 89.086,
-     "e": 92.801,
+     "s": 89.07,
+     "e": 92.785,
      "text": "Now type a name in the snapshot box, something your future"
     },
     {
-     "s": 92.738,
-     "e": 95.671,
+     "s": 92.722,
+     "e": 95.655,
      "text": "self will understand, and press return."
     },
     {
-     "s": 96.35,
-     "e": 99.717,
+     "s": 96.335,
+     "e": 99.702,
      "text": "The new snapshot goes to the top of the list."
     },
     {
-     "s": 99.654,
-     "e": 103.326,
+     "s": 99.639,
+     "e": 103.311,
      "text": "A good habit is to take one before any big rewrite,"
     },
     {
-     "s": 103.22,
-     "e": 105.891,
+     "s": 103.205,
+     "e": 105.876,
      "text": "or before you send a scene out for review."
     },
     {
-     "s": 106.744,
-     "e": 111.503,
+     "s": 106.729,
+     "e": 111.488,
      "text": "One detail: a snapshot saves the whole project, not just this"
     },
     {
-     "s": 111.44,
-     "e": 112.546,
+     "s": 111.425,
+     "e": 112.531,
      "text": "scene."
     },
     {
-     "s": 112.483,
-     "e": 116.285,
+     "s": 112.468,
+     "e": 116.27,
      "text": "Each document's History tab simply lists the versions in which that"
     },
     {
-     "s": 116.222,
-     "e": 117.59,
+     "s": 116.207,
+     "e": 117.575,
      "text": "document changed."
     },
     {
-     "s": 118.262,
-     "e": 121.108,
+     "s": 118.246,
+     "e": 121.092,
      "text": "Click any version to compare it with the text you have"
     },
     {
-     "s": 121.045,
-     "e": 121.76,
+     "s": 121.029,
+     "e": 121.744,
      "text": "now."
     },
     {
-     "s": 121.914,
-     "e": 123.629,
+     "s": 121.898,
+     "e": 123.613,
      "text": "Here is the first draft."
     },
     {
-     "s": 124.391,
-     "e": 128.063,
+     "s": 124.374,
+     "e": 128.046,
      "text": "Changes since shows every word that is different."
     },
     {
-     "s": 128.217,
-     "e": 132.019,
+     "s": 128.2,
+     "e": 132.002,
      "text": "Green is what you have added since then, and red, struck"
     },
     {
-     "s": 131.956,
-     "e": 134.541,
+     "s": 131.939,
+     "e": 134.524,
      "text": "through, is what you have taken out."
     },
     {
-     "s": 135.32,
-     "e": 138.948,
+     "s": 135.302,
+     "e": 138.93,
      "text": "You can see the whole revision at a glance: the ferry"
     },
     {
-     "s": 138.885,
-     "e": 143.296,
+     "s": 138.867,
+     "e": 143.278,
      "text": "now leaves without waiting, the dark feels like cloth, and the"
     },
     {
-     "s": 143.233,
-     "e": 145.296,
+     "s": 143.215,
+     "e": 145.278,
      "text": "last line has its bell."
     },
     {
-     "s": 146.079,
-     "e": 150.055,
+     "s": 146.06,
+     "e": 150.036,
      "text": "Switch to Old text to read that version as it was,"
     },
     {
-     "s": 150.122,
-     "e": 151.359,
+     "s": 150.103,
+     "e": 151.34,
      "text": "without the markup."
     },
     {
-     "s": 152.12,
-     "e": 156.053,
+     "s": 152.102,
+     "e": 156.035,
      "text": "You can compare against any version, not just snapshots."
     },
     {
-     "s": 156.207,
-     "e": 160.009,
+     "s": 156.189,
+     "e": 159.991,
      "text": "Click After Priya's notes to see exactly what the last polish"
     },
     {
-     "s": 159.946,
-     "e": 163.661,
+     "s": 159.928,
+     "e": 163.643,
      "text": "pass changed: a couple of lines, and the smell we just"
     },
     {
-     "s": 163.685,
-     "e": 164.357,
+     "s": 163.667,
+     "e": 164.339,
      "text": "added."
     },
     {
-     "s": 165.118,
-     "e": 169.007,
+     "s": 165.101,
+     "e": 168.99,
      "text": "Back on the first draft, switch to Old text again and"
     },
     {
-     "s": 168.901,
-     "e": 170.833,
+     "s": 168.884,
+     "e": 170.816,
      "text": "you can pick out a single line."
     },
     {
-     "s": 171.613,
-     "e": 175.067,
+     "s": 171.597,
+     "e": 175.051,
      "text": "This is handy when you only want one line back."
     },
     {
-     "s": 175.004,
-     "e": 178.198,
+     "s": 174.988,
+     "e": 178.182,
      "text": "Say you miss the moment where Mira counts the steps."
     },
     {
-     "s": 178.135,
-     "e": 181.85,
+     "s": 178.119,
+     "e": 181.834,
      "text": "Select that sentence here, and copy it with command C."
     },
     {
-     "s": 182.54,
-     "e": 185.733,
+     "s": 182.525,
+     "e": 185.718,
      "text": "Then click where it belongs in the scene, and paste with"
     },
     {
-     "s": 185.67,
-     "e": 186.777,
+     "s": 185.655,
+     "e": 186.762,
      "text": "command V."
     },
     {
-     "s": 186.888,
-     "e": 188.342,
+     "s": 186.873,
+     "e": 188.327,
      "text": "No restore needed."
     },
     {
-     "s": 189.213,
-     "e": 190.667,
+     "s": 189.198,
+     "e": 190.652,
      "text": "Now the rescue."
     },
     {
-     "s": 190.865,
-     "e": 194.667,
+     "s": 190.85,
+     "e": 194.652,
      "text": "Say you get carried away and cut the whole last paragraph."
     },
     {
-     "s": 195.399,
-     "e": 197.704,
+     "s": 195.384,
+     "e": 197.689,
      "text": "A day later, you miss it."
     },
     {
-     "s": 197.859,
-     "e": 201.922,
+     "s": 197.844,
+     "e": 201.907,
      "text": "Click your snapshot, and the comparison shows the missing paragraph in"
     },
     {
-     "s": 201.859,
-     "e": 202.704,
+     "s": 201.844,
+     "e": 202.689,
      "text": "red."
     },
     {
-     "s": 204.716,
-     "e": 208.388,
+     "s": 204.7,
+     "e": 208.372,
      "text": "Restore this version puts that text back in the editor."
     },
     {
-     "s": 208.542,
-     "e": 211.301,
+     "s": 208.526,
+     "e": 211.285,
      "text": "GitScribe asks you to confirm first."
     },
     {
-     "s": 213.709,
-     "e": 217.25,
+     "s": 213.715,
+     "e": 217.256,
      "text": "The last paragraph is back, and the smell you added is"
     },
     {
-     "s": 217.231,
-     "e": 220.902,
+     "s": 217.237,
+     "e": 220.908,
      "text": "still there, because that is the version you saved."
     },
     {
-     "s": 220.839,
-     "e": 225.25,
+     "s": 220.845,
+     "e": 225.256,
      "text": "The sentence we pasted afterwards is gone, but the safety snapshot"
     },
     {
-     "s": 225.187,
-     "e": 227.511,
+     "s": 225.193,
+     "e": 227.517,
      "text": "you are about to meet still has it."
     },
     {
-     "s": 228.268,
-     "e": 229.548,
+     "s": 228.273,
+     "e": 229.553,
      "text": "Look at the list."
     },
     {
-     "s": 229.659,
-     "e": 234.505,
+     "s": 229.664,
+     "e": 234.51,
      "text": "Before restoring, GitScribe quietly took a safety snapshot of the text"
     },
     {
-     "s": 234.442,
-     "e": 235.548,
+     "s": 234.447,
+     "e": 235.553,
      "text": "you had."
     },
     {
-     "s": 235.529,
-     "e": 239.635,
+     "s": 235.534,
+     "e": 239.64,
      "text": "So even a restore can be undone: click that snapshot and"
     },
     {
-     "s": 239.703,
-     "e": 240.505,
+     "s": 239.708,
+     "e": 240.51,
      "text": "restore it."
     },
     {
-     "s": 241.261,
-     "e": 245.411,
+     "s": 241.265,
+     "e": 245.415,
      "text": "Nothing in history is ever thrown away, and it all travels"
     },
     {
-     "s": 245.348,
-     "e": 248.628,
+     "s": 245.352,
+     "e": 248.632,
      "text": "with the project when you sync, so your teammates see the"
     },
     {
-     "s": 248.609,
-     "e": 249.672,
+     "s": 248.613,
+     "e": 249.676,
      "text": "same history."
     },
     {
-     "s": 250.433,
-     "e": 254.539,
+     "s": 250.436,
+     "e": 254.542,
      "text": "So: GitScribe saves and records versions for you."
     },
     {
-     "s": 254.694,
-     "e": 258.67,
+     "s": 254.697,
+     "e": 258.673,
      "text": "Name the moments that matter with a snapshot, click any version"
     },
     {
-     "s": 258.563,
-     "e": 261.713,
+     "s": 258.566,
+     "e": 261.716,
      "text": "to compare, and restore without fear."
     },
     {
-     "s": 262.402,
-     "e": 265.943,
+     "s": 262.406,
+     "e": 265.947,
      "text": "In the next lesson, you will connect your documents with wiki"
     },
     {
-     "s": 265.88,
-     "e": 270.465,
+     "s": 265.884,
+     "e": 270.469,
      "text": "links, so characters, places and quests point to each other."
     }
    ],
@@ -5921,7 +5921,7 @@ window.COURSE = {
     {
      "keys": "ArrowDown",
      "does": "Move through link suggestions; Return or Tab picks one",
-     "t": 54.439
+     "t": 54.445
     },
     {
      "keys": "Meta+click",
@@ -5934,518 +5934,518 @@ window.COURSE = {
     "09-boards",
     "13-review"
    ],
-   "duration": 252.62,
+   "duration": 252.644,
    "chapters": [
     {
-     "t": 5.53,
+     "t": 5.536,
      "title": "Connecting your world"
     },
     {
-     "t": 30.223,
+     "t": 30.23,
      "title": "Typing a link"
     },
     {
-     "t": 91.588,
+     "t": 91.615,
      "title": "Following links"
     },
     {
-     "t": 101.942,
+     "t": 101.969,
      "title": "Missing links"
     },
     {
-     "t": 151.149,
+     "t": 151.176,
      "title": "Fields and relationships"
     },
     {
-     "t": 187.312,
+     "t": 187.336,
      "title": "The Links tab"
     },
     {
-     "t": 227.164,
+     "t": 227.191,
      "title": "Recap"
     }
    ],
    "transcript": [
     {
-     "t": 5.53,
+     "t": 5.536,
      "chapter": "Connecting your world",
      "text": "A game world is a web: characters belong to factions, quests send you to places, scenes mention items. Wiki links let you write those connections straight into your text."
     },
     {
-     "t": 18.698,
+     "t": 18.705,
      "chapter": "Connecting your world",
      "text": "Here in The Inn That Waited, Tide Lantern is a link. It is just the title in double square brackets, so it still reads fine anywhere, even on GitHub."
     },
     {
-     "t": 30.223,
+     "t": 30.23,
      "chapter": "Typing a link",
      "text": "Let's add some. Open the rough notes for Bells Beneath, and click at the end of the paragraph where Mira sleeps in the boat."
     },
     {
-     "t": 38.7,
+     "t": 38.707,
      "chapter": "Typing a link",
      "text": "Type two opening square brackets, and a list of documents pops up."
     },
     {
-     "t": 44.567,
+     "t": 44.574,
      "chapter": "Typing a link",
      "text": "Keep typing to narrow it down. Three letters of Oren leave a short list: his dialogue, his character sheet, and a story beat. Press the down arrow to reach Oren Hask, and return to pick it."
     },
     {
-     "t": 58.522,
+     "t": 58.529,
      "chapter": "Typing a link",
      "text": "GitScribe finishes the title and closes the brackets for you."
     },
     {
-     "t": 63.43,
+     "t": 63.437,
      "chapter": "Typing a link",
      "text": "Sometimes the sentence needs different words than the title. Add a bar after the title, then the words to show. This links to Sela Marrow. The editor shows the whole thing, but compiled pages and the Lore Wiki show just the ferrywoman."
     },
     {
-     "t": 81.63,
+     "t": 81.657,
      "chapter": "Typing a link",
      "text": "If nothing matches, the list says so. Finish with two closing brackets anyway, and you have a link to a document you have not written yet."
     },
     {
-     "t": 91.588,
+     "t": 91.615,
      "chapter": "Following links",
      "text": "To follow a link, hold command and click it."
     },
     {
-     "t": 95.722,
+     "t": 95.75,
      "chapter": "Following links",
      "text": "That opens Oren's character sheet. On Windows and Linux, it is control-click."
     },
     {
-     "t": 101.942,
+     "t": 101.969,
      "chapter": "Missing links",
      "text": "Links can point at documents that do not exist yet. Open Ledger of the Drowned, and look for the red one."
     },
     {
-     "t": 109.825,
+     "t": 109.854,
      "chapter": "Missing links",
      "text": "The Sunken Archive is red with a dotted underline, because there is no document with that title. Maybe you have not written it yet, or maybe it is a typo."
     },
     {
-     "t": 121.097,
+     "t": 121.126,
      "chapter": "Missing links",
      "text": "To find every broken link at once, open the Problems board. It lists both of them: the archive, and the Choir Below we typed a minute ago. Click one to open the document that contains it."
     },
     {
-     "t": 134.714,
+     "t": 134.741,
      "chapter": "Missing links",
      "text": "If it is a place you meant to write up, command-click it. GitScribe offers to create it in your Ideas folder, and opens it, ready to fill in."
     },
     {
-     "t": 144.848,
+     "t": 144.874,
      "chapter": "Missing links",
      "text": "Go back to the ledger, and the link has turned gold. One problem fixed."
     },
     {
-     "t": 151.149,
+     "t": 151.176,
      "chapter": "Fields and relationships",
      "text": "Not every link lives in the text. Open Mira Vale. In the inspector, her Faction field names The Lamplighters, and that counts as a link too, just like the POV character of a scene, or the giver of a quest."
     },
     {
-     "t": 166.585,
+     "t": 166.611,
      "chapter": "Fields and relationships",
      "text": "Links ignore capital letters, and they also match a character's speaker ID, so a link to MIRA in a dialogue note still finds her."
     },
     {
-     "t": 176.294,
+     "t": 176.319,
      "chapter": "Fields and relationships",
      "text": "Characters also have relationships, written as a name, a colon, and how they are related. Let's add one: Sister Ilse, rival."
     },
     {
-     "t": 187.312,
+     "t": 187.336,
      "chapter": "The Links tab",
      "text": "Now open the Links tab. It shows every connection for this document, in both directions."
     },
     {
-     "t": 194.235,
+     "t": 194.262,
      "chapter": "The Links tab",
      "text": "Linked from lists every document that points at Mira: scenes that mention her, and characters who name her in their relationships. Writers call these backlinks, and they answer questions like: which scenes is Mira actually in?"
     },
     {
-     "t": 209.851,
+     "t": 209.877,
      "chapter": "The Links tab",
      "text": "Links to lists where Mira points: her faction, her brother, and the rival we just added. A broken link would show here in red, with a click to create it."
     },
     {
-     "t": 221.12,
+     "t": 221.145,
      "chapter": "The Links tab",
      "text": "And any row takes you there. Click Tam Vale, and you are on his page."
     },
     {
-     "t": 227.164,
+     "t": 227.191,
      "chapter": "Recap",
      "text": "To recap: two square brackets to link, a bar for a label, command-click to follow or to create, and the Links tab to see every connection."
     },
     {
-     "t": 238.683,
+     "t": 238.709,
      "chapter": "Recap",
      "text": "Next, you will see all of these links come together on the boards: a relationship map, a quest flow, and more."
     }
    ],
    "cues": [
     {
-     "s": 5.617,
-     "e": 10.723,
+     "s": 5.623,
+     "e": 10.729,
      "text": "A game world is a web: characters belong to factions, quests"
     },
     {
-     "s": 10.66,
-     "e": 14.028,
+     "s": 10.666,
+     "e": 14.034,
      "text": "send you to places, scenes mention items."
     },
     {
-     "s": 14.139,
-     "e": 18.115,
+     "s": 14.145,
+     "e": 18.121,
      "text": "Wiki links let you write those connections straight into your text."
     },
     {
-     "s": 18.872,
-     "e": 22.935,
+     "s": 18.879,
+     "e": 22.942,
      "text": "Here in The Inn That Waited, Tide Lantern is a link."
     },
     {
-     "s": 23.307,
-     "e": 26.761,
+     "s": 23.314,
+     "e": 26.768,
      "text": "It is just the title in double square brackets, so it"
     },
     {
-     "s": 26.741,
-     "e": 29.631,
+     "s": 26.748,
+     "e": 29.638,
      "text": "still reads fine anywhere, even on GitHub."
     },
     {
-     "s": 30.397,
-     "e": 31.677,
+     "s": 30.404,
+     "e": 31.684,
      "text": "Let's add some."
     },
     {
-     "s": 31.875,
-     "e": 35.156,
+     "s": 31.882,
+     "e": 35.163,
      "text": "Open the rough notes for Bells Beneath, and click at the"
     },
     {
-     "s": 35.093,
-     "e": 38.112,
+     "s": 35.1,
+     "e": 38.119,
      "text": "end of the paragraph where Mira sleeps in the boat."
     },
     {
-     "s": 38.787,
-     "e": 43.459,
+     "s": 38.794,
+     "e": 43.466,
      "text": "Type two opening square brackets, and a list of documents pops"
     },
     {
-     "s": 43.396,
-     "e": 43.98,
+     "s": 43.403,
+     "e": 43.987,
      "text": "up."
     },
     {
-     "s": 44.654,
-     "e": 47.239,
+     "s": 44.661,
+     "e": 47.246,
      "text": "Keep typing to narrow it down."
     },
     {
-     "s": 47.176,
-     "e": 51.326,
+     "s": 47.183,
+     "e": 51.333,
      "text": "Three letters of Oren leave a short list: his dialogue, his"
     },
     {
-     "s": 51.263,
-     "e": 53.934,
+     "s": 51.27,
+     "e": 53.941,
      "text": "character sheet, and a story beat."
     },
     {
-     "s": 53.871,
-     "e": 57.239,
+     "s": 53.878,
+     "e": 57.246,
      "text": "Press the down arrow to reach Oren Hask, and return to"
     },
     {
-     "s": 57.176,
-     "e": 57.934,
+     "s": 57.183,
+     "e": 57.941,
      "text": "pick it."
     },
     {
-     "s": 58.696,
-     "e": 62.759,
+     "s": 58.703,
+     "e": 62.766,
      "text": "GitScribe finishes the title and closes the brackets for you."
     },
     {
-     "s": 63.604,
-     "e": 67.319,
+     "s": 63.611,
+     "e": 67.326,
      "text": "Sometimes the sentence needs different words than the title."
     },
     {
-     "s": 67.778,
-     "e": 71.276,
+     "s": 67.785,
+     "e": 71.283,
      "text": "Add a bar after the title, then the words to show."
     },
     {
-     "s": 71.43,
-     "e": 73.406,
+     "s": 71.437,
+     "e": 73.413,
      "text": "This links to Sela Marrow."
     },
     {
-     "s": 73.517,
-     "e": 77.406,
+     "s": 73.524,
+     "e": 77.413,
      "text": "The editor shows the whole thing, but compiled pages and the"
     },
     {
-     "s": 77.343,
-     "e": 79.928,
+     "s": 77.35,
+     "e": 79.935,
      "text": "Lore Wiki show just the ferrywoman."
     },
     {
-     "s": 81.717,
-     "e": 84.693,
+     "s": 81.744,
+     "e": 84.72,
      "text": "If nothing matches, the list says so."
     },
     {
-     "s": 84.847,
-     "e": 88.302,
+     "s": 84.874,
+     "e": 88.329,
      "text": "Finish with two closing brackets anyway, and you have a link"
     },
     {
-     "s": 88.239,
-     "e": 90.91,
+     "s": 88.266,
+     "e": 90.937,
      "text": "to a document you have not written yet."
     },
     {
-     "s": 91.675,
-     "e": 95.129,
+     "s": 91.702,
+     "e": 95.156,
      "text": "To follow a link, hold command and click it."
     },
     {
-     "s": 95.896,
-     "e": 98.22,
+     "s": 95.924,
+     "e": 98.248,
      "text": "That opens Oren's character sheet."
     },
     {
-     "s": 98.331,
-     "e": 101.35,
+     "s": 98.359,
+     "e": 101.378,
      "text": "On Windows and Linux, it is control-click."
     },
     {
-     "s": 102.116,
-     "e": 105.57,
+     "s": 102.143,
+     "e": 105.597,
      "text": "Links can point at documents that do not exist yet."
     },
     {
-     "s": 105.768,
-     "e": 109.222,
+     "s": 105.795,
+     "e": 109.249,
      "text": "Open Ledger of the Drowned, and look for the red one."
     },
     {
-     "s": 109.912,
-     "e": 114.062,
+     "s": 109.941,
+     "e": 114.091,
      "text": "The Sunken Archive is red with a dotted underline, because there"
     },
     {
-     "s": 113.999,
-     "e": 116.149,
+     "s": 114.028,
+     "e": 116.178,
      "text": "is no document with that title."
     },
     {
-     "s": 116.347,
-     "e": 119.366,
+     "s": 116.376,
+     "e": 119.395,
      "text": "Maybe you have not written it yet, or maybe it is"
     },
     {
-     "s": 119.303,
-     "e": 120.41,
+     "s": 119.332,
+     "e": 120.439,
      "text": "a typo."
     },
     {
-     "s": 121.184,
-     "e": 125.595,
+     "s": 121.213,
+     "e": 125.624,
      "text": "To find every broken link at once, open the Problems board."
     },
     {
-     "s": 125.706,
-     "e": 129.508,
+     "s": 125.735,
+     "e": 129.537,
      "text": "It lists both of them: the archive, and the Choir Below"
     },
     {
-     "s": 129.445,
-     "e": 130.986,
+     "s": 129.474,
+     "e": 131.015,
      "text": "we typed a minute ago."
     },
     {
-     "s": 131.184,
-     "e": 134.117,
+     "s": 131.213,
+     "e": 134.146,
      "text": "Click one to open the document that contains it."
     },
     {
-     "s": 134.801,
-     "e": 137.994,
+     "s": 134.828,
+     "e": 138.021,
      "text": "If it is a place you meant to write up, command-click"
     },
     {
-     "s": 137.931,
-     "e": 138.777,
+     "s": 137.958,
+     "e": 138.804,
      "text": "it."
     },
     {
-     "s": 138.714,
-     "e": 142.603,
+     "s": 138.741,
+     "e": 142.63,
      "text": "GitScribe offers to create it in your Ideas folder, and opens"
     },
     {
-     "s": 142.54,
-     "e": 144.255,
+     "s": 142.567,
+     "e": 144.282,
      "text": "it, ready to fill in."
     },
     {
-     "s": 145.022,
-     "e": 148.781,
+     "s": 145.048,
+     "e": 148.807,
      "text": "Go back to the ledger, and the link has turned gold."
     },
     {
-     "s": 148.935,
-     "e": 150.563,
+     "s": 148.961,
+     "e": 150.589,
      "text": "One problem fixed."
     },
     {
-     "s": 151.41,
-     "e": 153.951,
+     "s": 151.437,
+     "e": 153.978,
      "text": "Not every link lives in the text."
     },
     {
-     "s": 154.106,
-     "e": 155.386,
+     "s": 154.133,
+     "e": 155.413,
      "text": "Open Mira Vale."
     },
     {
-     "s": 155.845,
-     "e": 160.256,
+     "s": 155.872,
+     "e": 160.283,
      "text": "In the inspector, her Faction field names The Lamplighters, and that"
     },
     {
-     "s": 160.192,
-     "e": 163.69,
+     "s": 160.219,
+     "e": 163.717,
      "text": "counts as a link too, just like the POV character of"
     },
     {
-     "s": 163.584,
-     "e": 165.995,
+     "s": 163.611,
+     "e": 166.022,
      "text": "a scene, or the giver of a quest."
     },
     {
-     "s": 166.759,
-     "e": 171.17,
+     "s": 166.785,
+     "e": 171.196,
      "text": "Links ignore capital letters, and they also match a character's speaker"
     },
     {
-     "s": 171.063,
-     "e": 174.648,
+     "s": 171.089,
+     "e": 174.674,
      "text": "ID, so a link to MIRA in a dialogue note still"
     },
     {
-     "s": 174.585,
-     "e": 175.605,
+     "s": 174.611,
+     "e": 175.631,
      "text": "finds her."
     },
     {
-     "s": 176.381,
-     "e": 181.487,
+     "s": 176.406,
+     "e": 181.512,
      "text": "Characters also have relationships, written as a name, a colon, and"
     },
     {
-     "s": 181.424,
-     "e": 182.966,
+     "s": 181.449,
+     "e": 182.991,
      "text": "how they are related."
     },
     {
-     "s": 182.903,
-     "e": 186.705,
+     "s": 182.928,
+     "e": 186.73,
      "text": "Let's add one: Sister Ilse, rival."
     },
     {
-     "s": 187.486,
-     "e": 189.375,
+     "s": 187.51,
+     "e": 189.399,
      "text": "Now open the Links tab."
     },
     {
-     "s": 189.486,
-     "e": 193.636,
+     "s": 189.51,
+     "e": 193.66,
      "text": "It shows every connection for this document, in both directions."
     },
     {
-     "s": 194.409,
-     "e": 198.907,
+     "s": 194.436,
+     "e": 198.934,
      "text": "Linked from lists every document that points at Mira: scenes that"
     },
     {
-     "s": 198.844,
-     "e": 202.689,
+     "s": 198.871,
+     "e": 202.716,
      "text": "mention her, and characters who name her in their relationships."
     },
     {
-     "s": 202.844,
-     "e": 207.602,
+     "s": 202.871,
+     "e": 207.629,
      "text": "Writers call these backlinks, and they answer questions like: which scenes"
     },
     {
-     "s": 207.539,
-     "e": 209.255,
+     "s": 207.566,
+     "e": 209.282,
      "text": "is Mira actually in?"
     },
     {
-     "s": 210.025,
-     "e": 214.697,
+     "s": 210.051,
+     "e": 214.723,
      "text": "Links to lists where Mira points: her faction, her brother, and"
     },
     {
-     "s": 214.634,
-     "e": 216.088,
+     "s": 214.66,
+     "e": 216.114,
      "text": "the rival we just added."
     },
     {
-     "s": 216.46,
-     "e": 219.479,
+     "s": 216.486,
+     "e": 219.505,
      "text": "A broken link would show here in red, with a click"
     },
     {
-     "s": 219.416,
-     "e": 220.523,
+     "s": 219.442,
+     "e": 220.549,
      "text": "to create it."
     },
     {
-     "s": 221.207,
-     "e": 223.4,
+     "s": 221.232,
+     "e": 223.425,
      "text": "And any row takes you there."
     },
     {
-     "s": 223.555,
-     "e": 226.574,
+     "s": 223.58,
+     "e": 226.599,
      "text": "Click Tam Vale, and you are on his page."
     },
     {
-     "s": 227.251,
-     "e": 231.444,
+     "s": 227.278,
+     "e": 231.471,
      "text": "To recap: two square brackets to link, a bar for a"
     },
     {
-     "s": 231.338,
-     "e": 236.357,
+     "s": 231.365,
+     "e": 236.384,
      "text": "label, command-click to follow or to create, and the Links tab"
     },
     {
-     "s": 236.294,
-     "e": 238.097,
+     "s": 236.321,
+     "e": 238.124,
      "text": "to see every connection."
     },
     {
-     "s": 238.857,
-     "e": 242.224,
+     "s": 238.883,
+     "e": 242.25,
      "text": "Next, you will see all of these links come together on"
     },
     {
-     "s": 242.118,
-     "e": 246.833,
+     "s": 242.144,
+     "e": 246.859,
      "text": "the boards: a relationship map, a quest flow, and more."
     }
    ],
@@ -6472,76 +6472,76 @@ window.COURSE = {
     "08-wiki-links",
     "13-review"
    ],
-   "duration": 294.958,
+   "duration": 294.646,
    "chapters": [
     {
-     "t": 5.533,
+     "t": 5.532,
      "title": "Boards at a glance"
     },
     {
-     "t": 35.592,
+     "t": 35.593,
      "title": "Relationships"
     },
     {
-     "t": 113.157,
+     "t": 113.16,
      "title": "Quest flow"
     },
     {
-     "t": 163.765,
+     "t": 163.742,
      "title": "Story beats"
     },
     {
-     "t": 210.712,
+     "t": 210.396,
      "title": "World timeline"
     },
     {
-     "t": 246.025,
+     "t": 245.707,
      "title": "Codex"
     }
    ],
    "transcript": [
     {
-     "t": 5.533,
+     "t": 5.532,
      "chapter": "Boards at a glance",
      "text": "Boards give you a bird's-eye view of your whole game. They sit at the top of the binder, and each one draws a picture from documents you've already written."
     },
     {
-     "t": 15.751,
+     "t": 15.749,
      "chapter": "Boards at a glance",
      "text": "Nothing on a board is stored separately. Change a character or a quest, and the board redraws itself, so it never goes out of date."
     },
     {
-     "t": 25.457,
+     "t": 25.459,
      "chapter": "Boards at a glance",
      "text": "In this lesson we'll tour five of them: relationships, quest flow, story beats, the world timeline and the codex."
     },
     {
-     "t": 35.592,
+     "t": 35.593,
      "chapter": "Relationships",
      "text": "Open Relationships. Every character, faction and location becomes a card, and the labelled lines show how they connect."
     },
     {
-     "t": 45.201,
+     "t": 45.204,
      "chapter": "Relationships",
      "text": "That's a lot at once. Use the checkboxes to choose what's shown. Turn off factions and locations, and you're left with just the cast."
     },
     {
-     "t": 54.996,
+     "t": 54.998,
      "chapter": "Relationships",
      "text": "Now the lines are easier to follow. Sister Ilse is Tam's confessor, and the Drowned Warden keeps Tam captive."
     },
     {
-     "t": 63.734,
+     "t": 63.736,
      "chapter": "Relationships",
      "text": "Where cards or labels overlap, drag the cards wherever you like. Scroll to zoom, and the fit view button brings everything back into frame."
     },
     {
-     "t": 73.773,
+     "t": 73.774,
      "chapter": "Relationships",
      "text": "So where do these lines come from? Double-click a card to open its document. Let's open Sela Marrow."
     },
     {
-     "t": 81.745,
+     "t": 81.746,
      "chapter": "Relationships",
      "text": "In the inspector, Sela's Relationships field holds one entry per person: their name, a colon, and how they're related."
     },
@@ -6551,250 +6551,250 @@ window.COURSE = {
      "text": "Let's add one. Type Sister Ilse: distrusts, and press Enter."
     },
     {
-     "t": 98.799,
+     "t": 98.801,
      "chapter": "Relationships",
      "text": "Back on the board, the new line is already there."
     },
     {
-     "t": 103.362,
+     "t": 103.365,
      "chapter": "Relationships",
      "text": "Fields like Faction and Region draw lines too. And Mentions in text adds a moving line wherever one document links to another."
     },
     {
-     "t": 113.157,
+     "t": 113.16,
      "chapter": "Quest flow",
      "text": "Quest flow lays out your quests from left to right, in the order the player can do them."
     },
     {
-     "t": 119.543,
+     "t": 119.547,
      "chapter": "Quest flow",
      "text": "Each arrow points from a quest to the quests it unlocks. The Bell of Saint Aurel needs two. One arrow hides behind the inn card, so drag the card down to see it."
     },
     {
-     "t": 131.852,
+     "t": 131.855,
      "chapter": "Quest flow",
      "text": "Now both are clear: Passage Across, and What the Inn Remembers, each lead to the bell."
     },
     {
-     "t": 139.373,
+     "t": 139.376,
      "chapter": "Quest flow",
      "text": "Those arrows come from each quest's Prerequisites field. Double-click a quest to check them."
     },
     {
-     "t": 146.878,
+     "t": 146.857,
      "chapter": "Quest flow",
      "text": "Share this view with your quest designer, so you can both see what unlocks what, and spot a quest that nothing leads to."
     },
     {
-     "t": 155.28,
+     "t": 155.258,
      "chapter": "Quest flow",
      "text": "There's also a New quest button for adding one straight from the board. Fill in its prerequisites, and it slots into place."
     },
     {
-     "t": 163.765,
+     "t": 163.742,
      "chapter": "Story beats",
      "text": "Story beats is your plot on a wall: one column per act, with the beats in order."
     },
     {
-     "t": 170.694,
+     "t": 170.671,
      "chapter": "Story beats",
      "text": "The chips on a card show the quests and dialogue tied to that beat, so you can see where each moment happens in the game."
     },
     {
-     "t": 179.011,
+     "t": 178.989,
      "chapter": "Story beats",
      "text": "Columns come from each beat's Act field, and the order comes from its Order field. Let's open Ilse's Offer."
     },
     {
-     "t": 187.877,
+     "t": 187.832,
      "chapter": "Story beats",
      "text": "Say Oren's secret should come out before Ilse makes her offer. Change the Order to four."
     },
     {
-     "t": 194.799,
+     "t": 194.755,
      "chapter": "Story beats",
      "text": "Back on the board, the two cards have swapped places."
     },
     {
-     "t": 200.411,
+     "t": 200.356,
      "chapter": "Story beats",
-     "text": "A tip: acts are sorted by name, so number them, Act 1, Act 2, Act 3, and the columns will always line up."
+     "text": "The act columns follow story order, so Act Two always sits between Act One and Act Three, whether you spell the numbers out or not."
     },
     {
-     "t": 210.712,
+     "t": 210.396,
      "chapter": "World timeline",
      "text": "The world timeline puts your history in order, from the casting of the bell to the night the game begins."
     },
     {
-     "t": 218.49,
+     "t": 218.173,
      "chapter": "World timeline",
      "text": "The chips under each event show who and what was involved, so you can check where a character was at any point in your history."
     },
     {
-     "t": 227.061,
+     "t": 226.744,
      "chapter": "World timeline",
      "text": "The date can be any text, like \"the Night of Bells\". The order comes from a separate number, the Sort key."
     },
     {
-     "t": 235.806,
+     "t": 235.489,
      "chapter": "World timeline",
      "text": "Leave gaps of ten between keys, so you can slip a new event in later. Events you add with the New event button get a gap of ten for you."
     },
     {
-     "t": 246.025,
+     "t": 245.707,
      "chapter": "Codex",
      "text": "Finally, the codex gathers every place, faction, character, item and lore entry into one illustrated reference."
     },
     {
-     "t": 255.814,
+     "t": 255.497,
      "chapter": "Codex",
      "text": "Cards use each document's image, or the first picture in its text. Type in the filter, and only the matching cards stay."
     },
     {
-     "t": 264.977,
+     "t": 264.662,
      "chapter": "Codex",
      "text": "Click a card to open it. It's a quick way to check a detail mid-scene, without hunting through folders."
     },
     {
-     "t": 272.243,
+     "t": 271.929,
      "chapter": "Codex",
      "text": "The Review and Problems boards live here too. We'll cover them in the lesson on reviewing your work."
     },
     {
-     "t": 278.998,
+     "t": 278.685,
      "chapter": "Codex",
      "text": "So: boards are live views of your documents, drawn from fields you already fill in. Next, we'll pin clues on images and build a mood board."
     }
    ],
    "cues": [
     {
-     "s": 5.707,
-     "e": 9.422,
+     "s": 5.706,
+     "e": 9.421,
      "text": "Boards give you a bird's-eye view of your whole game."
     },
     {
-     "s": 9.359,
-     "e": 12.031,
+     "s": 9.358,
+     "e": 12.03,
      "text": "They sit at the top of the binder, and each one"
     },
     {
-     "s": 11.968,
-     "e": 15.161,
+     "s": 11.967,
+     "e": 15.16,
      "text": "draws a picture from documents you've already written."
     },
     {
-     "s": 16.012,
-     "e": 18.771,
+     "s": 16.01,
+     "e": 18.769,
      "text": "Nothing on a board is stored separately."
     },
     {
-     "s": 18.708,
-     "e": 22.988,
+     "s": 18.706,
+     "e": 22.986,
      "text": "Change a character or a quest, and the board redraws itself,"
     },
     {
-     "s": 22.881,
-     "e": 24.858,
+     "s": 22.879,
+     "e": 24.856,
      "text": "so it never goes out of date."
     },
     {
-     "s": 25.544,
-     "e": 31.085,
+     "s": 25.546,
+     "e": 31.087,
      "text": "In this lesson we'll tour five of them: relationships, quest flow,"
     },
     {
-     "s": 31.022,
-     "e": 34.998,
+     "s": 31.024,
+     "e": 35,
      "text": "story beats, the world timeline and the codex."
     },
     {
-     "s": 35.679,
-     "e": 37.481,
+     "s": 35.68,
+     "e": 37.482,
      "text": "Open Relationships."
     },
     {
-     "s": 37.679,
-     "e": 42.785,
+     "s": 37.68,
+     "e": 42.786,
      "text": "Every character, faction and location becomes a card, and the labelled"
     },
     {
-     "s": 42.722,
-     "e": 44.612,
+     "s": 42.723,
+     "e": 44.613,
      "text": "lines show how they connect."
     },
     {
-     "s": 45.375,
-     "e": 47.221,
+     "s": 45.378,
+     "e": 47.224,
      "text": "That's a lot at once."
     },
     {
-     "s": 47.375,
-     "e": 50.308,
+     "s": 47.378,
+     "e": 50.311,
      "text": "Use the checkboxes to choose what's shown."
     },
     {
-     "s": 50.244,
-     "e": 53.612,
+     "s": 50.247,
+     "e": 53.615,
      "text": "Turn off factions and locations, and you're left with just the"
     },
     {
-     "s": 53.549,
-     "e": 54.394,
+     "s": 53.552,
+     "e": 54.397,
      "text": "cast."
     },
     {
-     "s": 55.257,
-     "e": 57.45,
+     "s": 55.259,
+     "e": 57.452,
      "text": "Now the lines are easier to follow."
     },
     {
-     "s": 57.605,
-     "e": 62.276,
+     "s": 57.607,
+     "e": 62.278,
      "text": "Sister Ilse is Tam's confessor, and the Drowned Warden keeps Tam"
     },
     {
-     "s": 62.213,
-     "e": 63.146,
+     "s": 62.215,
+     "e": 63.148,
      "text": "captive."
     },
     {
-     "s": 63.821,
-     "e": 68.275,
+     "s": 63.823,
+     "e": 68.277,
      "text": "Where cards or labels overlap, drag the cards wherever you like."
     },
     {
-     "s": 68.43,
-     "e": 72.232,
+     "s": 68.432,
+     "e": 72.234,
      "text": "Scroll to zoom, and the fit view button brings everything back"
     },
     {
-     "s": 72.212,
-     "e": 73.188,
+     "s": 72.214,
+     "e": 73.19,
      "text": "into frame."
     },
     {
-     "s": 73.947,
-     "e": 76.01,
+     "s": 73.948,
+     "e": 76.011,
      "text": "So where do these lines come from?"
     },
     {
-     "s": 76.469,
-     "e": 78.88,
+     "s": 76.47,
+     "e": 78.881,
      "text": "Double-click a card to open its document."
     },
     {
-     "s": 79.164,
-     "e": 81.14,
+     "s": 79.165,
+     "e": 81.141,
      "text": "Let's open Sela Marrow."
     },
     {
-     "s": 81.832,
-     "e": 87.46,
+     "s": 81.833,
+     "e": 87.461,
      "text": "In the inspector, Sela's Relationships field holds one entry per person:"
     },
     {
-     "s": 87.397,
-     "e": 90.678,
+     "s": 87.398,
+     "e": 90.679,
      "text": "their name, a colon, and how they're related."
     },
     {
@@ -6808,293 +6808,293 @@ window.COURSE = {
      "text": "Type Sister Ilse, colon, distrusts, and press Enter."
     },
     {
-     "s": 98.973,
-     "e": 102.514,
+     "s": 98.975,
+     "e": 102.516,
      "text": "Back on the board, the new line is already there."
     },
     {
-     "s": 103.536,
-     "e": 106.99,
+     "s": 103.539,
+     "e": 106.993,
      "text": "Fields like Faction and Region draw lines too."
     },
     {
-     "s": 107.101,
-     "e": 111.338,
+     "s": 107.104,
+     "e": 111.341,
      "text": "And Mentions in text adds a moving line wherever one document"
     },
     {
-     "s": 111.275,
-     "e": 112.555,
+     "s": 111.278,
+     "e": 112.558,
      "text": "links to another."
     },
     {
-     "s": 113.244,
-     "e": 116.872,
+     "s": 113.247,
+     "e": 116.875,
      "text": "Quest flow lays out your quests from left to right, in"
     },
     {
-     "s": 116.809,
-     "e": 118.872,
+     "s": 116.812,
+     "e": 118.875,
      "text": "the order the player can do them."
     },
     {
-     "s": 119.63,
-     "e": 123.78,
+     "s": 119.634,
+     "e": 123.784,
      "text": "Each arrow points from a quest to the quests it unlocks."
     },
     {
-     "s": 123.891,
-     "e": 126.128,
+     "s": 123.895,
+     "e": 126.132,
      "text": "The Bell of Saint Aurel needs two."
     },
     {
-     "s": 126.586,
-     "e": 130.041,
+     "s": 126.59,
+     "e": 130.045,
      "text": "One arrow hides behind the inn card, so drag the card"
     },
     {
-     "s": 129.978,
-     "e": 131.258,
+     "s": 129.982,
+     "e": 131.262,
      "text": "down to see it."
     },
     {
-     "s": 132.026,
-     "e": 137.219,
+     "s": 132.029,
+     "e": 137.222,
      "text": "Now both are clear: Passage Across, and What the Inn Remembers,"
     },
     {
-     "s": 137.156,
-     "e": 138.785,
+     "s": 137.159,
+     "e": 138.788,
      "text": "each lead to the bell."
     },
     {
-     "s": 139.547,
-     "e": 143.784,
+     "s": 139.55,
+     "e": 143.787,
      "text": "Those arrows come from each quest's Prerequisites field."
     },
     {
-     "s": 143.764,
-     "e": 145.871,
+     "s": 143.767,
+     "e": 145.874,
      "text": "Double-click a quest to check them."
     },
     {
-     "s": 147.052,
-     "e": 150.245,
+     "s": 147.031,
+     "e": 150.224,
      "text": "Share this view with your quest designer, so you can both"
     },
     {
-     "s": 150.182,
-     "e": 154.158,
+     "s": 150.161,
+     "e": 154.137,
      "text": "see what unlocks what, and spot a quest that nothing leads"
     },
     {
-     "s": 154.139,
-     "e": 154.68,
+     "s": 154.118,
+     "e": 154.659,
      "text": "to."
     },
     {
-     "s": 155.367,
-     "e": 158.908,
+     "s": 155.345,
+     "e": 158.886,
      "text": "There's also a New quest button for adding one straight from"
     },
     {
-     "s": 158.802,
-     "e": 159.734,
+     "s": 158.78,
+     "e": 159.712,
      "text": "the board."
     },
     {
-     "s": 159.889,
-     "e": 163.169,
+     "s": 159.867,
+     "e": 163.147,
      "text": "Fill in its prerequisites, and it slots into place."
     },
     {
-     "s": 164.026,
-     "e": 167.915,
+     "s": 164.003,
+     "e": 167.892,
      "text": "Story beats is your plot on a wall: one column per"
     },
     {
-     "s": 167.852,
-     "e": 170.089,
+     "s": 167.829,
+     "e": 170.066,
      "text": "act, with the beats in order."
     },
     {
-     "s": 170.781,
-     "e": 174.322,
+     "s": 170.758,
+     "e": 174.299,
      "text": "The chips on a card show the quests and dialogue tied"
     },
     {
-     "s": 174.216,
-     "e": 177.453,
+     "s": 174.193,
+     "e": 177.43,
      "text": "to that beat, so you can see where each moment happens"
     },
     {
-     "s": 177.39,
-     "e": 178.409,
+     "s": 177.367,
+     "e": 178.386,
      "text": "in the game."
     },
     {
-     "s": 179.098,
-     "e": 183.161,
+     "s": 179.076,
+     "e": 183.139,
      "text": "Columns come from each beat's Act field, and the order comes"
     },
     {
-     "s": 183.098,
-     "e": 184.813,
+     "s": 183.076,
+     "e": 184.791,
      "text": "from its Order field."
     },
     {
-     "s": 184.75,
-     "e": 186.813,
+     "s": 184.728,
+     "e": 186.791,
      "text": "Let's open Ilse's Offer."
     },
     {
-     "s": 188.138,
-     "e": 192.244,
+     "s": 188.093,
+     "e": 192.199,
      "text": "Say Oren's secret should come out before Ilse makes her offer."
     },
     {
-     "s": 192.399,
-     "e": 194.201,
+     "s": 192.354,
+     "e": 194.156,
      "text": "Change the Order to four."
     },
     {
-     "s": 194.973,
-     "e": 198.862,
+     "s": 194.929,
+     "e": 198.818,
      "text": "Back on the board, the two cards have swapped places."
     },
     {
-     "s": 200.498,
-     "e": 205.083,
-     "text": "A tip: acts are sorted by name, so number them, Act"
+     "s": 200.443,
+     "e": 205.028,
+     "text": "The act columns follow story order, so Act Two always sits"
     },
     {
-     "s": 205.107,
-     "e": 209.604,
-     "text": "1, Act 2, Act 3, and the columns will always line"
+     "s": 205.095,
+     "e": 208.68,
+     "text": "between Act One and Act Three, whether you spell the numbers"
     },
     {
-     "s": 209.541,
-     "e": 210.126,
-     "text": "up."
+     "s": 208.617,
+     "e": 209.81,
+     "text": "out or not."
     },
     {
-     "s": 210.799,
-     "e": 214.862,
+     "s": 210.483,
+     "e": 214.546,
      "text": "The world timeline puts your history in order, from the casting"
     },
     {
-     "s": 214.799,
-     "e": 217.905,
+     "s": 214.483,
+     "e": 217.589,
      "text": "of the bell to the night the game begins."
     },
     {
-     "s": 218.577,
-     "e": 222.727,
+     "s": 218.26,
+     "e": 222.41,
      "text": "The chips under each event show who and what was involved,"
     },
     {
-     "s": 222.664,
-     "e": 225.423,
+     "s": 222.347,
+     "e": 225.106,
      "text": "so you can check where a character was at any point"
     },
     {
-     "s": 225.36,
-     "e": 226.466,
+     "s": 225.043,
+     "e": 226.149,
      "text": "in your history."
     },
     {
-     "s": 227.148,
-     "e": 231.646,
+     "s": 226.831,
+     "e": 231.329,
      "text": "The date can be any text, like \"the Night of Bells\"."
     },
     {
-     "s": 231.539,
-     "e": 235.124,
+     "s": 231.222,
+     "e": 234.807,
      "text": "The order comes from a separate number, the Sort key."
     },
     {
-     "s": 235.98,
-     "e": 239.434,
+     "s": 235.663,
+     "e": 239.117,
      "text": "Leave gaps of ten between keys, so you can slip a"
     },
     {
-     "s": 239.371,
-     "e": 241.173,
+     "s": 239.054,
+     "e": 240.856,
      "text": "new event in later."
     },
     {
-     "s": 241.241,
-     "e": 243.956,
+     "s": 240.924,
+     "e": 243.639,
      "text": "Events you add with the New event button get a gap"
     },
     {
-     "s": 243.893,
-     "e": 245.347,
+     "s": 243.576,
+     "e": 245.03,
      "text": "of ten for you."
     },
     {
-     "s": 246.199,
-     "e": 252.436,
+     "s": 245.881,
+     "e": 252.118,
      "text": "Finally, the codex gathers every place, faction, character, item and lore"
     },
     {
-     "s": 252.373,
-     "e": 255.218,
+     "s": 252.055,
+     "e": 254.9,
      "text": "entry into one illustrated reference."
     },
     {
-     "s": 255.901,
-     "e": 259.79,
+     "s": 255.584,
+     "e": 259.473,
      "text": "Cards use each document's image, or the first picture in its"
     },
     {
-     "s": 259.857,
-     "e": 260.747,
+     "s": 259.54,
+     "e": 260.43,
      "text": "text."
     },
     {
-     "s": 260.727,
-     "e": 264.312,
+     "s": 260.41,
+     "e": 263.995,
      "text": "Type in the filter, and only the matching cards stay."
     },
     {
-     "s": 265.064,
-     "e": 266.779,
+     "s": 264.749,
+     "e": 266.464,
      "text": "Click a card to open it."
     },
     {
-     "s": 266.89,
-     "e": 270.518,
+     "s": 266.575,
+     "e": 270.203,
      "text": "It's a quick way to check a detail mid-scene, without hunting"
     },
     {
-     "s": 270.499,
-     "e": 271.649,
+     "s": 270.184,
+     "e": 271.334,
      "text": "through folders."
     },
     {
-     "s": 272.33,
-     "e": 275.263,
+     "s": 272.016,
+     "e": 274.949,
      "text": "The Review and Problems boards live here too."
     },
     {
-     "s": 275.373,
-     "e": 278.393,
+     "s": 275.059,
+     "e": 278.079,
      "text": "We'll cover them in the lesson on reviewing your work."
     },
     {
-     "s": 279.172,
-     "e": 283.583,
+     "s": 278.859,
+     "e": 283.27,
      "text": "So: boards are live views of your documents, drawn from fields"
     },
     {
-     "s": 283.52,
-     "e": 285.235,
+     "s": 283.207,
+     "e": 284.922,
      "text": "you already fill in."
     },
     {
-     "s": 285.172,
-     "e": 289.148,
+     "s": 284.859,
+     "e": 288.835,
      "text": "Next, we'll pin clues on images and build a mood board."
     }
    ],
@@ -7121,590 +7121,590 @@ window.COURSE = {
     "04-inspector",
     "09-boards"
    ],
-   "duration": 278.148,
+   "duration": 278.131,
    "chapters": [
     {
-     "t": 5.544,
+     "t": 5.528,
      "title": "Pins on an image"
     },
     {
-     "t": 60.577,
+     "t": 60.56,
      "title": "Adding a pin"
     },
     {
-     "t": 95.023,
+     "t": 95.009,
      "title": "Moving and editing pins"
     },
     {
-     "t": 149.974,
+     "t": 149.961,
      "title": "Maps for locations"
     },
     {
-     "t": 184.095,
+     "t": 184.081,
      "title": "Mood boards"
     }
    ],
    "transcript": [
     {
-     "t": 5.544,
+     "t": 5.528,
      "chapter": "Pins on an image",
      "text": "Some stories are told by a room, not a character. In GitScribe you can pin those clues right onto the concept art, so writers, artists and level designers all point at the same spot."
     },
     {
-     "t": 19.598,
+     "t": 19.583,
      "chapter": "Pins on an image",
      "text": "The writer decides what a room should say, the artist paints it, and the level designer builds it. Pins give all three of you one shared, numbered list of clues."
     },
     {
-     "t": 31.468,
+     "t": 31.451,
      "chapter": "Pins on an image",
      "text": "This is the Greywater Inn, an environmental story. Its picture comes from the Concept / screenshot field in the inspector."
     },
     {
-     "t": 40.917,
+     "t": 40.9,
      "chapter": "Pins on an image",
      "text": "Each numbered pin marks a clue the player should find: the supper still on the table, an empty cradle, a drawing, a bricked-up door."
     },
     {
-     "t": 51.669,
+     "t": 51.651,
      "chapter": "Pins on an image",
      "text": "Below the image, every pin has a note. Hover a note, and its pin lights up, so you always know which clue is which."
     },
     {
-     "t": 60.577,
+     "t": 60.56,
      "chapter": "Adding a pin",
      "text": "To add a clue, click the image where it belongs. Let's mark the lantern hanging by the fireplace."
     },
     {
-     "t": 68.183,
+     "t": 68.167,
      "chapter": "Adding a pin",
      "text": "GitScribe asks what's at pin five. Type a short note, and press Add pin."
     },
     {
-     "t": 74.852,
+     "t": 74.836,
      "chapter": "Adding a pin",
      "text": "The pin keeps its place on the picture however wide the window is, and it's saved with the document, so it travels with your project."
     },
     {
-     "t": 83.847,
+     "t": 83.833,
      "chapter": "Adding a pin",
      "text": "Pins are numbered in the order you add them. Remove one, and the rest renumber, so in notes and meetings, call a clue by name, not just by its number."
     },
     {
-     "t": 95.023,
+     "t": 95.009,
      "chapter": "Moving and editing pins",
      "text": "Pin three is the child's drawing, but in the art it hangs on the post at the far left. So drag the pin over to it."
     },
     {
-     "t": 104.302,
+     "t": 104.288,
      "chapter": "Moving and editing pins",
      "text": "Click a pin to highlight it, then edit its note in the list. Be specific: what the player sees, and what it should tell them."
     },
     {
-     "t": 113.461,
+     "t": 113.449,
      "chapter": "Moving and editing pins",
      "text": "The cross removes a pin straight away, with no undo, so use it with care."
     },
     {
-     "t": 120.301,
+     "t": 120.289,
      "chapter": "Moving and editing pins",
      "text": "When the art is updated, Change image swaps the picture and keeps your pins, so you can check that every clue still lands in the right place."
     },
     {
-     "t": 130.175,
+     "t": 130.163,
      "chapter": "Moving and editing pins",
      "text": "And Hide folds the picture away when you just want to write the scene."
     },
     {
-     "t": 135.531,
+     "t": 135.52,
      "chapter": "Moving and editing pins",
      "text": "Underneath is an ordinary document. Its headings prompt you for what happened here, and what the player should work out, which is the heart of any environmental story."
     },
     {
-     "t": 146.882,
+     "t": 146.87,
      "chapter": "Moving and editing pins",
      "text": "Show brings the picture back."
     },
     {
-     "t": 149.974,
+     "t": 149.961,
      "chapter": "Maps for locations",
      "text": "Locations work the same way, once they have key art. The Drowned Quarter uses its key art to mark the ferry landing, the inn and the bell tower."
     },
     {
-     "t": 160.452,
+     "t": 160.438,
      "chapter": "Maps for locations",
      "text": "Let's add a fourth: the canal where the Tidebound hold their candle processions."
     },
     {
-     "t": 166.413,
+     "t": 166.399,
      "chapter": "Maps for locations",
      "text": "On a location, pins become a route plan: where the player lands, what they see first, and what pulls them onward."
     },
     {
-     "t": 175.694,
+     "t": 175.681,
      "chapter": "Maps for locations",
      "text": "A location without a picture won't show the pin board. Add one with the Key art / map field in the inspector first."
     },
     {
-     "t": 184.095,
+     "t": 184.081,
      "chapter": "Mood boards",
      "text": "Mood boards collect reference images for the look and feel of your game. Open Mood Board, in the Concept folder."
     },
     {
-     "t": 192.326,
+     "t": 192.312,
      "chapter": "Mood boards",
      "text": "Share it with your concept artists before they start, so everyone paints toward the same palette: cold teal water, warm amber flame, and fog."
     },
     {
-     "t": 203.428,
+     "t": 203.412,
      "chapter": "Mood boards",
      "text": "The images are laid out as a grid. Click one to see it full size, and click anywhere to close it."
     },
     {
-     "t": 210.607,
+     "t": 210.592,
      "chapter": "Mood boards",
      "text": "To add a reference, drag an image file from your desktop onto the board."
     },
     {
-     "t": 216.474,
+     "t": 216.46,
      "chapter": "Mood boards",
      "text": "GitScribe copies it into the project's assets folder, so it's saved and shared like everything else. Its file name, without the extension, becomes the caption."
     },
     {
-     "t": 228.499,
+     "t": 228.479,
      "chapter": "Mood boards",
      "text": "Switch to Text, and the board becomes an ordinary document, where you can write notes between the pictures, reorder them, or rename captions."
     },
     {
-     "t": 238.716,
+     "t": 238.698,
      "chapter": "Mood boards",
      "text": "Switch back to Grid, and the pictures are laid out again, with your notes kept safely in the text."
     },
     {
-     "t": 245.808,
+     "t": 245.792,
      "chapter": "Mood boards",
      "text": "One last tip: write each pin note as what the player sees, then what it means. That way the artist knows what to paint, and the designer knows why it matters."
     },
     {
-     "t": 257.756,
+     "t": 257.741,
      "chapter": "Mood boards",
      "text": "So: pin clues on environment art and location maps, move and edit them as the room changes, and keep your visual references on a mood board where the whole team can see them. Next, we'll write branching dialogue."
     }
    ],
    "cues": [
     {
-     "s": 5.718,
-     "e": 9.607,
+     "s": 5.702,
+     "e": 9.591,
      "text": "Some stories are told by a room, not a character."
     },
     {
-     "s": 9.805,
-     "e": 13.607,
+     "s": 9.789,
+     "e": 13.591,
      "text": "In GitScribe you can pin those clues right onto the concept"
     },
     {
-     "s": 13.544,
-     "e": 17.955,
+     "s": 13.528,
+     "e": 17.939,
      "text": "art, so writers, artists and level designers all point at the"
     },
     {
-     "s": 17.892,
-     "e": 18.998,
+     "s": 17.876,
+     "e": 18.982,
      "text": "same spot."
     },
     {
-     "s": 19.685,
-     "e": 23.487,
+     "s": 19.67,
+     "e": 23.472,
      "text": "The writer decides what a room should say, the artist paints"
     },
     {
-     "s": 23.424,
-     "e": 26.27,
+     "s": 23.409,
+     "e": 26.255,
      "text": "it, and the level designer builds it."
     },
     {
-     "s": 26.207,
-     "e": 30.009,
+     "s": 26.192,
+     "e": 29.994,
      "text": "Pins give all three of you one shared, numbered list of"
     },
     {
-     "s": 29.946,
-     "e": 30.878,
+     "s": 29.931,
+     "e": 30.863,
      "text": "clues."
     },
     {
-     "s": 31.729,
-     "e": 35.661,
+     "s": 31.712,
+     "e": 35.644,
      "text": "This is the Greywater Inn, an environmental story."
     },
     {
-     "s": 35.816,
-     "e": 39.401,
+     "s": 35.799,
+     "e": 39.384,
      "text": "Its picture comes from the Concept slash screenshot field in the"
     },
     {
-     "s": 39.294,
-     "e": 40.314,
+     "s": 39.277,
+     "e": 40.297,
      "text": "inspector."
     },
     {
-     "s": 41.004,
-     "e": 45.154,
+     "s": 40.987,
+     "e": 45.137,
      "text": "Each numbered pin marks a clue the player should find: the"
     },
     {
-     "s": 45.091,
-     "e": 49.763,
+     "s": 45.074,
+     "e": 49.746,
      "text": "supper still on the table, an empty cradle, a drawing, a"
     },
     {
-     "s": 49.7,
-     "e": 51.067,
+     "s": 49.683,
+     "e": 51.05,
      "text": "bricked-up door."
     },
     {
-     "s": 51.843,
-     "e": 55.123,
+     "s": 51.825,
+     "e": 55.105,
      "text": "Below the image, every pin has a note."
     },
     {
-     "s": 55.06,
-     "e": 58.341,
+     "s": 55.042,
+     "e": 58.323,
      "text": "Hover a note, and its pin lights up, so you always"
     },
     {
-     "s": 58.278,
-     "e": 59.993,
+     "s": 58.26,
+     "e": 59.975,
      "text": "know which clue is which."
     },
     {
-     "s": 60.664,
-     "e": 63.944,
+     "s": 60.647,
+     "e": 63.927,
      "text": "To add a clue, click the image where it belongs."
     },
     {
-     "s": 64.403,
-     "e": 67.597,
+     "s": 64.386,
+     "e": 67.58,
      "text": "Let's mark the lantern hanging by the fireplace."
     },
     {
-     "s": 68.357,
-     "e": 71.116,
+     "s": 68.341,
+     "e": 71.1,
      "text": "GitScribe asks what's at pin five."
     },
     {
-     "s": 71.226,
-     "e": 74.246,
+     "s": 71.21,
+     "e": 74.23,
      "text": "Type a short note, and press Add pin."
     },
     {
-     "s": 74.939,
-     "e": 78.306,
+     "s": 74.923,
+     "e": 78.29,
      "text": "The pin keeps its place on the picture however wide the"
     },
     {
-     "s": 78.243,
-     "e": 82.132,
+     "s": 78.227,
+     "e": 82.116,
      "text": "window is, and it's saved with the document, so it travels"
     },
     {
-     "s": 82.069,
-     "e": 83.263,
+     "s": 82.053,
+     "e": 83.247,
      "text": "with your project."
     },
     {
-     "s": 83.934,
-     "e": 86.606,
+     "s": 83.92,
+     "e": 86.592,
      "text": "Pins are numbered in the order you add them."
     },
     {
-     "s": 86.717,
-     "e": 91.301,
+     "s": 86.703,
+     "e": 91.287,
      "text": "Remove one, and the rest renumber, so in notes and meetings,"
     },
     {
-     "s": 91.282,
-     "e": 94.432,
+     "s": 91.268,
+     "e": 94.418,
      "text": "call a clue by name, not just by its number."
     },
     {
-     "s": 95.11,
-     "e": 99.347,
+     "s": 95.096,
+     "e": 99.333,
      "text": "Pin three is the child's drawing, but in the art it"
     },
     {
-     "s": 99.327,
-     "e": 101.782,
+     "s": 99.313,
+     "e": 101.768,
      "text": "hangs on the post at the far left."
     },
     {
-     "s": 101.806,
-     "e": 103.695,
+     "s": 101.792,
+     "e": 103.681,
      "text": "So drag the pin over to it."
     },
     {
-     "s": 104.389,
-     "e": 107.495,
+     "s": 104.375,
+     "e": 107.481,
      "text": "Click a pin to highlight it, then edit its note in"
     },
     {
-     "s": 107.432,
-     "e": 108.365,
+     "s": 107.418,
+     "e": 108.351,
      "text": "the list."
     },
     {
-     "s": 108.476,
-     "e": 112.365,
+     "s": 108.462,
+     "e": 112.351,
      "text": "Be specific: what the player sees, and what it should tell"
     },
     {
-     "s": 112.345,
-     "e": 112.887,
+     "s": 112.331,
+     "e": 112.873,
      "text": "them."
     },
     {
-     "s": 113.548,
-     "e": 118.307,
+     "s": 113.536,
+     "e": 118.295,
      "text": "The cross removes a pin straight away, with no undo, so"
     },
     {
-     "s": 118.244,
-     "e": 119.611,
+     "s": 118.232,
+     "e": 119.599,
      "text": "use it with care."
     },
     {
-     "s": 120.388,
-     "e": 124.538,
+     "s": 120.376,
+     "e": 124.526,
      "text": "When the art is updated, Change image swaps the picture and"
     },
     {
-     "s": 124.475,
-     "e": 128.016,
+     "s": 124.463,
+     "e": 128.004,
      "text": "keeps your pins, so you can check that every clue still"
     },
     {
-     "s": 127.953,
-     "e": 129.581,
+     "s": 127.941,
+     "e": 129.569,
      "text": "lands in the right place."
     },
     {
-     "s": 130.262,
-     "e": 133.716,
+     "s": 130.25,
+     "e": 133.704,
      "text": "And Hide folds the picture away when you just want to"
     },
     {
-     "s": 133.653,
-     "e": 134.847,
+     "s": 133.641,
+     "e": 134.835,
      "text": "write the scene."
     },
     {
-     "s": 135.618,
-     "e": 138.203,
+     "s": 135.607,
+     "e": 138.192,
      "text": "Underneath is an ordinary document."
     },
     {
-     "s": 138.574,
-     "e": 141.768,
+     "s": 138.563,
+     "e": 141.757,
      "text": "Its headings prompt you for what happened here, and what the"
     },
     {
-     "s": 141.705,
-     "e": 145.507,
+     "s": 141.694,
+     "e": 145.496,
      "text": "player should work out, which is the heart of any environmental"
     },
     {
-     "s": 145.444,
-     "e": 146.29,
+     "s": 145.433,
+     "e": 146.279,
      "text": "story."
     },
     {
-     "s": 147.143,
-     "e": 149.293,
+     "s": 147.131,
+     "e": 149.281,
      "text": "Show brings the picture back."
     },
     {
-     "s": 150.235,
-     "e": 154.211,
+     "s": 150.222,
+     "e": 154.198,
      "text": "Locations work the same way, once they have key art."
     },
     {
-     "s": 154.148,
-     "e": 157.167,
+     "s": 154.135,
+     "e": 157.154,
      "text": "The Drowned Quarter uses its key art to mark the ferry"
     },
     {
-     "s": 157.104,
-     "e": 159.863,
+     "s": 157.091,
+     "e": 159.85,
      "text": "landing, the inn and the bell tower."
     },
     {
-     "s": 160.539,
-     "e": 164.428,
+     "s": 160.525,
+     "e": 164.414,
      "text": "Let's add a fourth: the canal where the Tidebound hold their"
     },
     {
-     "s": 164.365,
-     "e": 165.819,
+     "s": 164.351,
+     "e": 165.805,
      "text": "candle processions."
     },
     {
-     "s": 166.5,
-     "e": 170.911,
+     "s": 166.486,
+     "e": 170.897,
      "text": "On a location, pins become a route plan: where the player"
     },
     {
-     "s": 170.848,
-     "e": 175.085,
+     "s": 170.834,
+     "e": 175.071,
      "text": "lands, what they see first, and what pulls them onward."
     },
     {
-     "s": 175.781,
-     "e": 179.496,
+     "s": 175.768,
+     "e": 179.483,
      "text": "A location without a picture won't show the pin board."
     },
     {
-     "s": 179.477,
-     "e": 182.192,
+     "s": 179.464,
+     "e": 182.179,
      "text": "Add one with the Key art slash map field in the"
     },
     {
-     "s": 182.172,
-     "e": 183.496,
+     "s": 182.159,
+     "e": 183.483,
      "text": "inspector first."
     },
     {
-     "s": 184.269,
-     "e": 187.897,
+     "s": 184.255,
+     "e": 187.883,
      "text": "Mood boards collect reference images for the look and feel of"
     },
     {
-     "s": 187.834,
-     "e": 188.506,
+     "s": 187.82,
+     "e": 188.492,
      "text": "your game."
     },
     {
-     "s": 188.878,
-     "e": 191.723,
+     "s": 188.864,
+     "e": 191.709,
      "text": "Open Mood Board, in the Concept folder."
     },
     {
-     "s": 192.5,
-     "e": 196.389,
+     "s": 192.486,
+     "e": 196.375,
      "text": "Share it with your concept artists before they start, so everyone"
     },
     {
-     "s": 196.326,
-     "e": 201.867,
+     "s": 196.312,
+     "e": 201.853,
      "text": "paints toward the same palette: cold teal water, warm amber flame,"
     },
     {
-     "s": 201.761,
-     "e": 202.824,
+     "s": 201.747,
+     "e": 202.81,
      "text": "and fog."
     },
     {
-     "s": 203.515,
-     "e": 206.1,
+     "s": 203.499,
+     "e": 206.084,
      "text": "The images are laid out as a grid."
     },
     {
-     "s": 206.037,
-     "e": 209.23,
+     "s": 206.021,
+     "e": 209.214,
      "text": "Click one to see it full size, and click anywhere to"
     },
     {
-     "s": 209.167,
-     "e": 210.013,
+     "s": 209.151,
+     "e": 209.997,
      "text": "close it."
     },
     {
-     "s": 210.694,
-     "e": 214.583,
+     "s": 210.679,
+     "e": 214.568,
      "text": "To add a reference, drag an image file from your desktop"
     },
     {
-     "s": 214.52,
-     "e": 215.8,
+     "s": 214.505,
+     "e": 215.785,
      "text": "onto the board."
     },
     {
-     "s": 216.648,
-     "e": 220.972,
+     "s": 216.634,
+     "e": 220.958,
      "text": "GitScribe copies it into the project's assets folder, so it's saved"
     },
     {
-     "s": 220.865,
-     "e": 222.972,
+     "s": 220.851,
+     "e": 222.958,
      "text": "and shared like everything else."
     },
     {
-     "s": 222.909,
-     "e": 226.798,
+     "s": 222.895,
+     "e": 226.784,
      "text": "Its file name, without the extension, becomes the caption."
     },
     {
-     "s": 228.673,
-     "e": 233.084,
+     "s": 228.653,
+     "e": 233.064,
      "text": "Switch to Text, and the board becomes an ordinary document, where"
     },
     {
-     "s": 233.021,
-     "e": 237.171,
+     "s": 233.001,
+     "e": 237.151,
      "text": "you can write notes between the pictures, reorder them, or rename"
     },
     {
-     "s": 237.195,
-     "e": 238.127,
+     "s": 237.175,
+     "e": 238.107,
      "text": "captions."
     },
     {
-     "s": 238.89,
-     "e": 242.605,
+     "s": 238.872,
+     "e": 242.587,
      "text": "Switch back to Grid, and the pictures are laid out again,"
     },
     {
-     "s": 242.542,
-     "e": 245.127,
+     "s": 242.524,
+     "e": 245.109,
      "text": "with your notes kept safely in the text."
     },
     {
-     "s": 245.982,
-     "e": 249.958,
+     "s": 245.966,
+     "e": 249.942,
      "text": "One last tip: write each pin note as what the player"
     },
     {
-     "s": 249.895,
-     "e": 252.48,
+     "s": 249.879,
+     "e": 252.464,
      "text": "sees, then what it means."
     },
     {
-     "s": 252.46,
-     "e": 255.697,
+     "s": 252.444,
+     "e": 255.681,
      "text": "That way the artist knows what to paint, and the designer"
     },
     {
-     "s": 255.591,
-     "e": 257.175,
+     "s": 255.575,
+     "e": 257.159,
      "text": "knows why it matters."
     },
     {
-     "s": 257.93,
-     "e": 262.863,
+     "s": 257.915,
+     "e": 262.848,
      "text": "So: pin clues on environment art and location maps, move and"
     },
     {
-     "s": 262.799,
-     "e": 266.689,
+     "s": 262.784,
+     "e": 266.674,
      "text": "edit them as the room changes, and keep your visual references"
     },
     {
-     "s": 266.582,
-     "e": 269.732,
+     "s": 266.567,
+     "e": 269.717,
      "text": "on a mood board where the whole team can see them."
     },
     {
-     "s": 269.669,
-     "e": 272.341,
+     "s": 269.654,
+     "e": 272.326,
      "text": "Next, we'll write branching dialogue."
     }
    ],
@@ -7734,12 +7734,12 @@ window.COURSE = {
     {
      "keys": "Tab",
      "does": "Indent the lines under a choice or condition",
-     "t": 74.24
+     "t": 74.257
     },
     {
      "keys": "Meta+z",
      "does": "Undo in the script editor",
-     "t": 158.211
+     "t": 157.98
     }
    ],
    "related": [
@@ -7747,624 +7747,624 @@ window.COURSE = {
     "09-boards",
     "14-compile"
    ],
-   "duration": 298.282,
+   "duration": 298.041,
    "chapters": [
     {
-     "t": 5.544,
+     "t": 5.534,
      "title": "A script that reads like a screenplay"
     },
     {
-     "t": 78.098,
+     "t": 78.087,
      "title": "Writing a new branch"
     },
     {
-     "t": 162.253,
+     "t": 162.024,
      "title": "Nodes and the cheat sheet"
     },
     {
-     "t": 177.923,
+     "t": 177.693,
      "title": "The conversation graph"
     },
     {
-     "t": 204.143,
+     "t": 203.91,
      "title": "Play-testing"
     },
     {
-     "t": 257.884,
+     "t": 257.646,
      "title": "Exporting for your engine"
     }
    ],
    "transcript": [
     {
-     "t": 5.544,
+     "t": 5.534,
      "chapter": "A script that reads like a screenplay",
      "text": "Dialogue documents open in a script editor built for branching conversations. You write plain text that reads like a screenplay, and GitScribe turns it into something you can see, play and export."
     },
     {
-     "t": 19.086,
+     "t": 19.075,
      "chapter": "A script that reads like a screenplay",
      "text": "This is Oren at the Lodge. A line starting with two hash signs begins a node, one passage of the conversation. This one is called arrival."
     },
     {
-     "t": 30.012,
+     "t": 30.002,
      "chapter": "A script that reads like a screenplay",
      "text": "Plain sentences are narration. A name in capitals, then a colon, is a spoken line, and words after a hash sign at the end are tags, like the mood for the voice actor."
     },
     {
-     "t": 43.186,
+     "t": 43.175,
      "chapter": "A script that reads like a screenplay",
      "text": "Double angle brackets hold commands. Set stores a variable, here Oren's trust in Mira, starting at zero."
     },
     {
-     "t": 52.101,
+     "t": 52.089,
      "chapter": "A script that reads like a screenplay",
      "text": "A dash and quotes make a choice for the player, and the arrow says which node it leads to. Add an if after a choice, and it stays locked until the condition is true."
     },
     {
-     "t": 63.967,
+     "t": 63.955,
      "chapter": "A script that reads like a screenplay",
      "text": "If blocks work the same way inside a node. The indented lines between if and endif only play when the condition is true. Use Tab to indent a line, and Shift Tab to take it back out."
     },
     {
-     "t": 78.098,
+     "t": 78.087,
      "chapter": "Writing a new branch",
      "text": "Let's write a new branch. Further down, in the lantern node, Mira can ask about the Warden, or leave. We'll add a third option."
     },
     {
-     "t": 88.22,
+     "t": 88.208,
      "chapter": "Writing a new branch",
      "text": "Press Enter and type the choice. As soon as you type a dollar sign, autocomplete offers the variables this script already uses."
     },
     {
-     "t": 97.662,
+     "t": 97.65,
      "chapter": "Writing a new branch",
      "text": "Only Mira can ask this if Oren trusts her. But there is no node called tam yet, and GitScribe notices straight away."
     },
     {
-     "t": 107.027,
+     "t": 107.013,
      "chapter": "Writing a new branch",
      "text": "A red marker appears beside the line, and the Problems list on the right explains it. Click a problem to jump straight to its line."
     },
     {
-     "t": 116.313,
+     "t": 116.297,
      "chapter": "Writing a new branch",
      "text": "So let's write the node. At the end of the script, type two hash signs and the name, tam."
     },
     {
-     "t": 123.748,
+     "t": 123.733,
      "chapter": "Writing a new branch",
      "text": "Start typing a name, and autocomplete offers your speakers, taken from the character documents. Pick Oren."
     },
     {
-     "t": 134.947,
+     "t": 134.729,
      "chapter": "Writing a new branch",
      "text": "Set a variable the game can check later, then jump on to farewell. Autocomplete finishes node names for you, too."
     },
     {
-     "t": 143.943,
+     "t": 143.724,
      "chapter": "Writing a new branch",
      "text": "The node exists now, so the problem is gone."
     },
     {
-     "t": 148.411,
+     "t": 148.183,
      "chapter": "Writing a new branch",
      "text": "Speakers are checked too. Misspell Oren as OREM, and you get a warning, long before the recording session."
     },
     {
-     "t": 157.774,
+     "t": 157.545,
      "chapter": "Writing a new branch",
      "text": "Press ⌘Z to undo, and it's fixed."
     },
     {
-     "t": 162.253,
+     "t": 162.024,
      "chapter": "Nodes and the cheat sheet",
      "text": "The Nodes list shows every node in the script. The play arrow marks where the conversation starts, and clicking a name jumps there."
     },
     {
-     "t": 171.62,
+     "t": 171.391,
      "chapter": "Nodes and the cheat sheet",
      "text": "Can't remember the syntax? The cheat sheet underneath has every rule on one card."
     },
     {
-     "t": 177.923,
+     "t": 177.693,
      "chapter": "The conversation graph",
      "text": "Switch to Graph to see the whole conversation at once. Each box is a node, showing its first few lines."
     },
     {
-     "t": 186.232,
+     "t": 186.001,
      "chapter": "The conversation graph",
      "text": "Arrows are labelled with the choice that leads there. A padlock means the choice has a condition, and a faded box would be a node nothing ever reaches."
     },
     {
-     "t": 196.796,
+     "t": 196.564,
      "chapter": "The conversation graph",
      "text": "There is our new tam node, wired in. Double-click any box to jump back to it in the script."
     },
     {
-     "t": 204.143,
+     "t": 203.91,
      "chapter": "Play-testing",
      "text": "Now the fun part. Play test previews the branches and variables the way the game would, so you can read it as a player. Your own game commands show up as text."
     },
     {
-     "t": 215.745,
+     "t": 215.511,
      "chapter": "Play-testing",
      "text": "Pick I found Tam's map. Oren's trust goes up to one, so he gives Mira the lantern with a warmer line."
     },
     {
-     "t": 224.318,
+     "t": 224.083,
      "chapter": "Play-testing",
      "text": "And because Oren trusts her, our new question is open. Click it to read the new node, which runs straight on to the farewell."
     },
     {
-     "t": 233.481,
+     "t": 233.245,
      "chapter": "Play-testing",
      "text": "Restart, and look at the third choice. It's locked, because knows lantern starts at zero, which counts as false."
     },
     {
-     "t": 242.567,
+     "t": 242.33,
      "chapter": "Play-testing",
      "text": "Starting variables let you test any situation. Set knows lantern to true, restart, and the choice opens up."
     },
     {
-     "t": 251.931,
+     "t": 251.692,
      "chapter": "Play-testing",
      "text": "The Visited line traces your path, so you can check every branch gets played."
     },
     {
-     "t": 257.884,
+     "t": 257.646,
      "chapter": "Exporting for your engine",
      "text": "When the scene is ready, Export saves it for your engine: Yarn Spinner, Ink, or plain JSON for a custom system."
     },
     {
-     "t": 266.882,
+     "t": 266.643,
      "chapter": "Exporting for your engine",
      "text": "Let's pick Yarn Spinner. GitScribe writes the file and tells you where it went. Your script stays the source, so export again whenever it changes."
     },
     {
-     "t": 277.893,
+     "t": 277.653,
      "chapter": "Exporting for your engine",
      "text": "So: write dialogue as a script, let the Problems list catch broken jumps, check the shape in Graph, and play every branch before you export. Next, string tables for all the other text in your game."
     }
    ],
    "cues": [
     {
-     "s": 5.631,
-     "e": 10.477,
+     "s": 5.621,
+     "e": 10.467,
      "text": "Dialogue documents open in a script editor built for branching conversations."
     },
     {
-     "s": 10.587,
-     "e": 14.651,
+     "s": 10.577,
+     "e": 14.641,
      "text": "You write plain text that reads like a screenplay, and GitScribe"
     },
     {
-     "s": 14.587,
-     "e": 18.477,
+     "s": 14.577,
+     "e": 18.467,
      "text": "turns it into something you can see, play and export."
     },
     {
-     "s": 19.173,
-     "e": 21.062,
+     "s": 19.162,
+     "e": 21.051,
      "text": "This is Oren at the Lodge."
     },
     {
-     "s": 21.26,
-     "e": 25.236,
+     "s": 21.249,
+     "e": 25.225,
      "text": "A line starting with two hash signs begins a node, one"
     },
     {
-     "s": 25.173,
-     "e": 27.106,
+     "s": 25.162,
+     "e": 27.095,
      "text": "passage of the conversation."
     },
     {
-     "s": 27.26,
-     "e": 29.41,
+     "s": 27.249,
+     "e": 29.399,
      "text": "This one is called arrival."
     },
     {
-     "s": 30.099,
-     "e": 32.814,
+     "s": 30.089,
+     "e": 32.804,
      "text": "Plain sentences are narration."
     },
     {
-     "s": 32.969,
-     "e": 37.205,
+     "s": 32.959,
+     "e": 37.195,
      "text": "A name in capitals, then a colon, is a spoken line,"
     },
     {
-     "s": 37.142,
-     "e": 40.684,
+     "s": 37.132,
+     "e": 40.674,
      "text": "and words after a hash sign at the end are tags,"
     },
     {
-     "s": 40.621,
-     "e": 42.51,
+     "s": 40.611,
+     "e": 42.5,
      "text": "like the mood for the voice actor."
     },
     {
-     "s": 43.36,
-     "e": 45.901,
+     "s": 43.349,
+     "e": 45.89,
      "text": "Double angle brackets hold commands."
     },
     {
-     "s": 46.056,
-     "e": 50.727,
+     "s": 46.045,
+     "e": 50.716,
      "text": "Set stores a variable, here Oren's trust in Mira, starting at"
     },
     {
-     "s": 50.664,
-     "e": 51.51,
+     "s": 50.653,
+     "e": 51.499,
      "text": "zero."
     },
     {
-     "s": 52.188,
-     "e": 55.468,
+     "s": 52.176,
+     "e": 55.456,
      "text": "A dash and quotes make a choice for the player, and"
     },
     {
-     "s": 55.362,
-     "e": 58.164,
+     "s": 55.35,
+     "e": 58.152,
      "text": "the arrow says which node it leads to."
     },
     {
-     "s": 58.101,
-     "e": 61.816,
+     "s": 58.089,
+     "e": 61.804,
      "text": "Add an if after a choice, and it stays locked until"
     },
     {
-     "s": 61.71,
-     "e": 63.294,
+     "s": 61.698,
+     "e": 63.282,
      "text": "the condition is true."
     },
     {
-     "s": 64.054,
-     "e": 67.595,
+     "s": 64.042,
+     "e": 67.583,
      "text": "If blocks work the same way inside a node."
     },
     {
-     "s": 67.532,
-     "e": 71.595,
+     "s": 67.52,
+     "e": 71.583,
      "text": "The indented lines between if and endif only play when the"
     },
     {
-     "s": 71.532,
-     "e": 73.247,
+     "s": 71.52,
+     "e": 73.235,
      "text": "condition is true."
     },
     {
-     "s": 73.184,
-     "e": 76.552,
+     "s": 73.172,
+     "e": 76.54,
      "text": "Use Tab to indent a line, and Shift Tab to take"
     },
     {
-     "s": 76.489,
-     "e": 77.508,
+     "s": 76.477,
+     "e": 77.496,
      "text": "it back out."
     },
     {
-     "s": 78.185,
-     "e": 79.987,
+     "s": 78.174,
+     "e": 79.976,
      "text": "Let's write a new branch."
     },
     {
-     "s": 80.185,
-     "e": 84.118,
+     "s": 80.174,
+     "e": 84.107,
      "text": "Further down, in the lantern node, Mira can ask about the"
     },
     {
-     "s": 84.011,
-     "e": 85.813,
+     "s": 84,
+     "e": 85.802,
      "text": "Warden, or leave."
     },
     {
-     "s": 85.924,
-     "e": 87.639,
+     "s": 85.913,
+     "e": 87.628,
      "text": "We'll add a third option."
     },
     {
-     "s": 88.307,
-     "e": 90.761,
+     "s": 88.295,
+     "e": 90.749,
      "text": "Press Enter and type the choice."
     },
     {
-     "s": 90.916,
-     "e": 94.544,
+     "s": 90.904,
+     "e": 94.532,
      "text": "As soon as you type a dollar sign, autocomplete offers the"
     },
     {
-     "s": 94.481,
-     "e": 97.066,
+     "s": 94.469,
+     "e": 97.054,
      "text": "variables this script already uses."
     },
     {
-     "s": 97.749,
-     "e": 101.203,
+     "s": 97.737,
+     "e": 101.191,
      "text": "Only Mira can ask this if Oren trusts her."
     },
     {
-     "s": 101.401,
-     "e": 105.377,
+     "s": 101.389,
+     "e": 105.365,
      "text": "But there is no node called tam yet, and GitScribe notices"
     },
     {
-     "s": 105.314,
-     "e": 106.334,
+     "s": 105.302,
+     "e": 106.322,
      "text": "straight away."
     },
     {
-     "s": 107.114,
-     "e": 111.003,
+     "s": 107.1,
+     "e": 110.989,
      "text": "A red marker appears beside the line, and the Problems list"
     },
     {
-     "s": 110.94,
-     "e": 112.394,
+     "s": 110.926,
+     "e": 112.38,
      "text": "on the right explains it."
     },
     {
-     "s": 112.766,
-     "e": 115.699,
+     "s": 112.752,
+     "e": 115.685,
      "text": "Click a problem to jump straight to its line."
     },
     {
-     "s": 116.487,
-     "e": 117.941,
+     "s": 116.471,
+     "e": 117.925,
      "text": "So let's write the node."
     },
     {
-     "s": 118.313,
-     "e": 121.593,
+     "s": 118.297,
+     "e": 121.577,
      "text": "At the end of the script, type two hash signs and"
     },
     {
-     "s": 121.53,
-     "e": 123.159,
+     "s": 121.514,
+     "e": 123.143,
      "text": "the name, tam."
     },
     {
-     "s": 123.922,
-     "e": 128.507,
+     "s": 123.907,
+     "e": 128.492,
      "text": "Start typing a name, and autocomplete offers your speakers, taken from"
     },
     {
-     "s": 128.414,
-     "e": 129.898,
+     "s": 128.399,
+     "e": 129.883,
      "text": "the character documents."
     },
     {
-     "s": 130.009,
-     "e": 131.463,
+     "s": 129.994,
+     "e": 131.448,
      "text": "Pick Oren."
     },
     {
-     "s": 135.208,
-     "e": 138.923,
+     "s": 134.99,
+     "e": 138.705,
      "text": "Set a variable the game can check later, then jump on"
     },
     {
-     "s": 138.86,
-     "e": 140.314,
+     "s": 138.642,
+     "e": 140.096,
      "text": "to farewell."
     },
     {
-     "s": 140.295,
-     "e": 143.358,
+     "s": 140.077,
+     "e": 143.14,
      "text": "Autocomplete finishes node names for you, too."
     },
     {
-     "s": 144.117,
-     "e": 147.571,
+     "s": 143.898,
+     "e": 147.352,
      "text": "The node exists now, so the problem is gone."
     },
     {
-     "s": 148.585,
-     "e": 150.561,
+     "s": 148.357,
+     "e": 150.333,
      "text": "Speakers are checked too."
     },
     {
-     "s": 150.498,
-     "e": 155.952,
+     "s": 150.27,
+     "e": 155.724,
      "text": "Misspell Oren as OREM, and you get a warning, long before"
     },
     {
-     "s": 155.832,
-     "e": 157.083,
+     "s": 155.604,
+     "e": 156.855,
      "text": "the recording session."
     },
     {
-     "s": 157.861,
-     "e": 161.576,
+     "s": 157.632,
+     "e": 161.347,
      "text": "Press command Z to undo, and it's fixed."
     },
     {
-     "s": 162.427,
-     "e": 165.62,
+     "s": 162.198,
+     "e": 165.391,
      "text": "The Nodes list shows every node in the script."
     },
     {
-     "s": 165.731,
-     "e": 169.49,
+     "s": 165.502,
+     "e": 169.261,
      "text": "The play arrow marks where the conversation starts, and clicking a"
     },
     {
-     "s": 169.383,
-     "e": 170.925,
+     "s": 169.154,
+     "e": 170.696,
      "text": "name jumps there."
     },
     {
-     "s": 171.794,
-     "e": 173.509,
+     "s": 171.565,
+     "e": 173.28,
      "text": "Can't remember the syntax?"
     },
     {
-     "s": 173.62,
-     "e": 177.335,
+     "s": 173.391,
+     "e": 177.106,
      "text": "The cheat sheet underneath has every rule on one card."
     },
     {
-     "s": 178.097,
-     "e": 181.769,
+     "s": 177.867,
+     "e": 181.539,
      "text": "Switch to Graph to see the whole conversation at once."
     },
     {
-     "s": 181.923,
-     "e": 185.638,
+     "s": 181.693,
+     "e": 185.408,
      "text": "Each box is a node, showing its first few lines."
     },
     {
-     "s": 186.319,
-     "e": 188.991,
+     "s": 186.088,
+     "e": 188.76,
      "text": "Arrows are labelled with the choice that leads there."
     },
     {
-     "s": 189.362,
-     "e": 193.165,
+     "s": 189.131,
+     "e": 192.934,
      "text": "A padlock means the choice has a condition, and a faded"
     },
     {
-     "s": 193.189,
-     "e": 196.208,
+     "s": 192.958,
+     "e": 195.977,
      "text": "box would be a node nothing ever reaches."
     },
     {
-     "s": 196.97,
-     "e": 199.816,
+     "s": 196.738,
+     "e": 199.584,
      "text": "There is our new tam node, wired in."
     },
     {
-     "s": 200.187,
-     "e": 203.555,
+     "s": 199.955,
+     "e": 203.323,
      "text": "Double-click any box to jump back to it in the script."
     },
     {
-     "s": 204.404,
-     "e": 205.771,
+     "s": 204.171,
+     "e": 205.538,
      "text": "Now the fun part."
     },
     {
-     "s": 206.143,
-     "e": 209.684,
+     "s": 205.91,
+     "e": 209.451,
      "text": "Play test previews the branches and variables the way the game"
     },
     {
-     "s": 209.665,
-     "e": 212.163,
+     "s": 209.432,
+     "e": 211.93,
      "text": "would, so you can read it as a player."
     },
     {
-     "s": 212.317,
-     "e": 215.163,
+     "s": 212.084,
+     "e": 214.93,
      "text": "Your own game commands show up as text."
     },
     {
-     "s": 215.832,
-     "e": 218.417,
+     "s": 215.598,
+     "e": 218.183,
      "text": "Pick I found Tam's map."
     },
     {
-     "s": 218.615,
-     "e": 221.895,
+     "s": 218.381,
+     "e": 221.661,
      "text": "Oren's trust goes up to one, so he gives Mira the"
     },
     {
-     "s": 221.875,
-     "e": 223.721,
+     "s": 221.641,
+     "e": 223.487,
      "text": "lantern with a warmer line."
     },
     {
-     "s": 224.405,
-     "e": 228.425,
+     "s": 224.17,
+     "e": 228.19,
      "text": "And because Oren trusts her, our new question is open."
     },
     {
-     "s": 228.579,
-     "e": 231.772,
+     "s": 228.344,
+     "e": 231.537,
      "text": "Click it to read the new node, which runs straight on"
     },
     {
-     "s": 231.666,
-     "e": 232.903,
+     "s": 231.431,
+     "e": 232.668,
      "text": "to the farewell."
     },
     {
-     "s": 233.655,
-     "e": 236.501,
+     "s": 233.419,
+     "e": 236.265,
      "text": "Restart, and look at the third choice."
     },
     {
-     "s": 236.611,
-     "e": 241.109,
+     "s": 236.375,
+     "e": 240.873,
      "text": "It's locked, because knows lantern starts at zero, which counts as"
     },
     {
-     "s": 241.046,
-     "e": 241.979,
+     "s": 240.81,
+     "e": 241.743,
      "text": "false."
     },
     {
-     "s": 242.741,
-     "e": 246.456,
+     "s": 242.504,
+     "e": 246.219,
      "text": "Starting variables let you test any situation."
     },
     {
-     "s": 246.393,
-     "e": 251.239,
+     "s": 246.156,
+     "e": 251.002,
      "text": "Set knows lantern to true, restart, and the choice opens up."
     },
     {
-     "s": 252.105,
-     "e": 255.82,
+     "s": 251.866,
+     "e": 255.581,
      "text": "The Visited line traces your path, so you can check every"
     },
     {
-     "s": 255.757,
-     "e": 257.298,
+     "s": 255.518,
+     "e": 257.059,
      "text": "branch gets played."
     },
     {
-     "s": 257.971,
-     "e": 261.947,
+     "s": 257.733,
+     "e": 261.709,
      "text": "When the scene is ready, Export saves it for your engine:"
     },
     {
-     "s": 261.884,
-     "e": 266.295,
+     "s": 261.646,
+     "e": 266.057,
      "text": "Yarn Spinner, Ink, or plain JSON for a custom system."
     },
     {
-     "s": 267.056,
-     "e": 269.032,
+     "s": 266.817,
+     "e": 268.793,
      "text": "Let's pick Yarn Spinner."
     },
     {
-     "s": 269.578,
-     "e": 273.032,
+     "s": 269.339,
+     "e": 272.793,
      "text": "GitScribe writes the file and tells you where it went."
     },
     {
-     "s": 272.969,
-     "e": 277.293,
+     "s": 272.73,
+     "e": 277.054,
      "text": "Your script stays the source, so export again whenever it changes."
     },
     {
-     "s": 278.067,
-     "e": 282.652,
+     "s": 277.827,
+     "e": 282.412,
      "text": "So: write dialogue as a script, let the Problems list catch"
     },
     {
-     "s": 282.589,
-     "e": 287.086,
+     "s": 282.349,
+     "e": 286.846,
      "text": "broken jumps, check the shape in Graph, and play every branch"
     },
     {
-     "s": 287.023,
-     "e": 288.652,
+     "s": 286.783,
+     "e": 288.412,
      "text": "before you export."
     },
     {
-     "s": 288.589,
-     "e": 292.478,
+     "s": 288.349,
+     "e": 292.238,
      "text": "Next, string tables for all the other text in your game."
     }
    ],
@@ -8391,585 +8391,585 @@ window.COURSE = {
     "13-review",
     "14-compile"
    ],
-   "duration": 275.204,
+   "duration": 275.247,
    "chapters": [
     {
-     "t": 5.53,
+     "t": 5.536,
      "title": "What a string table is"
     },
     {
-     "t": 49.093,
+     "t": 49.096,
      "title": "Editing strings"
     },
     {
-     "t": 77.831,
+     "t": 77.835,
      "title": "Character limits"
     },
     {
-     "t": 147.16,
+     "t": 147.177,
      "title": "Adding strings and IDs"
     },
     {
-     "t": 209.06,
+     "t": 209.101,
      "title": "Exporting for localisation"
     }
    ],
    "transcript": [
     {
-     "t": 5.53,
+     "t": 5.536,
      "chapter": "What a string table is",
      "text": "Not all game text lives in scenes and dialogue. Menu labels, item names, tutorial prompts and barks all need writing, checking, and handing to translators. That's what string tables are for."
     },
     {
-     "t": 20.095,
+     "t": 20.102,
      "chapter": "What a string table is",
      "text": "Keeping them next to your story keeps the voice consistent, and you decide what a label says, not whoever happens to be wiring up the menu."
     },
     {
-     "t": 29.8,
+     "t": 29.806,
      "chapter": "What a string table is",
      "text": "Each row is one string: an ID the game engine looks up, the text the player sees, a note on where it appears, and its length."
     },
     {
-     "t": 40.352,
+     "t": 40.356,
      "chapter": "What a string table is",
      "text": "Like every document in GitScribe, it's saved in your project, so every change is tracked and synced with the rest of your writing."
     },
     {
-     "t": 49.093,
+     "t": 49.096,
      "chapter": "Editing strings",
      "text": "Click any cell to edit it, like a spreadsheet. Let's give the New Game button a stronger line: Cross the Water."
     },
     {
-     "t": 57.749,
+     "t": 57.752,
      "chapter": "Editing strings",
      "text": "The length updates as you type, counting every character the player sees, spaces and punctuation included. The little bar shows how close you are to the limit."
     },
     {
-     "t": 69.348,
+     "t": 69.352,
      "chapter": "Editing strings",
      "text": "Context and Notes are for translators. A note like \"verb phrase, keep it short\" saves them a guess."
     },
     {
-     "t": 77.831,
+     "t": 77.835,
      "chapter": "Character limits",
      "text": "Limits matter because menus and speech bubbles don't stretch, and translations often run longer than English."
     },
     {
-     "t": 86.4,
+     "t": 86.403,
      "chapter": "Character limits",
      "text": "Open the inspector. This table's default limit is forty characters, set in the Default char limit field."
     },
     {
-     "t": 94.803,
+     "t": 94.806,
      "chapter": "Character limits",
      "text": "The table also has a status, In Review here, just like any other document, so it shows up on the Review board with the rest."
     },
     {
-     "t": 104.337,
+     "t": 104.34,
      "chapter": "Character limits",
      "text": "Close the inspector again for room. Any row can set its own limit in the Length column. The main title, for example, is capped at twenty-four."
     },
     {
-     "t": 114.723,
+     "t": 114.726,
      "chapter": "Character limits",
      "text": "Now look at Ilse's bark at the bottom. It's sixty-seven characters against a limit of forty-eight, so the row turns red."
     },
     {
-     "t": 123.723,
+     "t": 123.726,
      "chapter": "Character limits",
      "text": "The problem count at the top flags it too. And the Problems board lists it alongside every other issue in the project. Click it to jump straight back."
     },
     {
-     "t": 133.937,
+     "t": 133.94,
      "chapter": "Character limits",
      "text": "Fix it the way a writer would: cut the line. The bell hears you, little lamp. Come down."
     },
     {
-     "t": 141.543,
+     "t": 141.545,
      "chapter": "Character limits",
      "text": "Forty-three characters. It fits, and the problem is gone."
     },
     {
-     "t": 147.16,
+     "t": 147.177,
      "chapter": "Adding strings and IDs",
      "text": "Now let's add a bark. Add string puts a new row at the bottom, with the cursor ready."
     },
     {
-     "t": 153.903,
+     "t": 153.921,
      "chapter": "Adding strings and IDs",
      "text": "An empty row is flagged with a warning, so a stubbed-out string never slips through. Type the line."
     },
     {
-     "t": 161.429,
+     "t": 161.446,
      "chapter": "Adding strings and IDs",
      "text": "Its ID is numbered after the last one. Give it a proper name instead. Spaces turn into underscores as you type."
     },
     {
-     "t": 170.246,
+     "t": 170.265,
      "chapter": "Adding strings and IDs",
      "text": "Fill in the context too: who says it, and when it plays."
     },
     {
-     "t": 175.525,
+     "t": 175.543,
      "chapter": "Adding strings and IDs",
      "text": "IDs must be unique. Watch what happens if this one clashes with Sela's bark."
     },
     {
-     "t": 182.444,
+     "t": 182.465,
      "chapter": "Adding strings and IDs",
      "text": "Both rows clash, and the new one turns red with a duplicate ID problem. In the engine, one would silently replace the other."
     },
     {
-     "t": 192.401,
+     "t": 192.42,
      "chapter": "Adding strings and IDs",
      "text": "Change it back, and the table is clean again."
     },
     {
-     "t": 196.46,
+     "t": 196.479,
      "chapter": "Adding strings and IDs",
      "text": "The filter finds strings by ID, text or context, which helps once a table grows to hundreds of rows. The cross at the end of a row deletes it."
     },
     {
-     "t": 209.06,
+     "t": 209.101,
      "chapter": "Exporting for localisation",
      "text": "When it's time to hand off, open Export. CSV includes every column, for your localisation team's spreadsheet or translation tool."
     },
     {
-     "t": 219.363,
+     "t": 219.404,
      "chapter": "Exporting for localisation",
      "text": "GitScribe tells you where it saved the file. The CSV keeps the context and notes columns, so translators see everything you wrote for them."
     },
     {
-     "t": 229.235,
+     "t": 229.277,
      "chapter": "Exporting for localisation",
      "text": "JSON maps each ID to its text, ready for the engine to load. Export again whenever the text changes; the table stays the source of truth."
     },
     {
-     "t": 240.08,
+     "t": 240.122,
      "chapter": "Exporting for localisation",
      "text": "A tip: start each ID with its area, like UI, ITEM or BARK, then a short name. Related strings sit together, and the engine team can find any line by its ID."
     },
     {
-     "t": 254.559,
+     "t": 254.602,
      "chapter": "Exporting for localisation",
      "text": "So: keep your game's short text in string tables, set limits so it fits on screen, keep IDs unique, and export whenever the team needs it. Next, we'll look at comments, review and problems."
     }
    ],
    "cues": [
     {
-     "s": 5.704,
-     "e": 8.897,
+     "s": 5.71,
+     "e": 8.903,
      "text": "Not all game text lives in scenes and dialogue."
     },
     {
-     "s": 9.269,
-     "e": 14.897,
+     "s": 9.275,
+     "e": 14.903,
      "text": "Menu labels, item names, tutorial prompts and barks all need writing,"
     },
     {
-     "s": 14.834,
-     "e": 17.419,
+     "s": 14.84,
+     "e": 17.425,
      "text": "checking, and handing to translators."
     },
     {
-     "s": 17.53,
-     "e": 19.506,
+     "s": 17.536,
+     "e": 19.512,
      "text": "That's what string tables are for."
     },
     {
-     "s": 20.182,
-     "e": 24.245,
+     "s": 20.189,
+     "e": 24.252,
      "text": "Keeping them next to your story keeps the voice consistent, and"
     },
     {
-     "s": 24.182,
-     "e": 27.636,
+     "s": 24.189,
+     "e": 27.643,
      "text": "you decide what a label says, not whoever happens to be"
     },
     {
-     "s": 27.53,
-     "e": 29.115,
+     "s": 27.537,
+     "e": 29.122,
      "text": "wiring up the menu."
     },
     {
-     "s": 29.887,
-     "e": 34.037,
+     "s": 29.893,
+     "e": 34.043,
      "text": "Each row is one string: an ID the game engine looks"
     },
     {
-     "s": 33.974,
-     "e": 37.689,
+     "s": 33.98,
+     "e": 37.695,
      "text": "up, the text the player sees, a note on where it"
     },
     {
-     "s": 37.626,
-     "e": 39.776,
+     "s": 37.632,
+     "e": 39.782,
      "text": "appears, and its length."
     },
     {
-     "s": 40.439,
-     "e": 44.85,
+     "s": 40.443,
+     "e": 44.854,
      "text": "Like every document in GitScribe, it's saved in your project, so"
     },
     {
-     "s": 44.787,
-     "e": 47.806,
+     "s": 44.791,
+     "e": 47.81,
      "text": "every change is tracked and synced with the rest of your"
     },
     {
-     "s": 47.874,
-     "e": 48.502,
+     "s": 47.878,
+     "e": 48.506,
      "text": "writing."
     },
     {
-     "s": 49.18,
-     "e": 52.547,
+     "s": 49.183,
+     "e": 52.55,
      "text": "Click any cell to edit it, like a spreadsheet."
     },
     {
-     "s": 52.484,
-     "e": 56.286,
+     "s": 52.487,
+     "e": 56.289,
      "text": "Let's give the New Game button a stronger line: Cross the"
     },
     {
-     "s": 56.223,
-     "e": 57.156,
+     "s": 56.226,
+     "e": 57.159,
      "text": "Water."
     },
     {
-     "s": 57.836,
-     "e": 62.16,
+     "s": 57.839,
+     "e": 62.163,
      "text": "The length updates as you type, counting every character the player"
     },
     {
-     "s": 62.097,
-     "e": 65.812,
+     "s": 62.1,
+     "e": 65.815,
      "text": "sees, spaces and punctuation included."
     },
     {
-     "s": 65.749,
-     "e": 68.769,
+     "s": 65.752,
+     "e": 68.772,
      "text": "The little bar shows how close you are to the limit."
     },
     {
-     "s": 69.435,
-     "e": 72.281,
+     "s": 69.439,
+     "e": 72.285,
      "text": "Context and Notes are for translators."
     },
     {
-     "s": 72.391,
-     "e": 76.455,
+     "s": 72.395,
+     "e": 76.459,
      "text": "A note like \"verb phrase, keep it short\" saves them a"
     },
     {
-     "s": 76.522,
-     "e": 77.237,
+     "s": 76.526,
+     "e": 77.241,
      "text": "guess."
     },
     {
-     "s": 78.005,
-     "e": 83.633,
+     "s": 78.009,
+     "e": 83.637,
      "text": "Limits matter because menus and speech bubbles don't stretch, and translations"
     },
     {
-     "s": 83.657,
-     "e": 85.807,
+     "s": 83.661,
+     "e": 85.811,
      "text": "often run longer than English."
     },
     {
-     "s": 86.487,
-     "e": 88.115,
+     "s": 86.49,
+     "e": 88.118,
      "text": "Open the inspector."
     },
     {
-     "s": 88.313,
-     "e": 92.637,
+     "s": 88.316,
+     "e": 92.64,
      "text": "This table's default limit is forty characters, set in the Default"
     },
     {
-     "s": 92.574,
-     "e": 94.115,
+     "s": 92.577,
+     "e": 94.118,
      "text": "char limit field."
     },
     {
-     "s": 94.89,
-     "e": 99.214,
+     "s": 94.893,
+     "e": 99.217,
      "text": "The table also has a status, In Review here, just like"
     },
     {
-     "s": 99.151,
-     "e": 102.518,
+     "s": 99.154,
+     "e": 102.521,
      "text": "any other document, so it shows up on the Review board"
     },
     {
-     "s": 102.455,
-     "e": 103.475,
+     "s": 102.458,
+     "e": 103.478,
      "text": "with the rest."
     },
     {
-     "s": 104.424,
-     "e": 106.878,
+     "s": 104.427,
+     "e": 106.881,
      "text": "Close the inspector again for room."
     },
     {
-     "s": 107.12,
-     "e": 110.661,
+     "s": 107.123,
+     "e": 110.664,
      "text": "Any row can set its own limit in the Length column."
     },
     {
-     "s": 110.598,
-     "e": 114.052,
+     "s": 110.601,
+     "e": 114.055,
      "text": "The main title, for example, is capped at twenty-four."
     },
     {
-     "s": 114.81,
-     "e": 117.308,
+     "s": 114.813,
+     "e": 117.311,
      "text": "Now look at Ilse's bark at the bottom."
     },
     {
-     "s": 117.419,
-     "e": 122.003,
+     "s": 117.422,
+     "e": 122.006,
      "text": "It's sixty-seven characters against a limit of forty-eight, so the row"
     },
     {
-     "s": 121.984,
-     "e": 123.134,
+     "s": 121.987,
+     "e": 123.137,
      "text": "turns red."
     },
     {
-     "s": 123.872,
-     "e": 126.612,
+     "s": 123.875,
+     "e": 126.615,
      "text": "The problem count at the top flags it too."
     },
     {
-     "s": 126.766,
-     "e": 130.308,
+     "s": 126.769,
+     "e": 130.311,
      "text": "And the Problems board lists it alongside every other issue in"
     },
     {
-     "s": 130.245,
-     "e": 131.525,
+     "s": 130.248,
+     "e": 131.528,
      "text": "the project."
     },
     {
-     "s": 131.506,
-     "e": 133.351,
+     "s": 131.509,
+     "e": 133.354,
      "text": "Click it to jump straight back."
     },
     {
-     "s": 134.111,
-     "e": 137.478,
+     "s": 134.114,
+     "e": 137.481,
      "text": "Fix it the way a writer would: cut the line."
     },
     {
-     "s": 137.676,
-     "e": 139.87,
+     "s": 137.679,
+     "e": 139.873,
      "text": "The bell hears you, little lamp."
     },
     {
-     "s": 139.937,
-     "e": 140.957,
+     "s": 139.94,
+     "e": 140.96,
      "text": "Come down."
     },
     {
-     "s": 141.717,
-     "e": 143.519,
+     "s": 141.719,
+     "e": 143.521,
      "text": "Forty-three characters."
     },
     {
-     "s": 143.63,
-     "e": 146.302,
+     "s": 143.632,
+     "e": 146.304,
      "text": "It fits, and the problem is gone."
     },
     {
-     "s": 147.334,
-     "e": 149.006,
+     "s": 147.351,
+     "e": 149.023,
      "text": "Now let's add a bark."
     },
     {
-     "s": 149.16,
-     "e": 152.18,
+     "s": 149.177,
+     "e": 152.197,
      "text": "Add string puts a new row at the bottom, with the"
     },
     {
-     "s": 152.117,
-     "e": 153.31,
+     "s": 152.134,
+     "e": 153.327,
      "text": "cursor ready."
     },
     {
-     "s": 154.052,
-     "e": 157.618,
+     "s": 154.07,
+     "e": 157.636,
      "text": "An empty row is flagged with a warning, so a stubbed-out"
     },
     {
-     "s": 157.555,
-     "e": 159.531,
+     "s": 157.573,
+     "e": 159.549,
      "text": "string never slips through."
     },
     {
-     "s": 159.642,
-     "e": 160.836,
+     "s": 159.66,
+     "e": 160.854,
      "text": "Type the line."
     },
     {
-     "s": 161.516,
-     "e": 164.492,
+     "s": 161.533,
+     "e": 164.509,
      "text": "Its ID is numbered after the last one."
     },
     {
-     "s": 164.646,
-     "e": 166.362,
+     "s": 164.663,
+     "e": 166.379,
      "text": "Give it a proper name instead."
     },
     {
-     "s": 166.82,
-     "e": 169.666,
+     "s": 166.837,
+     "e": 169.683,
      "text": "Spaces turn into underscores as you type."
     },
     {
-     "s": 170.42,
-     "e": 174.048,
+     "s": 170.439,
+     "e": 174.067,
      "text": "Fill in the context too: who says it, and when it"
     },
     {
-     "s": 173.985,
-     "e": 174.918,
+     "s": 174.004,
+     "e": 174.937,
      "text": "plays."
     },
     {
-     "s": 175.699,
-     "e": 177.979,
+     "s": 175.717,
+     "e": 177.997,
      "text": "IDs must be unique."
     },
     {
-     "s": 178.134,
-     "e": 181.762,
+     "s": 178.152,
+     "e": 181.78,
      "text": "Watch what happens if this one clashes with Sela's bark."
     },
     {
-     "s": 182.618,
-     "e": 186.246,
+     "s": 182.639,
+     "e": 186.267,
      "text": "Both rows clash, and the new one turns red with a"
     },
     {
-     "s": 186.183,
-     "e": 188.072,
+     "s": 186.204,
+     "e": 188.093,
      "text": "duplicate ID problem."
     },
     {
-     "s": 188.27,
-     "e": 191.811,
+     "s": 188.291,
+     "e": 191.832,
      "text": "In the engine, one would silently replace the other."
     },
     {
-     "s": 192.575,
-     "e": 195.768,
+     "s": 192.594,
+     "e": 195.787,
      "text": "Change it back, and the table is clean again."
     },
     {
-     "s": 196.547,
-     "e": 201.914,
+     "s": 196.566,
+     "e": 201.933,
      "text": "The filter finds strings by ID, text or context, which helps"
     },
     {
-     "s": 201.851,
-     "e": 204.567,
+     "s": 201.87,
+     "e": 204.586,
      "text": "once a table grows to hundreds of rows."
     },
     {
-     "s": 204.721,
-     "e": 207.48,
+     "s": 204.74,
+     "e": 207.499,
      "text": "The cross at the end of a row deletes it."
     },
     {
-     "s": 209.147,
-     "e": 212.167,
+     "s": 209.188,
+     "e": 212.208,
      "text": "When it's time to hand off, open Export."
     },
     {
-     "s": 212.538,
-     "e": 218.08,
+     "s": 212.579,
+     "e": 218.121,
      "text": "CSV includes every column, for your localisation team's spreadsheet or translation"
     },
     {
-     "s": 218.017,
-     "e": 218.775,
+     "s": 218.058,
+     "e": 218.816,
      "text": "tool."
     },
     {
-     "s": 219.537,
-     "e": 222.383,
+     "s": 219.578,
+     "e": 222.424,
      "text": "GitScribe tells you where it saved the file."
     },
     {
-     "s": 222.32,
-     "e": 227.078,
+     "s": 222.361,
+     "e": 227.119,
      "text": "The CSV keeps the context and notes columns, so translators see"
     },
     {
-     "s": 227.189,
-     "e": 228.643,
+     "s": 227.23,
+     "e": 228.684,
      "text": "everything you wrote for them."
     },
     {
-     "s": 229.409,
-     "e": 233.298,
+     "s": 229.451,
+     "e": 233.34,
      "text": "JSON maps each ID to its text, ready for the engine"
     },
     {
-     "s": 233.235,
-     "e": 234.428,
+     "s": 233.277,
+     "e": 234.47,
      "text": "to load."
     },
     {
-     "s": 234.496,
-     "e": 238.602,
+     "s": 234.538,
+     "e": 238.644,
      "text": "Export again whenever the text changes; the table stays the source"
     },
     {
-     "s": 238.539,
-     "e": 239.472,
+     "s": 238.581,
+     "e": 239.514,
      "text": "of truth."
     },
     {
-     "s": 240.167,
-     "e": 245.882,
+     "s": 240.209,
+     "e": 245.924,
      "text": "A tip: start each ID with its area, like UI, ITEM"
     },
     {
-     "s": 245.819,
-     "e": 247.969,
+     "s": 245.861,
+     "e": 248.011,
      "text": "or BARK, then a short name."
     },
     {
-     "s": 248.341,
-     "e": 252.317,
+     "s": 248.383,
+     "e": 252.359,
      "text": "Related strings sit together, and the engine team can find any"
     },
     {
-     "s": 252.254,
-     "e": 253.882,
+     "s": 252.296,
+     "e": 253.924,
      "text": "line by its ID."
     },
     {
-     "s": 254.733,
-     "e": 259.405,
+     "s": 254.776,
+     "e": 259.448,
      "text": "So: keep your game's short text in string tables, set limits"
     },
     {
-     "s": 259.298,
-     "e": 264.187,
+     "s": 259.341,
+     "e": 264.23,
      "text": "so it fits on screen, keep IDs unique, and export whenever"
     },
     {
-     "s": 264.124,
-     "e": 265.144,
+     "s": 264.167,
+     "e": 265.187,
      "text": "the team needs it."
     },
     {
-     "s": 265.602,
-     "e": 269.405,
+     "s": 265.645,
+     "e": 269.448,
      "text": "Next, we'll look at comments, review and problems."
     }
    ],
@@ -8994,7 +8994,7 @@ window.COURSE = {
     {
      "keys": "Alt+Meta+m",
      "does": "Comment on the selected text",
-     "t": 78.543
+     "t": 78.658
     },
     {
      "keys": "Enter",
@@ -9007,575 +9007,575 @@ window.COURSE = {
     "09-boards",
     "15-sync"
    ],
-   "duration": 279.963,
+   "duration": 280.084,
    "chapters": [
     {
-     "t": 5.532,
+     "t": 5.533,
      "title": "Comments on the text"
     },
     {
-     "t": 105.2,
+     "t": 105.314,
      "title": "The Review board"
     },
     {
-     "t": 155.431,
+     "t": 155.55,
      "title": "Locking finished work"
     },
     {
-     "t": 186.957,
+     "t": 187.072,
      "title": "The Problems board"
     },
     {
-     "t": 256.283,
+     "t": 256.403,
      "title": "Recap"
     }
    ],
    "transcript": [
     {
-     "t": 5.532,
+     "t": 5.533,
      "chapter": "Comments on the text",
      "text": "Writing for a game is a team sport. Your lead, your quest designers and your voice director all need to give notes on the same pages. In this lesson you will leave and answer comments, move scenes through review, lock finished work, and let GitScribe point out problems before anyone else finds them."
     },
     {
-     "t": 26.454,
+     "t": 26.457,
      "chapter": "Comments on the text",
      "text": "Here is The Flooded Stair. The yellow highlights are comments from Priya, our narrative lead."
     },
     {
-     "t": 33.634,
+     "t": 33.638,
      "chapter": "Comments on the text",
      "text": "Click a highlight, and the inspector jumps to the Comments tab with that note picked out."
     },
     {
-     "t": 39.681,
+     "t": 39.685,
      "chapter": "Comments on the text",
      "text": "Each card shows the quoted text, who wrote it, and when. Priya thinks the word home gives the ending away, which is exactly the kind of note you want before the scene goes to voice recording."
     },
     {
-     "t": 52.684,
+     "t": 52.688,
      "chapter": "Comments on the text",
      "text": "Type a reply underneath, and press Enter to send it."
     },
     {
-     "t": 57.51,
+     "t": 57.515,
      "chapter": "Comments on the text",
      "text": "Once a note has been dealt with, press Resolve. The highlight disappears from the text, but the conversation is kept. Tick Show resolved at the bottom to bring old notes back, like this one from Jordan, our voice director."
     },
     {
-     "t": 72.98,
+     "t": 73.039,
      "chapter": "Comments on the text",
      "text": "To start a comment of your own, select some text,"
     },
     {
-     "t": 77.759,
+     "t": 77.873,
      "chapter": "Comments on the text",
      "text": "then press ⌥⌘M, or click the speech bubble in the toolbar."
     },
     {
-     "t": 83.461,
+     "t": 83.573,
      "chapter": "Comments on the text",
      "text": "Write the note and press Enter. Comments are kept in the project's own comments folder, linked to the document, never in the Markdown. Your scene stays clean, and notes survive a rename."
     },
     {
-     "t": 96.464,
+     "t": 96.576,
      "chapter": "Comments on the text",
      "text": "One thing to know: comments belong to the main editor. They do not show in the split pane or in the Scrivenings view."
     },
     {
-     "t": 105.2,
+     "t": 105.314,
      "chapter": "The Review board",
      "text": "Now step back to the whole project. Open the Review board from the Boards list."
     },
     {
-     "t": 111.335,
+     "t": 111.448,
      "chapter": "The Review board",
      "text": "Every document sits in a column for its status, from Idea through Draft, In Review and Revised, to Approved and Locked."
     },
     {
-     "t": 121.291,
+     "t": 121.405,
      "chapter": "The Review board",
      "text": "The speech-bubble badge counts open comments, so you can see at a glance which scenes still have notes."
     },
     {
-     "t": 128.47,
+     "t": 128.584,
      "chapter": "The Review board",
      "text": "To change a status, drag the card. The Flooded Stair goes back to In Review for Priya to read again."
     },
     {
-     "t": 136.783,
+     "t": 136.9,
      "chapter": "The Review board",
      "text": "Click the card to check. In the Details tab, its Status now says In Review. It is the same field, saved straight into the scene file."
     },
     {
-     "t": 147.454,
+     "t": 147.572,
      "chapter": "The Review board",
      "text": "Back on the board, the menu at the top narrows it to one document type, such as just your quests."
     },
     {
-     "t": 155.431,
+     "t": 155.55,
      "chapter": "Locking finished work",
      "text": "When a scene is final, for example because it has gone to voice recording, lock it."
     },
     {
-     "t": 162.265,
+     "t": 162.382,
      "chapter": "Locking finished work",
      "text": "Set its status to Locked in the Details tab."
     },
     {
-     "t": 166.744,
+     "t": 166.86,
      "chapter": "Locking finished work",
      "text": "A banner appears, and the text can no longer be changed, even by accident."
     },
     {
-     "t": 173.135,
+     "t": 173.25,
      "chapter": "Locking finished work",
      "text": "The comment button is switched off too. Locking works the same way for dialogue scripts and string tables."
     },
     {
-     "t": 180.741,
+     "t": 180.856,
      "chapter": "Locking finished work",
      "text": "To edit it again, press Unlock, which sets the status back to Approved."
     },
     {
-     "t": 186.957,
+     "t": 187.072,
      "chapter": "The Problems board",
      "text": "The Problems board reads the whole project and lists anything that needs a fix."
     },
     {
-     "t": 192.919,
+     "t": 193.034,
      "chapter": "The Problems board",
      "text": "Here it found a link to a document that does not exist, a line of text that is too long for its string limit, and the scene with open comments. The string is the original demo copy; the string tables lesson fixes it."
     },
     {
-     "t": 208.021,
+     "t": 208.135,
      "chapter": "The Problems board",
      "text": "It also catches missing images, errors in dialogue scripts, and documents that a teammate edited at the same time as you."
     },
     {
-     "t": 217.017,
+     "t": 217.131,
      "chapter": "The Problems board",
      "text": "The toggles at the top show or hide errors, warnings, and notes."
     },
     {
-     "t": 223.138,
+     "t": 223.254,
      "chapter": "The Problems board",
      "text": "Click a problem to open the document. The Ledger of the Drowned mentions The Sunken Archive, which nobody has written yet."
     },
     {
-     "t": 232.049,
+     "t": 232.167,
      "chapter": "The Problems board",
      "text": "In the Links tab, missing links are marked with a plus. Click it to create the document, and GitScribe files it in your Ideas folder for later."
     },
     {
-     "t": 242.266,
+     "t": 242.385,
      "chapter": "The Problems board",
      "text": "Back on the Problems board, that warning is gone."
     },
     {
-     "t": 246.836,
+     "t": 246.955,
      "chapter": "The Problems board",
      "text": "Make a habit of opening this board before you compile or sync. It takes a second, and it saves your team from chasing broken links later."
     },
     {
-     "t": 256.283,
+     "t": 256.403,
      "chapter": "Recap",
      "text": "So: comment on selected text, reply and resolve in the Comments tab, drag cards on the Review board, lock final work, and check the Problems board before you share. Next, you will compile the project into PDFs, a lore wiki and game data."
     }
    ],
    "cues": [
     {
-     "s": 5.619,
-     "e": 8.725,
+     "s": 5.62,
+     "e": 8.726,
      "text": "Writing for a game is a team sport."
     },
     {
-     "s": 8.662,
-     "e": 12.899,
+     "s": 8.663,
+     "e": 12.9,
      "text": "Your lead, your quest designers and your voice director all need"
     },
     {
-     "s": 12.793,
-     "e": 15.16,
+     "s": 12.794,
+     "e": 15.161,
      "text": "to give notes on the same pages."
     },
     {
-     "s": 15.097,
-     "e": 18.899,
+     "s": 15.098,
+     "e": 18.9,
      "text": "In this lesson you will leave and answer comments, move scenes"
     },
     {
-     "s": 18.836,
-     "e": 23.856,
+     "s": 18.837,
+     "e": 23.857,
      "text": "through review, lock finished work, and let GitScribe point out problems"
     },
     {
-     "s": 23.793,
-     "e": 25.856,
+     "s": 23.794,
+     "e": 25.857,
      "text": "before anyone else finds them."
     },
     {
-     "s": 26.541,
-     "e": 28.734,
+     "s": 26.544,
+     "e": 28.737,
      "text": "Here is The Flooded Stair."
     },
     {
-     "s": 28.889,
-     "e": 32.952,
+     "s": 28.892,
+     "e": 32.955,
      "text": "The yellow highlights are comments from Priya, our narrative lead."
     },
     {
-     "s": 33.721,
-     "e": 37.349,
+     "s": 33.725,
+     "e": 37.353,
      "text": "Click a highlight, and the inspector jumps to the Comments tab"
     },
     {
-     "s": 37.286,
-     "e": 39.001,
+     "s": 37.29,
+     "e": 39.005,
      "text": "with that note picked out."
     },
     {
-     "s": 39.768,
-     "e": 44.092,
+     "s": 39.772,
+     "e": 44.096,
      "text": "Each card shows the quoted text, who wrote it, and when."
     },
     {
-     "s": 44.29,
-     "e": 47.744,
+     "s": 44.294,
+     "e": 47.748,
      "text": "Priya thinks the word home gives the ending away, which is"
     },
     {
-     "s": 47.681,
-     "e": 50.874,
+     "s": 47.685,
+     "e": 50.878,
      "text": "exactly the kind of note you want before the scene goes"
     },
     {
-     "s": 50.768,
-     "e": 52.092,
+     "s": 50.772,
+     "e": 52.096,
      "text": "to voice recording."
     },
     {
-     "s": 52.771,
-     "e": 56.921,
+     "s": 52.775,
+     "e": 56.925,
      "text": "Type a reply underneath, and press Enter to send it."
     },
     {
-     "s": 57.684,
-     "e": 61.095,
+     "s": 57.689,
+     "e": 61.1,
      "text": "Once a note has been dealt with, press Resolve."
     },
     {
-     "s": 61.249,
-     "e": 65.747,
+     "s": 61.254,
+     "e": 65.752,
      "text": "The highlight disappears from the text, but the conversation is kept."
     },
     {
-     "s": 65.771,
-     "e": 69.573,
+     "s": 65.776,
+     "e": 69.578,
      "text": "Tick Show resolved at the bottom to bring old notes back,"
     },
     {
-     "s": 69.51,
-     "e": 72.182,
+     "s": 69.515,
+     "e": 72.187,
      "text": "like this one from Jordan, our voice director."
     },
     {
-     "s": 73.067,
-     "e": 76.608,
+     "s": 73.126,
+     "e": 76.667,
      "text": "To start a comment of your own, select some text,"
     },
     {
-     "s": 77.846,
-     "e": 81.909,
+     "s": 77.96,
+     "e": 82.023,
      "text": "then press option command M, or click the speech bubble in"
     },
     {
-     "s": 81.788,
-     "e": 82.866,
+     "s": 81.902,
+     "e": 82.98,
      "text": "the toolbar."
     },
     {
-     "s": 83.635,
-     "e": 85.959,
+     "s": 83.747,
+     "e": 86.071,
      "text": "Write the note and press Enter."
     },
     {
-     "s": 86.157,
-     "e": 89.698,
+     "s": 86.269,
+     "e": 89.81,
      "text": "Comments are kept in the project's own comments folder, linked to"
     },
     {
-     "s": 89.635,
-     "e": 92.481,
+     "s": 89.747,
+     "e": 92.593,
      "text": "the document, never in the Markdown."
     },
     {
-     "s": 92.461,
-     "e": 95.872,
+     "s": 92.573,
+     "e": 95.984,
      "text": "Your scene stays clean, and notes survive a rename."
     },
     {
-     "s": 96.638,
-     "e": 100.614,
+     "s": 96.75,
+     "e": 100.726,
      "text": "One thing to know: comments belong to the main editor."
     },
     {
-     "s": 100.725,
-     "e": 103.44,
+     "s": 100.837,
+     "e": 103.552,
      "text": "They do not show in the split pane or in the"
     },
     {
-     "s": 103.334,
-     "e": 104.614,
+     "s": 103.446,
+     "e": 104.726,
      "text": "Scrivenings view."
     },
     {
-     "s": 105.287,
-     "e": 107.828,
+     "s": 105.401,
+     "e": 107.942,
      "text": "Now step back to the whole project."
     },
     {
-     "s": 107.983,
-     "e": 110.741,
+     "s": 108.097,
+     "e": 110.855,
      "text": "Open the Review board from the Boards list."
     },
     {
-     "s": 111.422,
-     "e": 115.659,
+     "s": 111.535,
+     "e": 115.772,
      "text": "Every document sits in a column for its status, from Idea"
     },
     {
-     "s": 115.596,
-     "e": 120.702,
+     "s": 115.709,
+     "e": 120.815,
      "text": "through Draft, In Review and Revised, to Approved and Locked."
     },
     {
-     "s": 121.378,
-     "e": 125.267,
+     "s": 121.492,
+     "e": 125.381,
      "text": "The speech-bubble badge counts open comments, so you can see at"
     },
     {
-     "s": 125.204,
-     "e": 127.876,
+     "s": 125.318,
+     "e": 127.99,
      "text": "a glance which scenes still have notes."
     },
     {
-     "s": 128.557,
-     "e": 131.142,
+     "s": 128.671,
+     "e": 131.256,
      "text": "To change a status, drag the card."
     },
     {
-     "s": 131.6,
-     "e": 135.142,
+     "s": 131.714,
+     "e": 135.256,
      "text": "The Flooded Stair goes back to In Review for Priya to"
     },
     {
-     "s": 135.079,
-     "e": 136.185,
+     "s": 135.193,
+     "e": 136.299,
      "text": "read again."
     },
     {
-     "s": 136.87,
-     "e": 138.498,
+     "s": 136.987,
+     "e": 138.615,
      "text": "Click the card to check."
     },
     {
-     "s": 138.696,
-     "e": 142.672,
+     "s": 138.813,
+     "e": 142.789,
      "text": "In the Details tab, its Status now says In Review."
     },
     {
-     "s": 143.044,
-     "e": 146.846,
+     "s": 143.161,
+     "e": 146.963,
      "text": "It is the same field, saved straight into the scene file."
     },
     {
-     "s": 147.628,
-     "e": 150.908,
+     "s": 147.746,
+     "e": 151.026,
      "text": "Back on the board, the menu at the top narrows it"
     },
     {
-     "s": 150.845,
-     "e": 154.734,
+     "s": 150.963,
+     "e": 154.852,
      "text": "to one document type, such as just your quests."
     },
     {
-     "s": 155.605,
-     "e": 159.146,
+     "s": 155.724,
+     "e": 159.265,
      "text": "When a scene is final, for example because it has gone"
     },
     {
-     "s": 159.04,
-     "e": 161.581,
+     "s": 159.159,
+     "e": 161.7,
      "text": "to voice recording, lock it."
     },
     {
-     "s": 162.526,
-     "e": 166.067,
+     "s": 162.643,
+     "e": 166.184,
      "text": "Set its status to Locked in the Details tab."
     },
     {
-     "s": 166.831,
-     "e": 171.068,
+     "s": 166.947,
+     "e": 171.184,
      "text": "A banner appears, and the text can no longer be changed,"
     },
     {
-     "s": 171.005,
-     "e": 172.546,
+     "s": 171.121,
+     "e": 172.662,
      "text": "even by accident."
     },
     {
-     "s": 173.222,
-     "e": 175.72,
+     "s": 173.337,
+     "e": 175.835,
      "text": "The comment button is switched off too."
     },
     {
-     "s": 175.918,
-     "e": 180.155,
+     "s": 176.033,
+     "e": 180.27,
      "text": "Locking works the same way for dialogue scripts and string tables."
     },
     {
-     "s": 180.828,
-     "e": 185.152,
+     "s": 180.943,
+     "e": 185.267,
      "text": "To edit it again, press Unlock, which sets the status back"
     },
     {
-     "s": 185.089,
-     "e": 186.282,
+     "s": 185.204,
+     "e": 186.397,
      "text": "to Approved."
     },
     {
-     "s": 187.044,
-     "e": 191.194,
+     "s": 187.159,
+     "e": 191.309,
      "text": "The Problems board reads the whole project and lists anything that"
     },
     {
-     "s": 191.131,
-     "e": 192.324,
+     "s": 191.246,
+     "e": 192.439,
      "text": "needs a fix."
     },
     {
-     "s": 193.006,
-     "e": 195.852,
+     "s": 193.121,
+     "e": 195.967,
      "text": "Here it found a link to a document that does not"
     },
     {
-     "s": 196.006,
-     "e": 199.156,
+     "s": 196.121,
+     "e": 199.271,
      "text": "exist, a line of text that is too long for its"
     },
     {
-     "s": 199.136,
-     "e": 202.46,
+     "s": 199.251,
+     "e": 202.575,
      "text": "string limit, and the scene with open comments."
     },
     {
-     "s": 202.397,
-     "e": 206.46,
+     "s": 202.512,
+     "e": 206.575,
      "text": "The string is the original demo copy; the string tables lesson"
     },
     {
-     "s": 206.397,
-     "e": 207.417,
+     "s": 206.512,
+     "e": 207.532,
      "text": "fixes it."
     },
     {
-     "s": 208.108,
-     "e": 213.388,
+     "s": 208.222,
+     "e": 213.502,
      "text": "It also catches missing images, errors in dialogue scripts, and documents"
     },
     {
-     "s": 213.325,
-     "e": 216.345,
+     "s": 213.439,
+     "e": 216.459,
      "text": "that a teammate edited at the same time as you."
     },
     {
-     "s": 217.166,
-     "e": 221.602,
+     "s": 217.28,
+     "e": 221.716,
      "text": "The toggles at the top show or hide errors, warnings, and"
     },
     {
-     "s": 221.669,
-     "e": 222.471,
+     "s": 221.783,
+     "e": 222.585,
      "text": "notes."
     },
     {
-     "s": 223.225,
-     "e": 225.81,
+     "s": 223.341,
+     "e": 225.926,
      "text": "Click a problem to open the document."
     },
     {
-     "s": 226.008,
-     "e": 230.331,
+     "s": 226.124,
+     "e": 230.447,
      "text": "The Ledger of the Drowned mentions The Sunken Archive, which nobody"
     },
     {
-     "s": 230.268,
-     "e": 231.462,
+     "s": 230.384,
+     "e": 231.578,
      "text": "has written yet."
     },
     {
-     "s": 232.136,
-     "e": 235.982,
+     "s": 232.254,
+     "e": 236.1,
      "text": "In the Links tab, missing links are marked with a plus."
     },
     {
-     "s": 236.136,
-     "e": 239.764,
+     "s": 236.254,
+     "e": 239.882,
      "text": "Click it to create the document, and GitScribe files it in"
     },
     {
-     "s": 239.701,
-     "e": 241.677,
+     "s": 239.819,
+     "e": 241.795,
      "text": "your Ideas folder for later."
     },
     {
-     "s": 242.44,
-     "e": 245.981,
+     "s": 242.559,
+     "e": 246.1,
      "text": "Back on the Problems board, that warning is gone."
     },
     {
-     "s": 247.01,
-     "e": 250.377,
+     "s": 247.129,
+     "e": 250.496,
      "text": "Make a habit of opening this board before you compile or"
     },
     {
-     "s": 250.314,
-     "e": 251.247,
+     "s": 250.433,
+     "e": 251.366,
      "text": "sync."
     },
     {
-     "s": 251.184,
-     "e": 254.203,
+     "s": 251.303,
+     "e": 254.322,
      "text": "It takes a second, and it saves your team from chasing"
     },
     {
-     "s": 254.14,
-     "e": 255.682,
+     "s": 254.259,
+     "e": 255.801,
      "text": "broken links later."
     },
     {
-     "s": 256.457,
-     "e": 261.216,
+     "s": 256.577,
+     "e": 261.336,
      "text": "So: comment on selected text, reply and resolve in the Comments"
     },
     {
-     "s": 261.153,
-     "e": 265.998,
+     "s": 261.273,
+     "e": 266.118,
      "text": "tab, drag cards on the Review board, lock final work, and"
     },
     {
-     "s": 265.935,
-     "e": 268.694,
+     "s": 266.055,
+     "e": 268.814,
      "text": "check the Problems board before you share."
     },
     {
-     "s": 269.066,
-     "e": 273.129,
+     "s": 269.186,
+     "e": 273.249,
      "text": "Next, you will compile the project into PDFs, a lore wiki"
     },
     {
-     "s": 273.153,
-     "e": 274.172,
+     "s": 273.273,
+     "e": 274.292,
      "text": "and game data."
     }
    ],
@@ -9602,564 +9602,564 @@ window.COURSE = {
     "12-string-tables",
     "13-review"
    ],
-   "duration": 283.267,
+   "duration": 283.445,
    "chapters": [
     {
-     "t": 5.542,
+     "t": 5.529,
      "title": "The Compile dialog"
     },
     {
-     "t": 52.995,
+     "t": 52.985,
      "title": "PDF and Word"
     },
     {
-     "t": 106.684,
+     "t": 106.833,
      "title": "Web page and Markdown"
     },
     {
-     "t": 139.787,
+     "t": 139.934,
      "title": "The Lore Wiki"
     },
     {
-     "t": 196.124,
+     "t": 196.269,
      "title": "Game data"
     },
     {
-     "t": 251.895,
+     "t": 252.035,
      "title": "Recap"
     }
    ],
    "transcript": [
     {
-     "t": 5.542,
+     "t": 5.529,
      "chapter": "The Compile dialog",
      "text": "Sooner or later your writing has to leave GitScribe: a script for the voice actors, a world bible for the art team, or data for the game itself. That is what Compile is for."
     },
     {
-     "t": 18.631,
+     "t": 18.618,
      "chapter": "The Compile dialog",
      "text": "Click Compile in the top bar. At the top, you choose a format. There are six."
     },
     {
-     "t": 25.558,
+     "t": 25.545,
      "chapter": "The Compile dialog",
      "text": "Below that, you choose which top-level folders to include. Everything is ticked except Ideas and Research, since those are usually notes for yourself."
     },
     {
-     "t": 36.026,
+     "t": 36.014,
      "chapter": "The Compile dialog",
      "text": "The number after each folder tells you how many documents it holds, so you can see how big the result will be."
     },
     {
-     "t": 44.084,
+     "t": 44.073,
      "chapter": "The Compile dialog",
      "text": "Compiling saves any pending edits and writes a new export. It never rewrites your documents, so try things freely."
     },
     {
-     "t": 52.995,
+     "t": 52.985,
      "chapter": "PDF and Word",
      "text": "Say the voice director wants the Act One scenes. Untick everything except Manuscript."
     },
     {
-     "t": 62.813,
+     "t": 62.967,
      "chapter": "PDF and Word",
      "text": "The options add a title page and contents, show each scene's synopsis, and start each top folder on a new page."
     },
     {
-     "t": 71.553,
+     "t": 71.705,
      "chapter": "PDF and Word",
      "text": "PDF is already selected, so press Compile PDF."
     },
     {
-     "t": 77.084,
+     "t": 77.235,
      "chapter": "PDF and Word",
      "text": "Done. It tells you how many documents went in and where the file is. Open shows it in your PDF reader. Here is the book."
     },
     {
-     "t": 86.708,
+     "t": 86.857,
      "chapter": "PDF and Word",
      "text": "A title page and contents, then your folders become chapter headings, and each scene starts with its synopsis in italics. It is ready to print or send."
     },
     {
-     "t": 98.454,
+     "t": 98.602,
      "chapter": "PDF and Word",
      "text": "Back in the dialog, Word makes the same kind of book as an editable file, for producers who like tracked changes."
     },
     {
-     "t": 106.684,
+     "t": 106.833,
      "chapter": "Web page and Markdown",
      "text": "Markdown gives you one plain text file plus its images, handy if your studio keeps docs in a wiki or a code repository."
     },
     {
-     "t": 115.857,
+     "t": 116.005,
      "chapter": "Web page and Markdown",
      "text": "Web page puts everything into a single HTML file, with the images built in, so it opens in any browser and survives being emailed. Let's compile the selected folders that way."
     },
     {
-     "t": 128.602,
+     "t": 128.749,
      "chapter": "Web page and Markdown",
      "text": "It is one long page with the images built in, like the mood board here. Below come the characters, the world, and the scenes, all in one file."
     },
     {
-     "t": 139.787,
+     "t": 139.934,
      "chapter": "The Lore Wiki",
      "text": "The Lore Wiki is a favourite. It turns your characters, places and lore into a small website, with every link between documents working."
     },
     {
-     "t": 150.262,
+     "t": 150.407,
      "chapter": "The Lore Wiki",
      "text": "Keep the default folders and press Compile."
     },
     {
-     "t": 154.32,
+     "t": 154.465,
      "chapter": "The Lore Wiki",
      "text": "It is a folder with an index page that opens straight from disk, with no server. Let's open it."
     },
     {
-     "t": 161.583,
+     "t": 161.728,
      "chapter": "The Lore Wiki",
      "text": "Every document is listed on the left, grouped by type, like characters and places, and there is a search box at the top."
     },
     {
-     "t": 170.666,
+     "t": 170.812,
      "chapter": "The Lore Wiki",
      "text": "Pick a result, and you get Mira's page. The details from the inspector, like her role and relationships, sit in a box on the right, and her faction links to its own page."
     },
     {
-     "t": 182.987,
+     "t": 183.132,
      "chapter": "The Lore Wiki",
      "text": "The round button at the top of the sidebar switches the wiki between light and dark."
     },
     {
-     "t": 189.286,
+     "t": 189.432,
      "chapter": "The Lore Wiki",
      "text": "Zip the folder and share it with your art team. They can browse your world without installing anything."
     },
     {
-     "t": 196.124,
+     "t": 196.269,
      "chapter": "Game data",
      "text": "Last, the format your programmers care about. Back in the Compile dialog, choose Game data."
     },
     {
-     "t": 204.271,
+     "t": 204.415,
      "chapter": "Game data",
      "text": "It writes every dialogue script three ways: Yarn for Yarn Spinner, Ink for Inkle's Ink, and plain JSON for a custom engine. String tables come out as CSV and JSON, ready for localization."
     },
     {
-     "t": 219.632,
+     "t": 219.775,
      "chapter": "Game data",
      "text": "Everything lands in one game data folder. Inside, a dialogue folder holds the Yarn, Ink and JSON files, and a strings folder holds the CSV and JSON."
     },
     {
-     "t": 232.378,
+     "t": 232.519,
      "chapter": "Game data",
      "text": "The CSV opens in any spreadsheet, one row per line of text, so your translators can work on the strings directly and send them back."
     },
     {
-     "t": 242.25,
+     "t": 242.391,
      "chapter": "Game data",
      "text": "And this is the Oren scene as JSON: every line, speaker and choice, so the game reads the exact words you wrote."
     },
     {
-     "t": 251.895,
+     "t": 252.035,
      "chapter": "Recap",
      "text": "Compile as often as you like. Folder outputs never overwrite an earlier export; each new one gets a number on the end. To recap: pick a format, tick the folders, and compile. Use PDF or Word for people who read, the Lore Wiki for people who browse, and Game data for the engine. Next, you will share all of this with your team through GitHub."
     }
    ],
    "cues": [
     {
-     "s": 5.716,
-     "e": 10.127,
+     "s": 5.703,
+     "e": 10.114,
      "text": "Sooner or later your writing has to leave GitScribe: a script"
     },
     {
-     "s": 10.064,
-     "e": 13.692,
+     "s": 10.051,
+     "e": 13.679,
      "text": "for the voice actors, a world bible for the art team,"
     },
     {
-     "s": 13.629,
-     "e": 15.866,
+     "s": 13.616,
+     "e": 15.853,
      "text": "or data for the game itself."
     },
     {
-     "s": 15.803,
-     "e": 18.04,
+     "s": 15.79,
+     "e": 18.027,
      "text": "That is what Compile is for."
     },
     {
-     "s": 18.718,
-     "e": 21.172,
+     "s": 18.705,
+     "e": 21.159,
      "text": "Click Compile in the top bar."
     },
     {
-     "s": 21.327,
-     "e": 23.824,
+     "s": 21.314,
+     "e": 23.811,
      "text": "At the top, you choose a format."
     },
     {
-     "s": 23.761,
-     "e": 24.955,
+     "s": 23.748,
+     "e": 24.942,
      "text": "There are six."
     },
     {
-     "s": 25.645,
-     "e": 29.882,
+     "s": 25.632,
+     "e": 29.869,
      "text": "Below that, you choose which top-level folders to include."
     },
     {
-     "s": 29.819,
-     "e": 34.143,
+     "s": 29.806,
+     "e": 34.13,
      "text": "Everything is ticked except Ideas and Research, since those are usually"
     },
     {
-     "s": 34.08,
-     "e": 35.447,
+     "s": 34.067,
+     "e": 35.434,
      "text": "notes for yourself."
     },
     {
-     "s": 36.113,
-     "e": 39.828,
+     "s": 36.101,
+     "e": 39.816,
      "text": "The number after each folder tells you how many documents it"
     },
     {
-     "s": 39.896,
-     "e": 43.393,
+     "s": 39.884,
+     "e": 43.381,
      "text": "holds, so you can see how big the result will be."
     },
     {
-     "s": 44.171,
-     "e": 48.147,
+     "s": 44.16,
+     "e": 48.136,
      "text": "Compiling saves any pending edits and writes a new export."
     },
     {
-     "s": 48.432,
-     "e": 52.321,
+     "s": 48.421,
+     "e": 52.31,
      "text": "It never rewrites your documents, so try things freely."
     },
     {
-     "s": 53.169,
-     "e": 56.362,
+     "s": 53.159,
+     "e": 56.352,
      "text": "Say the voice director wants the Act One scenes."
     },
     {
-     "s": 56.473,
-     "e": 59.493,
+     "s": 56.463,
+     "e": 59.483,
      "text": "Untick everything except Manuscript."
     },
     {
-     "s": 62.9,
-     "e": 67.05,
+     "s": 63.054,
+     "e": 67.204,
      "text": "The options add a title page and contents, show each scene's"
     },
     {
-     "s": 66.987,
-     "e": 70.963,
+     "s": 67.141,
+     "e": 71.117,
      "text": "synopsis, and start each top folder on a new page."
     },
     {
-     "s": 71.727,
-     "e": 76.486,
+     "s": 71.879,
+     "e": 76.638,
      "text": "PDF is already selected, so press Compile PDF."
     },
     {
-     "s": 77.345,
-     "e": 78.104,
+     "s": 77.496,
+     "e": 78.255,
      "text": "Done."
     },
     {
-     "s": 78.214,
-     "e": 81.147,
+     "s": 78.365,
+     "e": 81.298,
      "text": "It tells you how many documents went in and where the"
     },
     {
-     "s": 81.084,
-     "e": 82.104,
+     "s": 81.235,
+     "e": 82.255,
      "text": "file is."
     },
     {
-     "s": 82.301,
-     "e": 84.538,
+     "s": 82.452,
+     "e": 84.689,
      "text": "Open shows it in your PDF reader."
     },
     {
-     "s": 84.91,
-     "e": 86.104,
+     "s": 85.061,
+     "e": 86.255,
      "text": "Here is the book."
     },
     {
-     "s": 86.795,
-     "e": 91.554,
+     "s": 86.944,
+     "e": 91.703,
      "text": "A title page and contents, then your folders become chapter headings,"
     },
     {
-     "s": 91.491,
-     "e": 95.38,
+     "s": 91.64,
+     "e": 95.529,
      "text": "and each scene starts with its synopsis in italics."
     },
     {
-     "s": 95.273,
-     "e": 97.467,
+     "s": 95.422,
+     "e": 97.616,
      "text": "It is ready to print or send."
     },
     {
-     "s": 98.628,
-     "e": 102.082,
+     "s": 98.776,
+     "e": 102.23,
      "text": "Back in the dialog, Word makes the same kind of book"
     },
     {
-     "s": 101.976,
-     "e": 106.082,
+     "s": 102.124,
+     "e": 106.23,
      "text": "as an editable file, for producers who like tracked changes."
     },
     {
-     "s": 106.771,
-     "e": 111.269,
+     "s": 106.92,
+     "e": 111.418,
      "text": "Markdown gives you one plain text file plus its images, handy"
     },
     {
-     "s": 111.206,
-     "e": 113.964,
+     "s": 111.355,
+     "e": 114.113,
      "text": "if your studio keeps docs in a wiki or a code"
     },
     {
-     "s": 113.901,
-     "e": 115.182,
+     "s": 114.05,
+     "e": 115.331,
      "text": "repository."
     },
     {
-     "s": 116.031,
-     "e": 120.181,
+     "s": 116.179,
+     "e": 120.329,
      "text": "Web page puts everything into a single HTML file, with the"
     },
     {
-     "s": 120.118,
-     "e": 124.181,
+     "s": 120.266,
+     "e": 124.329,
      "text": "images built in, so it opens in any browser and survives"
     },
     {
-     "s": 124.118,
-     "e": 125.485,
+     "s": 124.266,
+     "e": 125.633,
      "text": "being emailed."
     },
     {
-     "s": 125.422,
-     "e": 128.007,
+     "s": 125.57,
+     "e": 128.155,
      "text": "Let's compile the selected folders that way."
     },
     {
-     "s": 128.751,
-     "e": 132.491,
+     "s": 128.898,
+     "e": 132.638,
      "text": "It is one long page with the images built in, like"
     },
     {
-     "s": 132.385,
-     "e": 134.056,
+     "s": 132.532,
+     "e": 134.203,
      "text": "the mood board here."
     },
     {
-     "s": 133.993,
-     "e": 138.23,
+     "s": 134.14,
+     "e": 138.377,
      "text": "Below come the characters, the world, and the scenes, all in"
     },
     {
-     "s": 138.167,
-     "e": 139.187,
+     "s": 138.314,
+     "e": 139.334,
      "text": "one file."
     },
     {
-     "s": 139.874,
-     "e": 142.154,
+     "s": 140.021,
+     "e": 142.301,
      "text": "The Lore Wiki is a favourite."
     },
     {
-     "s": 142.222,
-     "e": 147.067,
+     "s": 142.369,
+     "e": 147.214,
      "text": "It turns your characters, places and lore into a small website,"
     },
     {
-     "s": 147.048,
-     "e": 149.676,
+     "s": 147.195,
+     "e": 149.823,
      "text": "with every link between documents working."
     },
     {
-     "s": 150.436,
-     "e": 153.716,
+     "s": 150.581,
+     "e": 153.861,
      "text": "Keep the default folders and press Compile."
     },
     {
-     "s": 154.407,
-     "e": 157.687,
+     "s": 154.552,
+     "e": 157.832,
      "text": "It is a folder with an index page that opens straight"
     },
     {
-     "s": 157.668,
-     "e": 160.035,
+     "s": 157.813,
+     "e": 160.18,
      "text": "from disk, with no server."
     },
     {
-     "s": 159.972,
-     "e": 160.992,
+     "s": 160.117,
+     "e": 161.137,
      "text": "Let's open it."
     },
     {
-     "s": 161.67,
-     "e": 165.82,
+     "s": 161.815,
+     "e": 165.965,
      "text": "Every document is listed on the left, grouped by type, like"
     },
     {
-     "s": 165.757,
-     "e": 169.298,
+     "s": 165.902,
+     "e": 169.443,
      "text": "characters and places, and there is a search box at the"
     },
     {
-     "s": 169.322,
-     "e": 169.994,
+     "s": 169.467,
+     "e": 170.139,
      "text": "top."
     },
     {
-     "s": 170.753,
-     "e": 173.816,
+     "s": 170.899,
+     "e": 173.962,
      "text": "Pick a result, and you get Mira's page."
     },
     {
-     "s": 173.97,
-     "e": 178.555,
+     "s": 174.116,
+     "e": 178.701,
      "text": "The details from the inspector, like her role and relationships, sit"
     },
     {
-     "s": 178.449,
-     "e": 181.251,
+     "s": 178.595,
+     "e": 181.397,
      "text": "in a box on the right, and her faction links to"
     },
     {
-     "s": 181.188,
-     "e": 182.381,
+     "s": 181.334,
+     "e": 182.527,
      "text": "its own page."
     },
     {
-     "s": 183.074,
-     "e": 186.354,
+     "s": 183.219,
+     "e": 186.499,
      "text": "The round button at the top of the sidebar switches the"
     },
     {
-     "s": 186.291,
-     "e": 188.615,
+     "s": 186.436,
+     "e": 188.76,
      "text": "wiki between light and dark."
     },
     {
-     "s": 189.46,
-     "e": 192.393,
+     "s": 189.606,
+     "e": 192.539,
      "text": "Zip the folder and share it with your art team."
     },
     {
-     "s": 192.503,
-     "e": 195.523,
+     "s": 192.649,
+     "e": 195.669,
      "text": "They can browse your world without installing anything."
     },
     {
-     "s": 196.298,
-     "e": 200.1,
+     "s": 196.443,
+     "e": 200.245,
      "text": "Last, the format your programmers care about."
     },
     {
-     "s": 200.037,
-     "e": 203.665,
+     "s": 200.182,
+     "e": 203.81,
      "text": "Back in the Compile dialog, choose Game data."
     },
     {
-     "s": 204.358,
-     "e": 209.204,
+     "s": 204.502,
+     "e": 209.348,
      "text": "It writes every dialogue script three ways: Yarn for Yarn Spinner,"
     },
     {
-     "s": 209.488,
-     "e": 214.073,
+     "s": 209.632,
+     "e": 214.217,
      "text": "Ink for Inkle's Ink, and plain JSON for a custom engine."
     },
     {
-     "s": 214.271,
-     "e": 219.03,
+     "s": 214.415,
+     "e": 219.174,
      "text": "String tables come out as CSV and JSON, ready for localization."
     },
     {
-     "s": 219.719,
-     "e": 222.825,
+     "s": 219.862,
+     "e": 222.968,
      "text": "Everything lands in one game data folder."
     },
     {
-     "s": 223.023,
-     "e": 228.217,
+     "s": 223.166,
+     "e": 228.36,
      "text": "Inside, a dialogue folder holds the Yarn, Ink and JSON files,"
     },
     {
-     "s": 228.11,
-     "e": 231.695,
+     "s": 228.253,
+     "e": 231.838,
      "text": "and a strings folder holds the CSV and JSON."
     },
     {
-     "s": 232.465,
-     "e": 236.789,
+     "s": 232.606,
+     "e": 236.93,
      "text": "The CSV opens in any spreadsheet, one row per line of"
     },
     {
-     "s": 236.726,
-     "e": 240.702,
+     "s": 236.867,
+     "e": 240.843,
      "text": "text, so your translators can work on the strings directly and"
     },
     {
-     "s": 240.639,
-     "e": 241.658,
+     "s": 240.78,
+     "e": 241.799,
      "text": "send them back."
     },
     {
-     "s": 242.337,
-     "e": 247.009,
+     "s": 242.478,
+     "e": 247.15,
      "text": "And this is the Oren scene as JSON: every line, speaker"
     },
     {
-     "s": 247.033,
-     "e": 251.096,
+     "s": 247.174,
+     "e": 251.237,
      "text": "and choice, so the game reads the exact words you wrote."
     },
     {
-     "s": 251.982,
-     "e": 254.436,
+     "s": 252.122,
+     "e": 254.576,
      "text": "Compile as often as you like."
     },
     {
-     "s": 254.591,
-     "e": 259.349,
+     "s": 254.731,
+     "e": 259.489,
      "text": "Folder outputs never overwrite an earlier export; each new one gets"
     },
     {
-     "s": 259.286,
-     "e": 260.393,
+     "s": 259.426,
+     "e": 260.533,
      "text": "a number on the end."
     },
     {
-     "s": 260.938,
-     "e": 265.697,
+     "s": 261.078,
+     "e": 265.837,
      "text": "To recap: pick a format, tick the folders, and compile."
     },
     {
-     "s": 265.895,
-     "e": 269.697,
+     "s": 266.035,
+     "e": 269.837,
      "text": "Use PDF or Word for people who read, the Lore Wiki"
     },
     {
-     "s": 269.634,
-     "e": 273.219,
+     "s": 269.774,
+     "e": 273.359,
      "text": "for people who browse, and Game data for the engine."
     },
     {
-     "s": 273.46,
-     "e": 276.306,
+     "s": 273.6,
+     "e": 276.446,
      "text": "Next, you will share all of this with your team through"
     },
     {
-     "s": 276.243,
-     "e": 277.175,
+     "s": 276.383,
+     "e": 277.315,
      "text": "GitHub."
     }
    ],
@@ -10192,634 +10192,634 @@ window.COURSE = {
     "13-review",
     "01-getting-started"
    ],
-   "duration": 283.955,
+   "duration": 284.008,
    "chapters": [
     {
-     "t": 5.537,
+     "t": 5.53,
      "title": "What sync does"
     },
     {
-     "t": 45.648,
+     "t": 45.637,
      "title": "Settings"
     },
     {
-     "t": 106.282,
+     "t": 106.268,
      "title": "Your first sync"
     },
     {
-     "t": 159.721,
+     "t": 159.713,
      "title": "When a teammate edits the same scene"
     },
     {
-     "t": 232.925,
+     "t": 232.946,
      "title": "Bringing in a teammate"
     },
     {
-     "t": 258.256,
+     "t": 258.308,
      "title": "Recap"
     }
    ],
    "transcript": [
     {
-     "t": 5.537,
+     "t": 5.53,
      "chapter": "What sync does",
      "text": "Until now, everything you have written lives on this one computer. In this lesson you will connect the project to GitHub, so your work is backed up and your whole team can write in the same project."
     },
     {
-     "t": 18.798,
+     "t": 18.791,
      "chapter": "What sync does",
      "text": "GitScribe already keeps a history for you. Every few minutes, and whenever you switch to another app, it quietly saves a version of the project."
     },
     {
-     "t": 28.849,
+     "t": 28.841,
      "chapter": "What sync does",
      "text": "Sync takes those saved versions, sends them up to GitHub, and brings back whatever your teammates have written. One button does both."
     },
     {
-     "t": 38.299,
+     "t": 38.289,
      "chapter": "What sync does",
      "text": "Right now it says Connect GitHub, and the grey dot means this project is not connected yet."
     },
     {
-     "t": 45.648,
+     "t": 45.637,
      "chapter": "Settings",
      "text": "Click it, and Settings opens."
     },
     {
-     "t": 49.081,
+     "t": 49.069,
      "chapter": "Settings",
      "text": "First, your name and email. Your name appears next to each version in History, so your team can see who wrote what."
     },
     {
-     "t": 58.081,
+     "t": 58.07,
      "chapter": "Settings",
      "text": "Next, GitHub access. GitHub asks for a token, which is like a password made just for this app. The steps underneath walk you through making one."
     },
     {
-     "t": 69.27,
+     "t": 69.259,
      "chapter": "Settings",
      "text": "Open the link, give the token access to only your writing repository, set Contents to read and write, then paste it here."
     },
     {
-     "t": 78.638,
+     "t": 78.625,
      "chapter": "Settings",
      "text": "It is stored encrypted on your computer and never written into the project. Our test server does not need a token, so we will leave this empty."
     },
     {
-     "t": 88.344,
+     "t": 88.331,
      "chapter": "Settings",
      "text": "Last, the repository address. On GitHub you would create an empty repository and copy its address. For this video, a test server on this computer stands in for GitHub, so the address points at this computer."
     },
     {
-     "t": 103.958,
+     "t": 103.944,
      "chapter": "Settings",
      "text": "Press Save."
     },
     {
-     "t": 106.282,
+     "t": 106.268,
      "chapter": "Your first sync",
      "text": "The button now says Sync, and its tooltip tells you how many saved versions are not on GitHub yet."
     },
     {
-     "t": 114.063,
+     "t": 114.05,
      "chapter": "Your first sync",
      "text": "Click Sync. The first time, it sends the whole project, so give it a moment."
     },
     {
-     "t": 120.356,
+     "t": 120.344,
      "chapter": "Your first sync",
      "text": "Synced. Everything is backed up. The dot turns green, and the status bar shows which repository you are connected to."
     },
     {
-     "t": 129.352,
+     "t": 129.341,
      "chapter": "Your first sync",
      "text": "Make it a habit: sync when you sit down to write, so you start with your team's latest work, and sync again when you stop."
     },
     {
-     "t": 138.435,
+     "t": 138.424,
      "chapter": "Your first sync",
      "text": "What if you are offline, on a train, say? To show you, we will switch our test server off."
     },
     {
-     "t": 145.951,
+     "t": 145.941,
      "chapter": "Your first sync",
      "text": "Your writing keeps saving on your computer as usual. Press Sync, and the button turns red and says Offline."
     },
     {
-     "t": 154.015,
+     "t": 154.007,
      "chapter": "Your first sync",
      "text": "Nothing is lost. When you are back online, press Sync again."
     },
     {
-     "t": 159.721,
+     "t": 159.713,
      "chapter": "When a teammate edits the same scene",
      "text": "Now, on her own computer, Priya rewrites the last line of The Flooded Stair, and syncs."
     },
     {
-     "t": 167.239,
+     "t": 167.231,
      "chapter": "When a teammate edits the same scene",
      "text": "You have not synced yet, and you change the same line yourself."
     },
     {
-     "t": 172.425,
+     "t": 172.417,
      "chapter": "When a teammate edits the same scene",
      "text": "Press Sync."
     },
     {
-     "t": 174.674,
+     "t": 174.683,
      "chapter": "When a teammate edits the same scene",
      "text": "GitScribe tells you that one document was edited by both of you. It never mixes two versions together, and it never fills your scene with confusing conflict markers."
     },
     {
-     "t": 186.112,
+     "t": 186.121,
      "chapter": "When a teammate edits the same scene",
      "text": "Your version stays where it was. Priya's is saved right beside it, marked with a warning sign."
     },
     {
-     "t": 193.293,
+     "t": 193.301,
      "chapter": "When a teammate edits the same scene",
      "text": "Open it. The title says it is the teammate's version, and the last line is Priya's."
     },
     {
-     "t": 200.219,
+     "t": 200.227,
      "chapter": "When a teammate edits the same scene",
      "text": "The Problems board lists it as an edit conflict too, so nobody forgets about it."
     },
     {
-     "t": 206.429,
+     "t": 206.437,
      "chapter": "When a teammate edits the same scene",
      "text": "To compare, open your version, then right-click the copy and choose Open in split. Now the two endings sit side by side."
     },
     {
-     "t": 216.887,
+     "t": 216.91,
      "chapter": "When a teammate edits the same scene",
      "text": "Copy anything you want to keep into your version, close the split, then move the copy to the trash. It stays in the history, so nothing is ever lost."
     },
     {
-     "t": 227.729,
+     "t": 227.754,
      "chapter": "When a teammate edits the same scene",
      "text": "Sync once more, and you are both up to date."
     },
     {
-     "t": 232.925,
+     "t": 232.946,
      "chapter": "Bringing in a teammate",
      "text": "How does a new teammate get the project in the first place? They open GitScribe, and on the welcome screen they choose Download from GitHub."
     },
     {
-     "t": 242.461,
+     "t": 242.483,
      "chapter": "Bringing in a teammate",
      "text": "They paste the same repository address, pick a folder, and they have the whole project, history included. They will need their own token in Settings, too."
     },
     {
-     "t": 253.56,
+     "t": 253.583,
      "chapter": "Bringing in a teammate",
      "text": "We already have the project, so back we go."
     },
     {
-     "t": 258.256,
+     "t": 258.308,
      "chapter": "Recap",
      "text": "To recap: connect once in Settings with your name, a token and the repository address. Press Sync when you start and when you stop. And when a teammate's version appears, compare, merge by hand, and trash the copy. That wraps up GitScribe Essentials. Happy writing."
     }
    ],
    "cues": [
     {
-     "s": 5.91,
-     "e": 10.209,
+     "s": 5.903,
+     "e": 10.202,
      "text": "Until now, everything you have written lives on this one computer."
     },
     {
-     "s": 10.407,
-     "e": 14.035,
+     "s": 10.4,
+     "e": 14.028,
      "text": "In this lesson you will connect the project to GitHub, so"
     },
     {
-     "s": 13.972,
-     "e": 16.904,
+     "s": 13.965,
+     "e": 16.897,
      "text": "your work is backed up and your whole team can write"
     },
     {
-     "s": 16.798,
-     "e": 18.209,
+     "s": 16.791,
+     "e": 18.202,
      "text": "in the same project."
     },
     {
-     "s": 18.972,
-     "e": 21.774,
+     "s": 18.965,
+     "e": 21.767,
      "text": "GitScribe already keeps a history for you."
     },
     {
-     "s": 21.928,
-     "e": 25.731,
+     "s": 21.921,
+     "e": 25.724,
      "text": "Every few minutes, and whenever you switch to another app, it"
     },
     {
-     "s": 25.668,
-     "e": 28.252,
+     "s": 25.661,
+     "e": 28.245,
      "text": "quietly saves a version of the project."
     },
     {
-     "s": 29.023,
-     "e": 33.173,
+     "s": 29.015,
+     "e": 33.165,
      "text": "Sync takes those saved versions, sends them up to GitHub, and"
     },
     {
-     "s": 33.066,
-     "e": 35.869,
+     "s": 33.058,
+     "e": 35.861,
      "text": "brings back whatever your teammates have written."
     },
     {
-     "s": 35.806,
-     "e": 37.695,
+     "s": 35.798,
+     "e": 37.687,
      "text": "One button does both."
     },
     {
-     "s": 38.473,
-     "e": 42.623,
+     "s": 38.463,
+     "e": 42.613,
      "text": "Right now it says Connect GitHub, and the grey dot means"
     },
     {
-     "s": 42.56,
-     "e": 45.058,
+     "s": 42.55,
+     "e": 45.048,
      "text": "this project is not connected yet."
     },
     {
-     "s": 45.735,
-     "e": 48.407,
+     "s": 45.724,
+     "e": 48.396,
      "text": "Click it, and Settings opens."
     },
     {
-     "s": 49.168,
-     "e": 51.579,
+     "s": 49.156,
+     "e": 51.567,
      "text": "First, your name and email."
     },
     {
-     "s": 51.777,
-     "e": 55.405,
+     "s": 51.765,
+     "e": 55.393,
      "text": "Your name appears next to each version in History, so your"
     },
     {
-     "s": 55.342,
-     "e": 57.405,
+     "s": 55.33,
+     "e": 57.393,
      "text": "team can see who wrote what."
     },
     {
-     "s": 58.168,
-     "e": 60.666,
+     "s": 58.157,
+     "e": 60.655,
      "text": "Next, GitHub access."
     },
     {
-     "s": 60.864,
-     "e": 64.492,
+     "s": 60.853,
+     "e": 64.481,
      "text": "GitHub asks for a token, which is like a password made"
     },
     {
-     "s": 64.429,
-     "e": 65.97,
+     "s": 64.418,
+     "e": 65.959,
      "text": "just for this app."
     },
     {
-     "s": 65.907,
-     "e": 68.666,
+     "s": 65.896,
+     "e": 68.655,
      "text": "The steps underneath walk you through making one."
     },
     {
-     "s": 69.357,
-     "e": 73.159,
+     "s": 69.346,
+     "e": 73.148,
      "text": "Open the link, give the token access to only your writing"
     },
     {
-     "s": 73.4,
-     "e": 77.942,
+     "s": 73.389,
+     "e": 77.931,
      "text": "repository, set Contents to read and write, then paste it here."
     },
     {
-     "s": 78.725,
-     "e": 82.44,
+     "s": 78.712,
+     "e": 82.427,
      "text": "It is stored encrypted on your computer and never written into"
     },
     {
-     "s": 82.334,
-     "e": 83.658,
+     "s": 82.321,
+     "e": 83.645,
      "text": "the project."
     },
     {
-     "s": 83.638,
-     "e": 86.701,
+     "s": 83.625,
+     "e": 86.688,
      "text": "Our test server does not need a token, so we will"
     },
     {
-     "s": 86.638,
-     "e": 87.745,
+     "s": 86.625,
+     "e": 87.732,
      "text": "leave this empty."
     },
     {
-     "s": 88.518,
-     "e": 91.103,
+     "s": 88.505,
+     "e": 91.09,
      "text": "Last, the repository address."
     },
     {
-     "s": 91.648,
-     "e": 95.624,
+     "s": 91.635,
+     "e": 95.611,
      "text": "On GitHub you would create an empty repository and copy its"
     },
     {
-     "s": 95.735,
-     "e": 96.451,
+     "s": 95.722,
+     "e": 96.438,
      "text": "address."
     },
     {
-     "s": 96.605,
-     "e": 99.972,
+     "s": 96.592,
+     "e": 99.959,
      "text": "For this video, a test server on this computer stands in"
     },
     {
-     "s": 99.866,
-     "e": 103.364,
+     "s": 99.853,
+     "e": 103.351,
      "text": "for GitHub, so the address points at this computer."
     },
     {
-     "s": 104.045,
-     "e": 105.586,
+     "s": 104.031,
+     "e": 105.572,
      "text": "Press Save."
     },
     {
-     "s": 106.456,
-     "e": 110.258,
+     "s": 106.442,
+     "e": 110.244,
      "text": "The button now says Sync, and its tooltip tells you how"
     },
     {
-     "s": 110.195,
-     "e": 113.389,
+     "s": 110.181,
+     "e": 113.375,
      "text": "many saved versions are not on GitHub yet."
     },
     {
-     "s": 114.15,
-     "e": 115.256,
+     "s": 114.137,
+     "e": 115.243,
      "text": "Click Sync."
     },
     {
-     "s": 115.367,
-     "e": 118.996,
+     "s": 115.354,
+     "e": 118.983,
      "text": "The first time, it sends the whole project, so give it"
     },
     {
-     "s": 118.889,
-     "e": 119.778,
+     "s": 118.876,
+     "e": 119.765,
      "text": "a moment."
     },
     {
-     "s": 120.617,
-     "e": 121.463,
+     "s": 120.605,
+     "e": 121.451,
      "text": "Synced."
     },
     {
-     "s": 121.573,
-     "e": 123.202,
+     "s": 121.561,
+     "e": 123.19,
      "text": "Everything is backed up."
     },
     {
-     "s": 123.313,
-     "e": 127.289,
+     "s": 123.301,
+     "e": 127.277,
      "text": "The dot turns green, and the status bar shows which repository"
     },
     {
-     "s": 127.226,
-     "e": 128.68,
+     "s": 127.214,
+     "e": 128.668,
      "text": "you are connected to."
     },
     {
-     "s": 129.526,
-     "e": 133.241,
+     "s": 129.515,
+     "e": 133.23,
      "text": "Make it a habit: sync when you sit down to write,"
     },
     {
-     "s": 133.178,
-     "e": 136.806,
+     "s": 133.167,
+     "e": 136.795,
      "text": "so you start with your team's latest work, and sync again"
     },
     {
-     "s": 136.743,
-     "e": 137.85,
+     "s": 136.732,
+     "e": 137.839,
      "text": "when you stop."
     },
     {
-     "s": 138.609,
-     "e": 141.846,
+     "s": 138.598,
+     "e": 141.835,
      "text": "What if you are offline, on a train, say?"
     },
     {
-     "s": 142,
-     "e": 145.368,
+     "s": 141.989,
+     "e": 145.357,
      "text": "To show you, we will switch our test server off."
     },
     {
-     "s": 146.038,
-     "e": 149.144,
+     "s": 146.028,
+     "e": 149.134,
      "text": "Your writing keeps saving on your computer as usual."
     },
     {
-     "s": 149.255,
-     "e": 153.405,
+     "s": 149.245,
+     "e": 153.395,
      "text": "Press Sync, and the button turns red and says Offline."
     },
     {
-     "s": 154.276,
-     "e": 155.73,
+     "s": 154.268,
+     "e": 155.722,
      "text": "Nothing is lost."
     },
     {
-     "s": 155.841,
-     "e": 159.122,
+     "s": 155.833,
+     "e": 159.114,
      "text": "When you are back online, press Sync again."
     },
     {
-     "s": 159.895,
-     "e": 164.262,
+     "s": 159.887,
+     "e": 164.254,
      "text": "Now, on her own computer, Priya rewrites the last line of"
     },
     {
-     "s": 164.156,
-     "e": 166.654,
+     "s": 164.148,
+     "e": 166.646,
      "text": "The Flooded Stair, and syncs."
     },
     {
-     "s": 167.413,
-     "e": 170.867,
+     "s": 167.405,
+     "e": 170.859,
      "text": "You have not synced yet, and you change the same line"
     },
     {
-     "s": 170.804,
-     "e": 171.824,
+     "s": 170.796,
+     "e": 171.816,
      "text": "yourself."
     },
     {
-     "s": 172.686,
-     "e": 173.792,
+     "s": 172.678,
+     "e": 173.784,
      "text": "Press Sync."
     },
     {
-     "s": 174.848,
-     "e": 178.476,
+     "s": 174.857,
+     "e": 178.485,
      "text": "GitScribe tells you that one document was edited by both of"
     },
     {
-     "s": 178.413,
-     "e": 179.259,
+     "s": 178.422,
+     "e": 179.268,
      "text": "you."
     },
     {
-     "s": 179.196,
-     "e": 183.085,
+     "s": 179.205,
+     "e": 183.094,
      "text": "It never mixes two versions together, and it never fills your"
     },
     {
-     "s": 183.065,
-     "e": 185.52,
+     "s": 183.074,
+     "e": 185.529,
      "text": "scene with confusing conflict markers."
     },
     {
-     "s": 186.286,
-     "e": 188.523,
+     "s": 186.295,
+     "e": 188.532,
      "text": "Your version stays where it was."
     },
     {
-     "s": 188.634,
-     "e": 192.697,
+     "s": 188.643,
+     "e": 192.706,
      "text": "Priya's is saved right beside it, marked with a warning sign."
     },
     {
-     "s": 193.38,
-     "e": 194.313,
+     "s": 193.388,
+     "e": 194.321,
      "text": "Open it."
     },
     {
-     "s": 194.423,
-     "e": 197.965,
+     "s": 194.431,
+     "e": 197.973,
      "text": "The title says it is the teammate's version, and the last"
     },
     {
-     "s": 197.902,
-     "e": 199.53,
+     "s": 197.91,
+     "e": 199.538,
      "text": "line is Priya's."
     },
     {
-     "s": 200.368,
-     "e": 204.108,
+     "s": 200.376,
+     "e": 204.116,
      "text": "The Problems board lists it as an edit conflict too, so"
     },
     {
-     "s": 204.132,
-     "e": 205.847,
+     "s": 204.14,
+     "e": 205.855,
      "text": "nobody forgets about it."
     },
     {
-     "s": 206.516,
-     "e": 211.362,
+     "s": 206.524,
+     "e": 211.37,
      "text": "To compare, open your version, then right-click the copy and choose"
     },
     {
-     "s": 211.472,
-     "e": 212.883,
+     "s": 211.48,
+     "e": 212.891,
      "text": "Open in split."
     },
     {
-     "s": 213.038,
-     "e": 215.883,
+     "s": 213.046,
+     "e": 215.891,
      "text": "Now the two endings sit side by side."
     },
     {
-     "s": 216.974,
-     "e": 220.646,
+     "s": 216.997,
+     "e": 220.669,
      "text": "Copy anything you want to keep into your version, close the"
     },
     {
-     "s": 220.539,
-     "e": 223.472,
+     "s": 220.562,
+     "e": 223.495,
      "text": "split, then move the copy to the trash."
     },
     {
-     "s": 223.583,
-     "e": 227.124,
+     "s": 223.606,
+     "e": 227.147,
      "text": "It stays in the history, so nothing is ever lost."
     },
     {
-     "s": 227.99,
-     "e": 231.444,
+     "s": 228.015,
+     "e": 231.469,
      "text": "Sync once more, and you are both up to date."
     },
     {
-     "s": 233.099,
-     "e": 235.684,
+     "s": 233.12,
+     "e": 235.705,
      "text": "How does a new teammate get the project in the first"
     },
     {
-     "s": 235.708,
-     "e": 236.64,
+     "s": 235.729,
+     "e": 236.661,
      "text": "place?"
     },
     {
-     "s": 236.577,
-     "e": 240.814,
+     "s": 236.598,
+     "e": 240.835,
      "text": "They open GitScribe, and on the welcome screen they choose Download"
     },
     {
-     "s": 240.751,
-     "e": 241.858,
+     "s": 240.772,
+     "e": 241.879,
      "text": "from GitHub."
     },
     {
-     "s": 242.548,
-     "e": 246.872,
+     "s": 242.57,
+     "e": 246.894,
      "text": "They paste the same repository address, pick a folder, and they"
     },
     {
-     "s": 246.809,
-     "e": 250.176,
+     "s": 246.831,
+     "e": 250.198,
      "text": "have the whole project, history included."
     },
     {
-     "s": 250.07,
-     "e": 252.872,
+     "s": 250.092,
+     "e": 252.894,
      "text": "They will need their own token in Settings, too."
     },
     {
-     "s": 253.734,
-     "e": 257.275,
+     "s": 253.757,
+     "e": 257.298,
      "text": "We already have the project, so back we go."
     },
     {
-     "s": 258.343,
-     "e": 262.928,
+     "s": 258.395,
+     "e": 262.98,
      "text": "To recap: connect once in Settings with your name, a token"
     },
     {
-     "s": 262.952,
-     "e": 264.884,
+     "s": 263.004,
+     "e": 264.936,
      "text": "and the repository address."
     },
     {
-     "s": 265.039,
-     "e": 268.058,
+     "s": 265.091,
+     "e": 268.11,
      "text": "Press Sync when you start and when you stop."
     },
     {
-     "s": 268.169,
-     "e": 272.928,
+     "s": 268.221,
+     "e": 272.98,
      "text": "And when a teammate's version appears, compare, merge by hand, and"
     },
     {
-     "s": 272.865,
-     "e": 273.971,
+     "s": 272.917,
+     "e": 274.023,
      "text": "trash the copy."
     },
     {
-     "s": 274.43,
-     "e": 276.841,
+     "s": 274.482,
+     "e": 276.893,
      "text": "That wraps up GitScribe Essentials."
     },
     {
-     "s": 276.865,
-     "e": 278.058,
+     "s": 276.917,
+     "e": 278.11,
      "text": "Happy writing."
     }
    ],

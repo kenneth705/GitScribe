@@ -13,9 +13,13 @@ node tutorials/make.mjs 03-editor --only record --fast # dry-run the actions, no
 node tutorials/make.mjs 03-editor --only render --draft
 node tutorials/tools/sheet.mjs 03-editor               # 12-frame contact sheet → out/<id>/sheet.png
 node tutorials/site/build.mjs                          # regenerate the companion site data + copy videos
+node tutorials/site/publish.mjs                        # push the built site to gh-pages (GitHub Pages)
 ```
 
 Needs `FAL_KEY` (narration) and a built app (`npm run build`; the recorder launches `dist/`).
+
+The public site is https://kenneth705.github.io/GitScribe/ (GitHub Pages from the `gh-pages`
+branch; `publish.mjs` keeps it in a worktree at `.cache/gh-pages`).
 
 ## Pipeline
 

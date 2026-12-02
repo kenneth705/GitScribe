@@ -1,5 +1,38 @@
 # GitScribe dev blog
 
+## 2026-12-02 (later): fixed the 16 app bugs, re-recorded the course, went public
+
+**What changed:**
+- Fixed all 16 bugs in `tutorials/app-bugs-found.md`. Codex did the fixes in three parallel
+  worktrees, and an Opus reviewer checked each one in the running app. The reviewer also
+  finished two fixes that were only partial and fixed a `fileHistory` regression.
+  - Binder rename updates the editor title.
+  - Startup no longer overrides a selection (`select()` sequence numbers).
+  - ⌘-click on wiki links no longer opens the suggest popup, and the popup shows only one
+    highlighted row.
+  - Comment highlights render when a doc opens.
+  - Search: no gap in highlights, clean snippets, and `<<…>>` command words stay searchable.
+  - History: the word diff keeps words apart, and snapshots of unchanged docs show up.
+  - Boards: Story beats acts are in story order; relationship labels and quest-flow layers
+    no longer overlap.
+  - The outliner sorts statuses in workflow order.
+  - A mood board drop adds one image, not two.
+  - Sync: offline stays offline; AggregateError counts as Offline; plurals are fixed.
+  - Lore Wiki relationship names are links.
+- Removed the lesson workarounds and re-recorded and re-rendered all 16 videos.
+- `tutorials/site/publish.mjs` pushes the built site to the `gh-pages` branch. The repo is
+  now **public**, and the site is live at https://kenneth705.github.io/GitScribe/.
+- Added `.claude/worktrees/` to .gitignore and removed absolute home paths.
+**State:** 63 unit tests and 28 e2e steps pass. The videos were spot-checked at each fixed
+spot.
+**Where we left off:** have the writer try the app and the course; then the older open items.
+**Open / TODO:**
+- No LICENSE yet. The public repo is all-rights-reserved by default; pick one.
+- On the busy Relationships board a few labels sit away from their edge.
+- An offline state now clears only on the next sync or a Remote change.
+- Search strips `_` (`$oren_trust` is indexed as `orentrust`).
+- Older items: device-flow sign-in, Linux .deb, CI run.
+
 ## 2026-12-02: video tutorial course + companion site
 
 **What changed:** added `tutorials/`, a pipeline that scripts the real app with Playwright,

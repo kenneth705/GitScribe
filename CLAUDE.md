@@ -4,7 +4,7 @@ Scrivener-style desktop writing app for a **game writer**. Every document is a M
 with YAML front matter; images live in `assets/`; the whole writing project is a git repo
 synced to GitHub. Runs on macOS, Windows and Linux (Electron).
 
-Repo: https://github.com/kenneth705/GitScribe (private, work account kenneth705; commits use
+Repo: https://github.com/kenneth705/GitScribe (public since 2026-12-02, work account kenneth705; commits use
 the kenneth705 noreply email set repo-locally).
 Full plan: `docs/plan.md` · status: `docs/progress.md` · log: `docs/devblog.md`.
 
@@ -103,7 +103,10 @@ Course "GitScribe Essentials": 16 narrated videos plus a static companion site. 
 - Gitignored: `.cache/`, `out/`, `site/videos/`, `site/posters/`. The mp4s exist only locally.
 - Recordings use `/Users/Shared/GitScribe Demo`, locked so only one recording runs at a
   time. Each render gets its own TMPDIR, because the HyperFrames cache can fill the disk.
-- `tutorials/app-bugs-found.md` lists 16 app bugs found while recording. None are fixed yet.
+- `node tutorials/site/publish.mjs` pushes the built site to `gh-pages` (worktree at
+  `tutorials/.cache/gh-pages`). Live at https://kenneth705.github.io/GitScribe/.
+- Disk: a full `make.mjs all` needs about 30 GB free. HyperFrames leaves
+  `$TMPDIR/hyperframes-extract-cache-501` behind (16 GB once), so delete it if it's there.
 
 ## Current state
 All five planned phases are done (see `docs/progress.md`): foundation; Scrivener views;
@@ -113,8 +116,8 @@ Open items: GitHub device-flow sign-in (needs an OAuth App client ID), Linux .de
 homepage URL), launch-testing the Windows/Linux builds, running the CI workflow once the repo
 has run (Actions → Build installers), and adding a `homepage` to package.json to re-enable
 the Linux .deb target. First commit pushed 2026-12-01.
-Tutorial course + site done 2026-12-02. Next: Kenneth watches it, then fix the bugs in
-`tutorials/app-bugs-found.md` and re-record the affected lessons.
+Tutorial course + site done 2026-12-02. The 16 bugs found while recording are fixed and the
+course is re-recorded. The repo is **public** (no LICENSE yet: all rights reserved).
 
 ## Gotchas
 - TypeScript 7 (native) — `npx tsc --noEmit` is fast; it does check src/core/electron.
