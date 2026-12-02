@@ -101,14 +101,25 @@ export async function snapshot(dir: string, author: Author, docRel: string, name
 export async function fileHistory(dir: string, filepath: string, depth = 200): Promise<HistoryEntry[]> {
   if (!(await isRepo(dir))) return [];
   try {
-    const commits = await git.log({ fs, dir, filepath, depth, force: true });
-    return commits.map((c) => ({
-      oid: c.oid,
-      message: c.commit.message.split('\n')[0],
-      author: c.commit.author.name,
-      timestamp: c.commit.author.timestamp * 1000,
-      snapshot: c.commit.message.startsWith(SNAPSHOT_PREFIX),
-    }));
+    const changed = await git.log({ fs, dir, filepath, depth, force: true });
+    const changedOids = new Set(changed.map((c) => c.oid));
+    const commits = await git.log({ fs, dir, depth: Math.max(depth, 1000) });
+    const history = [];
+    for (const c of commits) {
+      if (!changedOids.has(c.oid)) {
+        if (!c.commit.message.startsWith(SNAPSHOT_PREFIX) || !c.commit.message.includes(`\nfile: ${filepath}`)) continue;
+        if (await readFileAt(dir, c.oid, filepath) === null) continue;
+      }
+      history.push({
+        oid: c.oid,
+        message: c.commit.message.split('\n')[0],
+        author: c.commit.author.name,
+        timestamp: c.commit.author.timestamp * 1000,
+        snapshot: c.commit.message.startsWith(SNAPSHOT_PREFIX),
+      });
+      if (history.length === depth) break;
+    }
+    return history;
   } catch {
     return [];
   }
@@ -170,7 +181,7 @@ export async function sync(dir: string, author: Author, token?: string): Promise
     const msg = String((e as Error).message || e);
     // An empty remote has no main branch yet; that's fine, we'll just push.
     if (!/could not find|not found|NotFoundError|empty/i.test(msg) || /401|403|auth/i.test(msg)) {
-      return { ...result, message: friendlyError(msg) };
+      return { ...result, message: friendlyError(e) };
     }
   }
 
@@ -179,7 +190,7 @@ export async function sync(dir: string, author: Author, token?: string): Promise
     result.pulled = merged.pulled;
     result.conflictCopies = merged.conflictCopies;
   } catch (e) {
-    return { ...result, message: friendlyError(String((e as Error).message || e)) };
+    return { ...result, message: friendlyError(e) };
   }
 
   try {
@@ -187,14 +198,14 @@ export async function sync(dir: string, author: Author, token?: string): Promise
     result.pushed = res.ok;
     if (!res.ok) return { ...result, message: friendlyError(res.error ?? 'Push failed') };
   } catch (e) {
-    return { ...result, message: friendlyError(String((e as Error).message || e)) };
+    return { ...result, message: friendlyError(e) };
   }
 
   result.ok = true;
   result.message = result.conflictCopies.length
-    ? `Synced. ${result.conflictCopies.length} document(s) were edited by both of you; the teammate's version was saved alongside yours.`
+    ? `Synced. ${result.conflictCopies.length} ${result.conflictCopies.length === 1 ? 'document was' : 'documents were'} edited by both of you; the teammate's version was saved alongside yours.`
     : result.pulled
-      ? `Synced. Got ${result.pulled} update(s) from your team.`
+      ? `Synced. Got ${result.pulled} ${result.pulled === 1 ? 'update' : 'updates'} from your team.`
       : 'Synced. Everything is backed up.';
   return result;
 }
@@ -320,7 +331,7 @@ export async function mergeFetched(dir: string, author: Author): Promise<{ pulle
       fs,
       dir,
       author,
-      message: conflictCopies.length ? `Sync: merged teammate changes (kept both versions of ${conflictCopies.length} file(s))` : 'Sync: merged teammate changes',
+      message: conflictCopies.length ? `Sync: merged teammate changes (kept both versions of ${conflictCopies.length} ${conflictCopies.length === 1 ? 'file' : 'files'})` : 'Sync: merged teammate changes',
       parent: [oursOid, theirsOid],
     });
   }
@@ -387,9 +398,11 @@ function mergeSettings(ours: string, theirs: string): string {
   }
 }
 
-export function friendlyError(msg: string): string {
+export function friendlyError(error: unknown): string {
+  const msg = error instanceof Error ? error.message : String(error);
+  const nested = error instanceof AggregateError ? error.errors.map((e: unknown) => e instanceof Error ? `${e.message} ${(e as NodeJS.ErrnoException).code ?? ''}` : String(e)).join(' ') : '';
   if (/401|403|auth|credential/i.test(msg)) return 'GitHub rejected the sign-in. Check your access token in Settings.';
-  if (/ENOTFOUND|ECONNREFUSED|ETIMEDOUT|network|getaddrinfo/i.test(msg)) return "Can't reach GitHub. You're probably offline; your work is saved locally.";
+  if (/ENOTFOUND|ECONNREFUSED|ETIMEDOUT|EHOSTUNREACH|ENETUNREACH|EAI_AGAIN|network|getaddrinfo/i.test(`${msg} ${nested}`)) return "Can't reach GitHub. You're probably offline; your work is saved locally.";
   if (/404|not found/i.test(msg)) return "GitHub couldn't find that repository. Check the address in Settings.";
   return `Sync problem: ${msg}`;
 }
@@ -403,6 +416,6 @@ export async function cloneRepo(url: string, dir: string, token?: string) {
       await setRemote(dir, url);
       return;
     }
-    throw new Error(friendlyError(String(e?.message || e)));
+    throw new Error(friendlyError(e));
   });
 }

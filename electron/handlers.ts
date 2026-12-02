@@ -13,9 +13,10 @@ import { buildDocx } from '../core/docx';
 import { slugify } from '../core/doc';
 import os from 'node:os';
 import { config } from './config';
-import type { Doc } from '../core/types';
+import type { Doc, SyncState } from '../core/types';
 
 let root: string | null = null;
+let lastSyncFailure: Extract<SyncState, { state: 'offline' | 'error' }> | null = null;
 
 // Every git operation runs one at a time: an auto-commit must never land in the middle of a
 // sync (it would commit a half-merged working tree).
@@ -42,6 +43,7 @@ function author() {
 async function openAt(dir: string) {
   if (!(await P.isProject(dir))) throw new Error('That folder is not a GitScribe project.');
   root = dir;
+  lastSyncFailure = null;
   await G.ensureRepo(dir);
   config.addRecent(dir);
   return projectInfo();
@@ -135,6 +137,7 @@ export const handlers = {
   },
   async closeProject() {
     root = null;
+    lastSyncFailure = null;
     config.patch({ lastProject: undefined });
   },
   async projectInfo() {
@@ -149,6 +152,7 @@ export const handlers = {
   async setRemote(url: string) {
     const r = need();
     await G.setRemote(r, url.trim());
+    lastSyncFailure = null;
   },
 
   // ---- binder & documents
@@ -357,11 +361,21 @@ export const handlers = {
   },
   async syncState() {
     if (!root) return { state: 'no-remote' as const };
+    if (lastSyncFailure) return lastSyncFailure;
     return G.syncState(root);
   },
   async sync() {
     const r = need();
-    return gitLocked(() => G.sync(r, author(), config.getToken()));
+    try {
+      const result = await gitLocked(() => G.sync(r, author(), config.getToken()));
+      lastSyncFailure = result.ok ? null : /offline|reach/i.test(result.message)
+        ? { state: 'offline', message: result.message }
+        : { state: 'error', message: result.message };
+      return result;
+    } catch (e) {
+      lastSyncFailure = { state: 'error', message: (e as Error).message };
+      throw e;
+    }
   },
 };
 

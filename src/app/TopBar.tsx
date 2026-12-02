@@ -29,7 +29,7 @@ export function TopBar() {
     sync.state === 'no-remote'
       ? 'Connect this project to a GitHub repository'
       : sync.state === 'ahead'
-        ? `${sync.commits} change(s) not yet on GitHub`
+        ? `${sync.commits} ${sync.commits === 1 ? 'change' : 'changes'} not yet on GitHub`
         : sync.state === 'error' || sync.state === 'offline'
           ? sync.message
           : sync.state === 'dirty'

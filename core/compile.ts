@@ -6,7 +6,7 @@ import { Marked } from 'marked';
 import { readBinder, readDoc, readSettings, abs } from './project';
 import { docType, DOC_TYPE_MAP } from './doctypes';
 import { slugify } from './doc';
-import { LinkIndex, WIKI_LINK } from './links';
+import { LinkIndex, WIKI_LINK, parseRelationship } from './links';
 import { parseDialogue, type Stmt } from './dialogue/parse';
 import { toInk, toJSON, toYarn } from './dialogue/export';
 import { parseStrings, stringsToCSV, stringsToJSON } from './strings';
@@ -419,7 +419,13 @@ export async function buildWiki(root: string, items: Item[], projectTitle: strin
       const v = d.meta[f.key];
       if (f.kind === 'image' || v == null || v === '' || (Array.isArray(v) && !v.length)) continue;
       const val = Array.isArray(v)
-        ? v.map((x) => (f.kind === 'links' ? link(page, String(x)) : esc(String(x)))).join(', ')
+        ? v.map((x) => {
+            if (f.key === 'relationships') {
+              const { name, label } = parseRelationship(String(x));
+              return `${link(page, name)}${label ? `: ${esc(label)}` : ''}`;
+            }
+            return f.kind === 'links' ? link(page, String(x)) : esc(String(x));
+          }).join(', ')
         : f.kind === 'link'
           ? link(page, String(v))
           : esc(String(v));
