@@ -103,13 +103,22 @@ export async function fileHistory(dir: string, filepath: string, depth = 200): P
   try {
     const changed = await git.log({ fs, dir, filepath, depth, force: true });
     const changedOids = new Set(changed.map((c) => c.oid));
-    const commits = await git.log({ fs, dir, depth: Math.max(depth, 1000) });
-    const history = [];
-    for (const c of commits) {
+    // Snapshots taken with no edit to this file don't touch it, so `changed` misses them.
+    // Look for them among recent commits, keeping commit order; older file changes
+    // (beyond that window) are appended so long projects never lose their history.
+    const recent = await git.log({ fs, dir, depth: Math.max(depth, 1000) });
+    const recentOids = new Set(recent.map((c) => c.oid));
+    const picked = [];
+    for (const c of recent) {
       if (!changedOids.has(c.oid)) {
-        if (!c.commit.message.startsWith(SNAPSHOT_PREFIX) || !c.commit.message.includes(`\nfile: ${filepath}`)) continue;
+        if (!c.commit.message.startsWith(SNAPSHOT_PREFIX) || !c.commit.message.split('\n').includes(`file: ${filepath}`)) continue;
         if (await readFileAt(dir, c.oid, filepath) === null) continue;
       }
+      picked.push(c);
+    }
+    for (const c of changed) if (!recentOids.has(c.oid)) picked.push(c);
+    const history = [];
+    for (const c of picked) {
       history.push({
         oid: c.oid,
         message: c.commit.message.split('\n')[0],

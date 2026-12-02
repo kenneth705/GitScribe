@@ -15,6 +15,9 @@ and Linux.
 - **Review**: comments, statuses with a review board, locked documents, a problems board.
 - **Compile**: PDF, Word, HTML, Markdown, a static **Lore Wiki** site, or a game-data bundle.
 
+**Video course:** [GitScribe Essentials](https://kenneth705.github.io/GitScribe/): a 12-minute
+overview plus fifteen 5-minute lessons, with chapters, transcripts and a shortcuts page.
+
 Writers: see [docs/writer-guide.md](docs/writer-guide.md).
 
 ## Run from source

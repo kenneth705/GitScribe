@@ -217,19 +217,7 @@ export default {
     { say: 'To add a reference, drag an image file from your desktop onto the board.',
       do: async (r) => {
         await r.atWord('drag');
-        // Workaround for an app bug: MoodGrid's drop also bubbles to the editor DropZone, which
-        // inserts the image a second time. The DropZone ignores drops whose target is inside
-        // .ProseMirror, so drop onto an invisible overlay carrying that class instead.
-        await r.page.evaluate(() => {
-          const m = document.querySelector('.mood');
-          m.style.position = 'relative';
-          const s = document.createElement('span');
-          s.className = 'ProseMirror drop-shim';
-          s.style.cssText = 'position:absolute;inset:0;pointer-events:none;background:transparent;padding:0;margin:0;border:0;outline:0';
-          m.appendChild(s);
-        });
-        await r.dropFile('.mood > .drop-shim', path.join(IMAGES, 'lanternfall-harbour.jpg'));
-        await r.page.evaluate(() => document.querySelector('.drop-shim')?.remove());
+        await r.dropFile('.mood', path.join(IMAGES, 'lanternfall-harbour.jpg'));
         await r.wait(800);
       } },
     { say: 'GitScribe copies it into the project\'s assets folder, so it\'s saved and shared like everything else. Its file name, without the extension, becomes the caption.',

@@ -26,12 +26,8 @@ async function phrase(r, text) {
   return p;
 }
 
-/** Workaround: existing comment highlights only render after the first edit, so nudge the
- *  comment-marks plugin with a no-op transaction (plugin key 'commentMarks$'). */
+/** Wait for the doc's existing comment highlights to render. */
 async function showMarks(r) {
-  await r.page.waitForFunction(() => (globalThis).__gitscribe.getState().activeEditor?.editor);
-  await r.wait(600);
-  await r.page.evaluate(() => { const ed = (globalThis).__gitscribe.getState().activeEditor.editor; ed.view.dispatch(ed.state.tr.setMeta('commentMarks$', true)); });
   await r.waitFor('.ProseMirror .comment-mark');
 }
 

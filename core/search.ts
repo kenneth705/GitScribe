@@ -23,9 +23,11 @@ export function parseQuery(q: string): { text: string; filters: Partial<Record<F
 }
 
 const lc = (v: unknown) => String(v ?? '').toLowerCase();
-export const plainSearchText = (md: string) =>
+/** Plain text for search. Snippets drop dialogue commands (`<<set …>>`); the index keeps their
+ *  words (only the brackets go) so variable names stay searchable. */
+export const plainSearchText = (md: string, { keepCommands = false } = {}) =>
   md
-    .replace(/<<[\s\S]*?>>/g, ' ')
+    .replace(/<<([\s\S]*?)>>/g, (_m, inner: string) => (keepCommands ? ` ${inner} ` : ' '))
     .replace(/\\?\[\\?\[([^\]\n]+?)\\?\]\\?\]/g, (_match, target: string) => {
       const [title, ...label] = target.split('|');
       return (label.join('|').trim() || title.trim());
@@ -77,7 +79,7 @@ export class ProjectSearch {
         id: d.path,
         title: d.meta.title,
         synopsis: String(d.meta.synopsis ?? ''),
-        body: plainSearchText(d.body),
+        body: plainSearchText(d.body, { keepCommands: true }),
         tags: (Array.isArray(d.meta.tags) ? d.meta.tags : []).join(' '),
         notes: String(d.meta.notes ?? ''),
       })),

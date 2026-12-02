@@ -394,10 +394,6 @@ export default {
         await r.waitFor('.editor-row .ProseMirror');
         await r.atWord('snapshot');
         await r.click('.inspector-tabs button:has-text("History")');
-        // App bug workaround: a snapshot of a doc with no uncommitted changes (e.g. right after the
-        // 3-minute auto-commit) is an empty commit for that file, so it never shows in History.
-        // Make the doc dirty with a harmless private note first (off camera, front matter only).
-        await r.store((s) => s.setMeta({ notes: 'Check the bell count against the quest script. Priya wants brine and lamp oil in the next pass. Rewrite the bell section after the VO pass.' }));
         await r.click('.inspector input.field');
         await r.type('Before the bell rewrite\n');
         await r.waitFor('.history-item.snap:has-text("Before the bell rewrite")');
@@ -670,8 +666,6 @@ export default {
         await r.click('.inspector-tabs button:has-text("Comments")');
         await r.waitFor('.inspector .comment');
         await r.atWord('click');
-        // Clicking a card also works around an intermittent app bug where comment highlights
-        // don't render after opening a doc (activating a comment re-decorates the editor).
         await r.click('.inspector .comment >> nth=0');
         await r.waitFor('.editor-row .ProseMirror .comment-mark');
         await r.atWord('words');

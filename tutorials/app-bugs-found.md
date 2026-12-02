@@ -1,6 +1,7 @@
 # App bugs found while recording the tutorials (2026-12-02)
 
-None of these are fixed in the app; the lessons work around them.
+All 16 were fixed on 2026-12-02 (unit/e2e tests plus a check in the running app), and the
+lesson workarounds were removed.
 
 | Area | Bug | Where to look |
 | --- | --- | --- |

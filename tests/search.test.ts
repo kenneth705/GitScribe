@@ -39,3 +39,12 @@ describe('search', () => {
     expect(hit.snippet).toBe('Find the guard.');
   });
 });
+
+describe('dialogue commands in search', () => {
+  it('finds variable names inside <<…>> but hides the command in snippets', () => {
+    const s = new ProjectSearch([{ path: 'Dialogue/a.md', meta: { id: '9', title: 'A', type: 'dialogue' }, body: 'Mira: Hello.\n<<set $trust = 0>>\nOren: Hm.' }]);
+    const hits = s.search("trust");
+    expect(hits.length).toBe(1);
+    expect(hits[0].snippet).not.toContain('<<');
+  });
+});

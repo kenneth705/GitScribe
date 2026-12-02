@@ -71,6 +71,8 @@ let saveChain: Promise<unknown> = Promise.resolve();
 /** While a file rename is in flight, saves wait for it so they land at the new path. */
 let pendingRename: Promise<void> | null = null;
 let toastId = 0;
+/** Bumped by every select(); a slower, older select must never override a newer one. */
+let selectSeq = 0;
 /** Saves in flight from Scrivenings sections / the split pane; loads wait for them. */
 export const standaloneSaves = new Set<Promise<void>>();
 const settleSaves = () => Promise.all([...standaloneSaves]);
@@ -110,6 +112,7 @@ export const useStore = create<Store>((set, get) => ({
   contentStamp: 0,
 
   async openBoard(board) {
+    selectSeq++; // a document still loading must not replace the board
     await get().flush();
     set({ board, selected: null, doc: null, split: null, activeEditor: null });
   },
@@ -129,12 +132,15 @@ export const useStore = create<Store>((set, get) => ({
 
   async setProject(p) {
     await get().flush();
+    selectSeq++; // drop any document still loading from the previous project
     set({ project: p, binder: null, selected: null, doc: null, view: 'editor', split: null, search: '', activeEditor: null, board: null });
     if (!p) return;
     document.title = `${p.settings.name} — GitScribe`;
+    const seq = selectSeq;
     await get().refreshBinder();
     const first = firstDoc(get().binder);
-    if (first && !get().selected && !get().board) await get().select(first.path, 'doc');
+    // Only open the start document if nothing was selected (or a board opened) meanwhile.
+    if (first && seq === selectSeq && !get().selected && !get().board) await get().select(first.path, 'doc');
     void get().refreshSync();
   },
 
@@ -143,8 +149,10 @@ export const useStore = create<Store>((set, get) => ({
   },
 
   async select(path, kind) {
+    const seq = ++selectSeq;
     await get().flush();
     await settleSaves();
+    if (seq !== selectSeq) return;
     set({ board: null });
     if (kind === 'folder') {
       set({ selected: { path, kind }, doc: null, activeEditor: null, split: null, view: get().view === 'editor' ? 'corkboard' : get().view });
@@ -164,6 +172,7 @@ export const useStore = create<Store>((set, get) => ({
         for (let i = 0; i < 3 && get().dirty; i++) await get().flush();
         doc = await api.readDoc(path);
       }
+      if (seq !== selectSeq) return;
       set({
         selected: { path, kind },
         doc,

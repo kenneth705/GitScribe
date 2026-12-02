@@ -11,17 +11,6 @@ export default {
   title: 'Boards',
   summary: 'See relationships, quest order, story beats, the world timeline and the codex drawn live from your documents.',
   setup: { project: 'demo' },
-  // Acts are sorted by name ("Act Three" lands before "Act Two"), so the demo's acts are numbered,
-  // which is what the lesson recommends.
-  prepare: async (ctx) => {
-    const dir = path.join(ctx.root, 'Narrative', 'Story Beats');
-    for (const f of fs.readdirSync(dir)) {
-      if (!f.endsWith('.md') || f === '_folder.md') continue;
-      const p = path.join(dir, f);
-      const s = fs.readFileSync(p, 'utf8').replace(/^act: Act One$/m, 'act: Act 1').replace(/^act: Act Two$/m, 'act: Act 2').replace(/^act: Act Three$/m, 'act: Act 3');
-      fs.writeFileSync(p, s);
-    }
-  },
   before: async (r) => {
     await r.open('Characters/mira-vale.md');
   },
@@ -239,11 +228,11 @@ export default {
         await r.hover('.card:has-text("Ilse\'s Offer")', 100);
         await r.highlight('.acts .act >> nth=1', null, { hold: 2 });
       } },
-    { say: 'A tip: acts are sorted by name, so number them, Act 1, Act 2, Act 3, and the columns will always line up.',
+    { say: 'The act columns follow story order, so Act Two always sits between Act One and Act Three, whether you spell the numbers out or not.',
       do: async (r) => {
         await r.atWord('acts');
         await r.zoom('.acts', { scale: 1.3 });
-        await r.atWord('number');
+        await r.atWord('between');
         await r.hover('.acts .act >> nth=0 >> h3', 100);
         await r.highlight('.acts .act >> nth=0 >> h3', null, { hold: 1, wait: false });
         await r.hover('.acts .act >> nth=1 >> h3', 300);

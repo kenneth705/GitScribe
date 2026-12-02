@@ -178,10 +178,6 @@ export default {
     { chapter: 'Following links',
       say: 'To follow a link, hold command and click it.',
       do: async (r) => {
-        // App bug workaround: near the bottom of the window, the mousedown puts the caret inside the
-        // link, the [[ suggestion list opens upward under the pointer, and the click lands on it.
-        await r.page.evaluate(() => [...document.querySelectorAll('.editor-row .ProseMirror .wikilink')].find((e) => e.textContent.includes('Oren Hask'))?.scrollIntoView({ block: 'center', behavior: 'smooth' }));
-        await r.wait(500);
         await r.hover(`${ED} .wikilink:has-text("Oren Hask")`, 300);
         await r.atWord('command');
         await r.click(`${ED} .wikilink:has-text("Oren Hask")`, { modifiers: ['Meta'] });

@@ -140,7 +140,7 @@ function LabelledGraphEdge({ id, sourceX, sourceY, targetX, targetY, sourcePosit
       {label && (
         <EdgeLabelRenderer>
           <div
-            className="nodrag nopan"
+            className="react-flow__edge-text edge-label nodrag nopan"
             style={{
               position: 'absolute',
               transform: `translate(-50%, -50%) translate(${labelX + (data?.labelDx ?? 0)}px, ${labelY + (data?.labelDy ?? 0)}px)`,
@@ -212,27 +212,48 @@ function layeredLayout(nodes: GNode[], edges: GEdge[]) {
     const d = depth.get(n.id) ?? 0;
     layers.set(d, [...(layers.get(d) ?? []), n]);
   }
+  // An edge that skips layers would run straight behind the cards in between; reserve an
+  // empty row in each layer it crosses so the cards there move aside and the edge stays visible.
+  const gaps = new Map<number, number>();
+  for (const e of edges) {
+    const a = depth.get(e.source) ?? 0;
+    const b = depth.get(e.target) ?? 0;
+    for (let d = a + 1; d < b; d++) gaps.set(d, (gaps.get(d) ?? 0) + 1);
+  }
   const pos = new Map<string, { x: number; y: number }>();
   for (const [d, layer] of [...layers].sort(([a], [b]) => a - b)) {
     // Center each layer so multiple prerequisites fan into their destination
     // from distinct heights, rather than sharing a horizontal line.
     layer.sort((a, b) => a.doc.meta.title.localeCompare(b.doc.meta.title));
+    const rows = layer.length + (gaps.get(d) ?? 0);
     for (let r = 0; r < layer.length; r++) {
-      pos.set(layer[r].id, { x: d * 340, y: (r - (layer.length - 1) / 2) * 190 });
+      pos.set(layer[r].id, { x: d * 340, y: (r - (rows - 1) / 2) * 190 });
     }
   }
   return pos;
 }
 
 /** Reserve approximate label rectangles so parallel and nearby edges use different positions. */
-function labelOffsets(edges: GEdge[], positions: Map<string, { x: number; y: number }>) {
-  const occupied: { x: number; y: number; w: number; h: number }[] = [];
+function labelOffsets(nodes: GNode[], edges: GEdge[], positions: Map<string, { x: number; y: number }>) {
+  // Cards are drawn above edge labels, so treat each card (approx. size) as taken space too.
+  const cards = new Map(nodes.map((n) => {
+    const p = positions.get(n.id)!;
+    const w = Math.min(230, Math.max(150, 76 + n.doc.meta.title.length * 7.5));
+    return [n.id, { x: p.x + w / 2, y: p.y + 27, w, h: 56 }];
+  }));
+  const occupied: { x: number; y: number; w: number; h: number }[] = [...cards.values()];
+  // Where the edge attaches (same side choice as Graph), so the estimate matches the drawn label.
+  const handle = (c: { x: number; y: number; w: number; h: number }, side: string) =>
+    side === 'l' ? { x: c.x - c.w / 2, y: c.y } : side === 'r' ? { x: c.x + c.w / 2, y: c.y } : side === 't' ? { x: c.x, y: c.y - c.h / 2 } : { x: c.x, y: c.y + c.h / 2 };
   return edges.map((edge) => {
     if (!edge.label) return { labelDx: 0, labelDy: 0 };
     const a = positions.get(edge.source)!;
     const b = positions.get(edge.target)!;
-    const x = (a.x + b.x) / 2 + 85;
-    const y = (a.y + b.y) / 2 + 25;
+    const [sh, th] = sides(a, b);
+    const ha = handle(cards.get(edge.source)!, sh);
+    const hb = handle(cards.get(edge.target)!, th);
+    const x = (ha.x + hb.x) / 2;
+    const y = (ha.y + hb.y) / 2;
     const length = Math.hypot(b.x - a.x, b.y - a.y) || 1;
     const nx = -(b.y - a.y) / length;
     const ny = (b.x - a.x) / length;
@@ -240,8 +261,8 @@ function labelOffsets(edges: GEdge[], positions: Map<string, { x: number; y: num
     const ty = (b.y - a.y) / length;
     const w = Math.min(220, Math.max(46, edge.label.length * 6.5 + 18));
     const h = 24;
-    const lanes = [0, 28, -28, 56, -56, 84, -84, 112, -112];
-    const shifts = [0, 40, -40, 80, -80];
+    const lanes = [0, 28, -28, 56, -56, 84, -84, 112, -112, 140, -140];
+    const shifts = [0, 40, -40, 80, -80, 120, -120];
     let chosen = { labelDx: 0, labelDy: 0 };
     let found = false;
     for (const lane of lanes) {
@@ -267,7 +288,7 @@ function Graph({ nodes, edges, layout, empty }: { nodes: GNode[]; edges: GEdge[]
   const flow = useMemo(() => {
     const pos = layout === 'force' ? forceLayout(nodes, edges) : layeredLayout(nodes, edges);
     const n: Node[] = nodes.map((g) => ({ id: g.id, type: 'doc', position: pos.get(g.id)!, data: { doc: g.doc } }));
-    const offsets = layout === 'force' ? labelOffsets(edges, pos) : [];
+    const offsets = layout === 'force' ? labelOffsets(nodes, edges, pos) : [];
     const sidesByEdge = edges.map((g) => sides(pos.get(g.source)!, pos.get(g.target)!));
     const incoming = new Map<string, number>();
     for (let i = 0; i < edges.length; i++) {
