@@ -172,6 +172,8 @@ export const CommentMarks = Extension.create<{ docPath: () => string }>({
     this.storage.unsub = useComments.subscribe(() => {
       if (!this.editor.isDestroyed) this.editor.view.dispatch(this.editor.state.tr.setMeta(key, true));
     });
+    // Comments may have loaded between plugin state initialization and this subscription.
+    this.editor.view.dispatch(this.editor.state.tr.setMeta(key, true));
   },
   onDestroy() {
     (this.storage.unsub as (() => void) | undefined)?.();

@@ -173,6 +173,7 @@ export function TargetBadge({ body, target }: { body: string; target: number }) 
 function TitleInput() {
   const doc = useStore((s) => s.doc)!;
   const [value, setValue] = useState(doc.meta.title);
+  useEffect(() => setValue(doc.meta.title), [doc.meta.title]);
   return (
     <input
       className="doc-title"

@@ -134,7 +134,7 @@ export const useStore = create<Store>((set, get) => ({
     document.title = `${p.settings.name} — GitScribe`;
     await get().refreshBinder();
     const first = firstDoc(get().binder);
-    if (first) await get().select(first.path, 'doc');
+    if (first && !get().selected && !get().board) await get().select(first.path, 'doc');
     void get().refreshSync();
   },
 
