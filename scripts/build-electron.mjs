@@ -1,5 +1,6 @@
 // Bundle the Electron main + preload scripts (TypeScript) into dist-electron/*.cjs.
 import { build, context } from 'esbuild';
+import { pathToFileURL } from 'node:url';
 
 const watch = process.argv.includes('--watch');
 const common = {
@@ -22,7 +23,9 @@ export async function buildElectron() {
 
 if (watch) {
   for (const e of entries) await (await context({ ...common, ...e })).watch();
-} else if (import.meta.url === `file://${process.argv[1]}`) {
+} else if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  // pathToFileURL, not `file://${argv[1]}`: that never matched on Windows (D:\...) or for paths
+  // with spaces, so the build silently wrote nothing and packaging failed.
   await buildElectron();
   console.log('electron bundles written to dist-electron/');
 }
