@@ -148,6 +148,7 @@ export function MoodGrid({ doc, onEdit }: { doc: Doc; onEdit: () => void }) {
         const files = [...e.dataTransfer.files].filter((f) => f.type.startsWith('image/'));
         if (files.length) {
           e.preventDefault();
+          e.stopPropagation();
           void add(files);
         }
       }}

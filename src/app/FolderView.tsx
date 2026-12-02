@@ -109,8 +109,18 @@ function Corkboard({ folder }: { folder: BinderNode }) {
 
 type SortKey = 'title' | 'type' | 'status' | 'label';
 
+export function compareOutlinerStatus(a: string | undefined, b: string | undefined, statuses: string[]): number {
+  const ai = statuses.indexOf(a ?? '');
+  const bi = statuses.indexOf(b ?? '');
+  if (ai !== -1 && bi !== -1) return ai - bi;
+  if (ai !== -1) return -1;
+  if (bi !== -1) return 1;
+  return String(a ?? '').localeCompare(String(b ?? ''));
+}
+
 function Outliner({ folder }: { folder: BinderNode }) {
   const colors = useLabelColors();
+  const statuses = useStore((s) => s.project?.settings.statuses ?? []);
   const [sort, setSort] = useState<{ key: SortKey; dir: 1 | -1 } | null>(null);
   const rows = useMemo(() => {
     const flat: (BinderNode & { depth: number })[] = [];
@@ -121,9 +131,11 @@ function Outliner({ folder }: { folder: BinderNode }) {
       }
     };
     walk(folder, 0);
-    if (sort) flat.sort((a, b) => String(a[sort.key] ?? '').localeCompare(String(b[sort.key] ?? '')) * sort.dir);
+    if (sort) flat.sort((a, b) => (sort.key === 'status'
+      ? compareOutlinerStatus(a.status, b.status, statuses)
+      : String(a[sort.key] ?? '').localeCompare(String(b[sort.key] ?? ''))) * sort.dir);
     return flat;
-  }, [folder, sort]);
+  }, [folder, sort, statuses]);
 
   const th = (key: SortKey, label: string) => (
     <th onClick={() => setSort((s) => (s?.key === key ? (s.dir === 1 ? { key, dir: -1 } : null) : { key, dir: 1 }))}>

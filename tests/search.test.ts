@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { ProjectSearch, parseQuery } from '../core/search';
+import { ProjectSearch, parseQuery, plainSearchText } from '../core/search';
 
 const docs = [
   { path: 'Characters/mira.md', meta: { id: '1', type: 'character', title: 'Mira Vale', status: 'Draft', tags: ['act1', 'ally'], synopsis: 'A scout who maps the drowned city.' }, body: 'Mira carries a brass lantern everywhere.' },
@@ -26,5 +26,16 @@ describe('search', () => {
   });
   it('prefix matches while typing', () => {
     expect(s.search('drown').map((h) => h.title)).toEqual(['Mira Vale']);
+  });
+  it('shows wiki labels and removes dialogue commands from snippets', () => {
+    const text = 'Meet [[The Warden|her guard]] at [[The Vault]]. <<set $key = true>> The Warden\'s Key. <<if $key >= 1>> Enter. <<endif>>';
+    expect(plainSearchText(text)).toBe("Meet her guard at The Vault. The Warden's Key. Enter.");
+    const [hit] = new ProjectSearch([{ path: 'Dialogue/warden.md', meta: { id: '4', type: 'text', title: 'A meeting' }, body: text }]).search('Warden');
+    expect(hit.snippet).toContain("Warden's Key");
+    expect(hit.snippet).not.toMatch(/\[\[|<<|\$key/);
+  });
+  it('cleans filtered search synopsis, including escaped wiki links', () => {
+    const [hit] = new ProjectSearch([{ path: 'Quests/key.md', meta: { id: '5', type: 'quest', title: 'Key', synopsis: 'Find \\[\\[The Warden|the guard\\]\\]. <<if $ready>>' }, body: '' }]).search('type:quest');
+    expect(hit.snippet).toBe('Find the guard.');
   });
 });
