@@ -125,3 +125,26 @@ Durable state lives in `docs/plan.md` + `docs/progress.md`. I'll also write the 
 - Sync tested against a throwaway GitHub repo (the token is entered by you, not by me): two clones edit the same file, and the result is a conflict copy plus a clean push.
 - Exported `.yarn`/`.ink` validated with the official Yarn Spinner and inklecate compilers in CI, if they're available.
 - GitHub Actions builds dmg / exe / AppImage, which get a quick launch check on Windows and Linux machines (yours or a VM).
+
+---
+
+# Video tutorials + companion site (started 2026-12-01)
+
+**Goal:** a lynda.com-style course, *GitScribe Essentials*: one full overview video (~12–15
+min) and one ~5-minute narrated lesson per feature area (15 lessons), plus a companion
+share site (`tutorials/site/`, fal house template, works from `file://`) with every video,
+chapters, transcript, takeaways and shortcuts, all cross-linked.
+
+**How:** `tutorials/` (see `tutorials/README.md`). Lesson scripts drive the real Electron
+app with Playwright against a seeded demo project (Lanternfall). Narration is ElevenLabs
+v4 on fal with word timings so actions land on spoken words. Footage is a clean 2× CDP
+screencast; HyperFrames draws all graphics (title card, cursor, click ripples, callouts,
+zooms, chapter chips, keycaps, up-next card) and renders the final mp4.
+
+**Lessons:** 00 overview · 01 getting started · 02 binder & doc types · 03 editor ·
+04 inspector · 05 corkboard/outliner/Scrivenings · 06 search & collections · 07 snapshots &
+history · 08 wiki links · 09 boards · 10 pins & mood boards · 11 dialogue · 12 string
+tables · 13 comments/review/problems · 14 compile · 15 git & GitHub sync.
+
+**Steps:** pipeline + pilot → demo project seeder → lesson scripts (parallel authors) →
+record/render all → companion site → independent review → fixes.

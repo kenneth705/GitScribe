@@ -1,0 +1,36 @@
+    <div class="lesson-head">
+      <div class="crumbs" id="crumbs"></div>
+      <h1 id="title">{LESSON_TITLE}</h1>
+      <p class="sub" id="summary">{LESSON_SUMMARY}</p>
+    </div>
+
+    <div class="lesson-grid">
+      <div class="stack">
+        <div class="glass player" id="player"></div>
+        <section class="glass panel" aria-labelledby="trLabel">
+          <h2 id="trLabel">Transcript <span class="hint" id="trHint"></span></h2>
+          <div class="transcript" id="transcript"></div>
+        </section>
+      </div>
+      <aside class="stack">
+        <section class="glass panel" aria-labelledby="chLabel" id="chPanel">
+          <h2 id="chLabel">Chapters <span class="hint" id="chHint"></span></h2>
+          <ol class="chapters" id="chapters"></ol>
+        </section>
+        <section class="glass panel" aria-labelledby="tkLabel" id="tkPanel">
+          <h2 id="tkLabel">Key takeaways</h2>
+          <ul class="takeaways" id="takeaways"></ul>
+        </section>
+        <section class="glass panel" aria-labelledby="scLabel" id="scPanel">
+          <h2 id="scLabel">Shortcuts in this lesson</h2>
+          <div class="table-scroll"><table class="data shortcuts"><tbody id="shortcuts"></tbody></table></div>
+        </section>
+      </aside>
+    </div>
+
+    <section class="block" id="relPanel">
+      <div class="section-head"><h2>Related lessons</h2></div>
+      <div class="related" id="related"></div>
+    </section>
+
+    <nav class="prevnext" id="prevnext" aria-label="Lesson navigation"></nav>

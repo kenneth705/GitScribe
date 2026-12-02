@@ -1,5 +1,23 @@
 # GitScribe dev blog
 
+## 2026-12-02: video tutorial course + companion site
+
+**What changed:** added `tutorials/`, a pipeline that scripts the real app with Playwright,
+narrates with ElevenLabs v4 (voice "Brian", calm) on fal, and assembles each video in
+HyperFrames 0.9.13. 16 lessons in `tutorials/lessons/` (00 overview 12:28, 01–15 about 4–5 min
+each, 83 min total) against the demo project Lanternfall (`tutorials/demo/seed.ts`, 22
+nano-banana-pro images). Companion static site `tutorials/site/` (house template, works from
+file://): lessons, chapters, synced transcripts, captions, full-text search, shortcuts page.
+**State:** all 16 videos rendered at 1920×1080, −19 LUFS. They passed visual reviews and a
+Codex fact-check of the narration, then were re-rendered. The site was checked in Chrome.
+Videos, `.cache/` and `out/` are gitignored. Rebuild with `node tutorials/make.mjs <id|all>`,
+then `node tutorials/site/build.mjs` (needs FAL_KEY and `npm run build`).
+**Where we left off:** Kenneth watches the course; then fix the app bugs logged in
+`tutorials/app-bugs-found.md` (16, none fixed; lessons work around them) and re-record the
+affected lessons.
+**Open / TODO:** the app bugs above, plus the earlier open items (device-flow sign-in, Linux
+.deb, CI run).
+
 ## 2026-12-01: close-out, first push
 
 **What changed:** the whole app, phases 1–5, plus the data-safety fixes (see the entries

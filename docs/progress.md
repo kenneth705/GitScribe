@@ -75,3 +75,12 @@ Plan: `docs/plan.md`. Updated 2026-12-01 (all phases done).
 - Yarn output isn't compiled by the real Yarn Spinner compiler (no JS compiler available);
   checked against the Yarn 2 syntax by hand + golden file
 - Windows and Linux builds / launch
+
+## Video tutorials (plan: bottom of `docs/plan.md`)
+- [x] Pipeline: voice (fal ElevenLabs v4 + word timings), recorder (Playwright + CDP 2× screencast), HyperFrames builder, render; pilot passes `hyperframes check`
+- [x] Demo project seeder (`tutorials/demo/seed.ts`) + 22 generated images (fal-ai/nano-banana-pro)
+- [x] Lesson scripts 00–15 (00 overview 12:28; 01–15 4:12–4:58; 83 min total)
+- [x] Record + render all lessons (calm narration: ElevenLabs v4 "Brian", [calm], 0.92x)
+- [x] Companion site (`tutorials/site/`, rebuild with `node tutorials/site/build.mjs`)
+- [x] Review pass + fixes (3 Opus visual reviews + overview review + Codex narration fact-check; all re-recorded)
+- [ ] Not yet: the writer/Kenneth watching them; fixing the app bugs in `tutorials/app-bugs-found.md`

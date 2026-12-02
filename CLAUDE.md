@@ -89,6 +89,22 @@ Characters, World, Dialogue, Quests, Strings, Docs, Ideas, Research · `assets/`
 `.gitscribe/trash/`. Docs: `id` (ulid), `type`, `title`, `status`, `label`, `synopsis`,
 `tags`, `notes`, plus type fields.
 
+## Video tutorials (`tutorials/`)
+Course "GitScribe Essentials": 16 narrated videos plus a static companion site. Read
+`tutorials/README.md` (pipeline + lesson authoring) and `tutorials/FEATURES.md` (UI selectors).
+- `node tutorials/make.mjs <id|all> [--only voice,record,build,render] [--draft] [--fast]`
+  runs the pipeline. Needs `FAL_KEY` and a built app (`npm run build`).
+  - voice: `lib/voice.mjs`, eleven-v4 "Brian" `[calm]` at 0.92×.
+  - record: `lib/recorder.mjs`, Playwright + CDP screencast at 2× of a 1280×720 window.
+  - build: `lib/build-hf.mjs`, a HyperFrames project.
+  - render: `npx hyperframes@0.9.13`.
+- `node tutorials/site/build.mjs` regenerates `tutorials/site/` and copies in the videos.
+- Lessons live in `tutorials/lessons/NN-slug.mjs`. The demo project is `tutorials/demo/seed.ts`.
+- Gitignored: `.cache/`, `out/`, `site/videos/`, `site/posters/`. The mp4s exist only locally.
+- Recordings use `/Users/Shared/GitScribe Demo`, locked so only one recording runs at a
+  time. Each render gets its own TMPDIR, because the HyperFrames cache can fill the disk.
+- `tutorials/app-bugs-found.md` lists 16 app bugs found while recording. None are fixed yet.
+
 ## Current state
 All five planned phases are done (see `docs/progress.md`): foundation; Scrivener views;
 game views (links, boards, pins, mood grid); dialogue + string tables; review (comments,
@@ -97,6 +113,8 @@ Open items: GitHub device-flow sign-in (needs an OAuth App client ID), Linux .de
 homepage URL), launch-testing the Windows/Linux builds, running the CI workflow once the repo
 has run (Actions → Build installers), and adding a `homepage` to package.json to re-enable
 the Linux .deb target. First commit pushed 2026-12-01.
+Tutorial course + site done 2026-12-02. Next: Kenneth watches it, then fix the bugs in
+`tutorials/app-bugs-found.md` and re-record the affected lessons.
 
 ## Gotchas
 - TypeScript 7 (native) — `npx tsc --noEmit` is fast; it does check src/core/electron.

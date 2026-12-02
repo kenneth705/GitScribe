@@ -1,0 +1,24 @@
+    <div class="hero course">
+      <span class="eyebrow">Video course · GitScribe</span>
+      <h1><span class="grad">{COURSE_NAME}</span></h1>
+      <p class="sub">{PITCH}</p>
+      <div class="facts" id="facts"></div>
+    </div>
+
+    <section class="block" id="overview" aria-label="Course overview video"></section>
+
+    <section class="block" aria-labelledby="searchLabel">
+      <div class="section-head"><h2 id="searchLabel">Find a moment</h2><span class="hint">search titles, summaries and every spoken word</span></div>
+      <label class="glass search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="sr-only">Search lessons</span>
+        <input id="q" type="search" placeholder="Try “wiki link”, “snapshot” or “export to Ink”" autocomplete="off" />
+        <span class="count meta" id="qcount"></span>
+      </label>
+      <div class="glass results" id="results" hidden></div>
+    </section>
+
+    <section class="block" id="lessons">
+      <div class="section-head"><h2>Lessons</h2><span class="hint" id="lessonsHint"></span></div>
+      <div class="grid lessons-grid" id="grid"></div>
+    </section>
