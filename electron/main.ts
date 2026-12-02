@@ -44,6 +44,8 @@ function registerIpc() {
       try {
         return { ok: true, value: await (fn as (...a: unknown[]) => unknown)(...args) };
       } catch (err) {
+        // Log which call failed and where, so an error toast can be traced back to its source.
+        console.error(`[gitscribe] ${name} failed:`, (err as Error)?.stack ?? err);
         return { ok: false, error: (err as Error).message ?? String(err) };
       }
     });

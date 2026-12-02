@@ -112,12 +112,15 @@ Course "GitScribe Essentials": 16 narrated videos plus a static companion site. 
 All five planned phases are done (see `docs/progress.md`): foundation; Scrivener views;
 game views (links, boards, pins, mood grid); dialogue + string tables; review (comments,
 Review/Problems boards, Locked) and shipping (compile to 6 formats, icon, installers, CI).
-Open items: GitHub device-flow sign-in (needs an OAuth App client ID), Linux .deb (needs a
-homepage URL), launch-testing the Windows/Linux builds, running the CI workflow once the repo
-has run (Actions → Build installers), and adding a `homepage` to package.json to re-enable
-the Linux .deb target. First commit pushed 2026-12-01.
-Tutorial course + site done 2026-12-02. The 16 bugs found while recording are fixed and the
-course is re-recorded. The repo is **public** (no LICENSE yet: all rights reserved).
+Tutorial course + site done and live; repo is **public** (no LICENSE yet).
+2026-12-02 evening: 20 s LinkedIn trailer (`tutorials/trailer/hf/`, HyperFrames; assets and
+renders gitignored, local only) and fixes from an outside tester (+ New leak, drag/drop,
+Esc on Settings, fresh-clone tsc, home-folder rule for new docs). 63 unit + 31 e2e green.
+Open items: publish 0.1.0 as an early-access GitHub release (the trailer promises a free
+download; installers only in local `release/`); LICENSE; the tester's unreproduced
+"reading 'replace'" toast (main now logs failing IPC calls with stacks); GitHub device-flow
+sign-in (needs an OAuth App client ID); Linux .deb (needs `homepage` in package.json);
+launch-testing Windows/Linux builds; running the CI workflow once.
 
 ## Gotchas
 - TypeScript 7 (native) — `npx tsc --noEmit` is fast; it does check src/core/electron.
@@ -145,3 +148,8 @@ course is re-recorded. The repo is **public** (no LICENSE yet: all rights reserv
 - TipTap `commands.focus()` focuses on the next animation frame: in e2e tests wait for
   `.ProseMirror` to be `document.activeElement` before typing (`focusEditorEnd`).
 - Renaming a doc renames the file on title blur; saves wait for it (`pendingRename`).
+- `Popup` (NewMenu.tsx) keeps onClose in a ref and registers listeners once; don't put
+  onClose back in the effect deps (that leaked a mousedown listener and killed + New).
+- e2e: Playwright `dragTo` an off-screen binder row scrolls first and drags the wrong row;
+  keep both rows on screen.
+- `tsc` relies on `src/env.d.ts` (astro/client) for CSS imports; `.astro/` is gitignored.

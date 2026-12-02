@@ -1,0 +1,103 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0d0c0b; font-family: "EB Garamond", serif; }
+    #hook-glow { position: absolute; left: -400px; top: -300px; width: 2720px; height: 1680px;
+      background: radial-gradient(ellipse at 50% 50%, rgba(242,193,90,0.16) 0%, rgba(242,193,90,0.05) 30%, rgba(13,12,11,0) 60%); }
+    #hook-title { position: absolute; left: 0; right: 0; top: 400px; text-align: center; color: #f4efe6;
+      font-size: 168px; font-weight: 500; letter-spacing: -0.02em; line-height: 1; }
+    #hook-title span { display: inline-block; margin: 0 18px; }
+    #hook-title .gold { color: #f2c15a; font-style: italic; }
+    .eyebrow { position: absolute; left: 126px; font-family: Inter, sans-serif; font-size: 30px;
+      font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(244,239,230,0.6); }
+    #repo-eyebrow { top: 330px; }
+    #repo-big { position: absolute; left: 120px; top: 380px; font-size: 112px; font-style: italic; font-weight: 500; color: #f2c15a; letter-spacing: -0.02em; line-height: 1.05; white-space: nowrap; }
+    #repo-sub { position: absolute; left: 126px; top: 540px; width: 540px; font-family: Inter, sans-serif; font-size: 36px; line-height: 1.35; color: #f4efe6; font-weight: 500; }
+    #repo-sub span { display: inline-block; margin-right: 10px; }
+    #repo-card { position: absolute; left: 720px; top: 210px; width: 1120px; height: 630px; border-radius: 22px; overflow: hidden;
+      background: #15130f; box-shadow: 0 40px 120px rgba(0,0,0,0.6), 0 0 0 1px rgba(242,193,90,0.25); font-family: "JetBrains Mono", monospace; }
+    #repo-tab { height: 64px; display: flex; align-items: center; gap: 14px; padding: 0 28px; background: #1d1a15; border-bottom: 1px solid rgba(244,239,230,0.08);
+      font-size: 28px; color: rgba(244,239,230,0.85); }
+    #repo-tab b { color: #f2c15a; font-weight: 600; }
+    #repo-code { padding: 18px 0 0 0; font-size: 28px; line-height: 1.5; color: #e9e3d8; } .ln { white-space: pre; }
+    .ln i { display: inline-block; width: 72px; padding-right: 22px; text-align: right; color: rgba(244,239,230,0.28); font-style: normal; }
+    .cm { color: rgba(244,239,230,0.45); } .ky { color: #f2c15a; } .pn { color: rgba(244,239,230,0.5); } .st { color: #cfe3d4; }
+    #hook-roll { position: absolute; left: 120px; top: 440px; width: 600px; height: 200px; overflow: hidden; }
+    #hook-stack { position: absolute; left: 0; top: 0; width: 100%; }
+    #hook-stack div { height: 200px; line-height: 200px; font-size: 128px; font-style: italic; font-weight: 500;
+      color: #f2c15a; letter-spacing: -0.02em; white-space: nowrap; }
+    #hook-stack div.ink { color: #f4efe6; font-style: normal; font-size: 112px; }
+    #hook-eyebrow { top: 392px; }
+    #hook-card { position: absolute; left: 720px; top: 210px; width: 1120px; height: 630px; border-radius: 22px;
+      overflow: hidden; background: #000; box-shadow: 0 40px 120px rgba(0,0,0,0.6), 0 0 0 1px rgba(242,193,90,0.25); }
+    #hook-card video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1920" data-height="1080">
+    <div id="hook-glow"></div>
+    <h1 id="hook-title" class="clip" data-start="0" data-duration="2.1"><span id="hw1">Write</span><span id="hw2">your</span><span id="hw3" class="gold">game.</span></h1>
+
+    <div id="repo-eyebrow" class="eyebrow clip" data-start="2.0" data-duration="2.1">Right in your team's</div>
+    <div id="repo-big" class="clip" data-start="2.0" data-duration="2.1">GitHub repo.</div>
+    <div id="repo-sub" class="clip" data-start="2.0" data-duration="2.1"><span>Plain</span><span>Markdown</span><span>your</span><span>developers</span><span>and</span><span>their</span><span>AI</span><span>agents</span><span>can</span><span>read.</span></div>
+    <div id="repo-card" class="clip" data-start="2.0" data-duration="2.1">
+      <div id="repo-tab"><b>Lanternfall</b> / Characters / mira-vale.md</div>
+      <div id="repo-code" data-layout-ignore><div class="ln"><i>1</i><span class="cm">---</span></div>
+<div class="ln"><i>2</i><span class="ky">id</span><span class="pn">:</span><span class="st"> 01m8tbqny2346yd85whyyrd1xr</span></div>
+<div class="ln"><i>3</i><span class="ky">type</span><span class="pn">:</span><span class="st"> character</span></div>
+<div class="ln"><i>4</i><span class="ky">title</span><span class="pn">:</span><span class="st"> Mira Vale</span></div>
+<div class="ln"><i>5</i><span class="ky">status</span><span class="pn">:</span><span class="st"> Approved</span></div>
+<div class="ln"><i>6</i><span class="ky">label</span><span class="pn">:</span><span class="st"> Main story</span></div>
+<div class="ln"><i>7</i><span class="ky">synopsis</span><span class="pn">:</span><span class="st"> Scout-cartographer. Maps the drowned city to bring her brother home.</span></div>
+<div class="ln"><i>8</i><span class="ky">tags</span><span class="pn">:</span><span class="st"></span></div>
+<div class="ln"><i>9</i><span class="pn">  - </span><span class="st">protagonist</span></div>
+<div class="ln"><i>10</i><span class="pn">  - </span><span class="st">act1</span></div>
+<div class="ln"><i>11</i><span class="ky">faction</span><span class="pn">:</span><span class="st"> The Lamplighters</span></div>
+<div class="ln"><i>12</i><span class="ky">portrait</span><span class="pn">:</span><span class="st"> ../assets/mira-vale.jpg</span></div>
+<div class="ln"><i>13</i><span class="ky">relationships</span><span class="pn">:</span><span class="st"></span></div>
+<div class="ln"><i>14</i><span class="pn">  - </span><span class="st">&quot;Tam Vale: brother&quot;</span></div>
+<div class="ln"><i>15</i><span class="pn">  - </span><span class="st">&quot;Oren Hask: mentor&quot;</span></div>
+<div class="ln"><i>16</i><span class="pn">  - </span><span class="st">&quot;Sela Marrow: uneasy ally&quot;</span></div></div>
+    </div>
+
+    <div id="hook-eyebrow" class="eyebrow clip" data-start="3.95" data-duration="2.855">Writer tools for your</div>
+    <div id="hook-roll" class="clip" data-start="3.95" data-duration="2.855">
+      <div id="hook-stack">
+        <div>characters</div><div>quests</div><div>dialogue</div><div>lore</div><div class="ink">whole world.</div>
+      </div>
+    </div>
+    <div id="hook-card">
+      <video id="hook-v1" class="clip" data-start="3.95" data-duration="0.565" src="assets/clips/h1.mp4" muted playsinline></video>
+      <video id="hook-v2" class="clip" data-start="4.515" data-duration="0.49" src="assets/clips/h2.mp4" muted playsinline></video>
+      <video id="hook-v3" class="clip" data-start="5.005" data-duration="0.48" src="assets/clips/h3.mp4" muted playsinline></video>
+      <video id="hook-v4" class="clip" data-start="5.485" data-duration="1.32" src="assets/clips/h4.mp4" muted playsinline></video>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#hook-glow", { x: -120, y: 40 }, { x: 120, y: -40, duration: 6.805, ease: "none" }, 0);
+    [["#hw2", 0.165], ["#hw3", 0.645]].forEach(([s, t]) => {
+      tl.fromTo(s, { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power4.out" }, t);
+    });
+    tl.to("#hook-title", { opacity: 0, filter: "blur(10px)", duration: 0.18, ease: "power2.in" }, 1.86);
+    // Repo beat (2.095): the story is a Markdown file in a GitHub repo.
+    tl.fromTo("#repo-eyebrow", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 2.05);
+    tl.fromTo("#repo-big", { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out" }, 2.095);
+    tl.fromTo("#repo-sub span", { opacity: 0.12 }, { opacity: 1, duration: 0.08, stagger: 0.07, ease: "none" }, 2.3);
+    tl.fromTo("#repo-card", { x: 260, opacity: 0, filter: "blur(14px)" }, { x: 0, opacity: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out" }, 2.095);
+    tl.fromTo("#repo-code .ln", { opacity: 0, x: -12 }, { opacity: 1, x: 0, duration: 0.14, stagger: 0.04, ease: "power3.out" }, 2.2);
+    tl.fromTo("#repo-code", { y: 0 }, { y: -40, duration: 1.9, ease: "none" }, 2.1);
+    // Blur swap on the same stage into the app (beat 4.035).
+    tl.to(["#repo-eyebrow", "#repo-big", "#repo-sub"], { opacity: 0, filter: "blur(10px)", duration: 0.16, ease: "power2.in" }, 3.88);
+    tl.to("#repo-card", { y: -80, opacity: 0, filter: "blur(14px)", duration: 0.16, ease: "power3.in" }, 3.88);
+    tl.fromTo("#hook-eyebrow", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 4.0);
+    tl.fromTo("#hook-stack", { y: 200, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power4.out" }, 4.035);
+    tl.fromTo("#hook-card", { y: 80, opacity: 0, filter: "blur(14px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 4.035);
+    [4.515, 5.005, 5.485, 5.965].forEach((t, i) => {
+      tl.to("#hook-stack", { y: -200 * (i + 1), duration: 0.26, ease: "power4.out" }, t);
+      if (i < 3) tl.fromTo("#hook-card video:nth-child(" + (i + 2) + ")", { y: 70, filter: "blur(8px)" }, { y: 0, filter: "blur(0px)", duration: 0.22, ease: "power3.out" }, t);
+    });
+    tl.fromTo("#hook-card video", { scale: 1.0 }, { scale: 1.08, duration: 2.855, ease: "none" }, 3.95);
+    tl.to(["#hook-roll", "#hook-eyebrow"], { opacity: 0, filter: "blur(12px)", duration: 0.25, ease: "power2.in" }, 6.33);
+    tl.to("#hook-card", { x: -320, scale: 1.95, borderRadius: 0, duration: 0.5, ease: "power3.in" }, 6.3);
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

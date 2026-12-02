@@ -22,6 +22,14 @@ const baseName = (p: string) => p.slice(p.lastIndexOf('/') + 1);
 
 type Drop = { path: string; where: 'before' | 'after' | 'into' } | null;
 
+/** Where a drag over a binder row would land: above it, below it, or (folders) inside it. */
+function dropWhere(e: React.DragEvent<HTMLElement>, isFolder: boolean, open: boolean): 'before' | 'after' | 'into' {
+  const r = e.currentTarget.getBoundingClientRect();
+  const y = (e.clientY - r.top) / r.height;
+  if (isFolder) return y < 0.25 ? 'before' : y > 0.75 && !open ? 'after' : 'into';
+  return y < 0.5 ? 'before' : 'after';
+}
+
 export function Binder() {
   const binder = useStore((s) => s.binder);
   const selected = useStore((s) => s.selected);
@@ -70,7 +78,13 @@ export function Binder() {
 
   const newDoc = async (type: string, folder?: string) => {
     const t = docType(type);
-    const into = folder ?? (s().selected ? targetFolder() : t.folder);
+    // A selected folder wins. With a document open, stay beside it only when it already lives in
+    // this type's home folder (e.g. a Scene next to Manuscript/Act 2); otherwise use the home
+    // folder, so a new Character goes to Characters rather than wherever the writer happens to be.
+    const sel = s().selected;
+    const here = targetFolder();
+    const inHome = here === t.folder || here.startsWith(t.folder + '/');
+    const into = folder ?? (sel?.kind === 'folder' || inHome ? here : t.folder);
     try {
       const doc = await api.createDoc(into, type, `New ${t.name}`);
       await s().refreshBinder();
@@ -172,15 +186,19 @@ export function Binder() {
           onDragOver={(e) => {
             if (!dragging || dragging === n.path || n.path.startsWith(dragging + '/')) return;
             e.preventDefault();
-            const r = e.currentTarget.getBoundingClientRect();
-            const y = (e.clientY - r.top) / r.height;
-            const where = isFolder ? (y < 0.25 ? 'before' : y > 0.75 && !open ? 'after' : 'into') : y < 0.5 ? 'before' : 'after';
-            if (drop?.path !== n.path || drop.where !== where) setDrop({ path: n.path, where });
+            const where = dropWhere(e, isFolder, open);
+            setDrop((d) => (d?.path === n.path && d.where === where ? d : { path: n.path, where }));
           }}
-          onDragLeave={() => drop?.path === n.path && setDrop(null)}
+          onDragLeave={(e) => {
+            // Moving onto the row's own icon or name fires dragleave too; only clear on a real exit.
+            if (e.currentTarget.contains(e.relatedTarget as Node | null)) return;
+            setDrop((d) => (d?.path === n.path ? null : d));
+          }}
           onDrop={(e) => {
             e.preventDefault();
-            if (drop) void doDrop(n, drop.where);
+            if (!dragging || dragging === n.path || n.path.startsWith(dragging + '/')) return;
+            // Work out the spot from the drop itself, not from the hover state, which can lag a render.
+            void doDrop(n, dropWhere(e, isFolder, open));
           }}
           onClick={() => void useStore.getState().select(n.path, n.kind)}
           onDoubleClick={() => setRenaming(n.path)}

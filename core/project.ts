@@ -15,6 +15,7 @@ export const IMAGE_EXT = new Set(['.png', '.jpg', '.jpeg', '.gif', '.webp', '.sv
 
 /** Normalise any relative path to forward slashes and refuse paths that escape the project. */
 export function safeRel(root: string, rel: string): string {
+  if (typeof rel !== 'string') throw new Error('No document or folder path was given.');
   const clean = rel.replace(/\\/g, '/').replace(/^\/+/, '');
   const abs = path.resolve(root, clean);
   const rootAbs = path.resolve(root);

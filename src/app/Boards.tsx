@@ -646,6 +646,9 @@ function useCommentCounts() {
 
 const idKey = (id: unknown) => String(id).replace(/[^\w-]/g, '_');
 
+/** The Review card being dragged (backup for when the drop's dataTransfer comes back empty). */
+let reviewDrag: string | null = null;
+
 async function setStatus(path: string, status: string) {
   const s = useStore.getState();
   try {
@@ -697,10 +700,14 @@ function ReviewBoard({ docs }: { docs: LinkDoc[] }) {
                 e.preventDefault();
                 setOver(col);
               }}
-              onDragLeave={() => setOver(null)}
+              onDragLeave={(e) => {
+                if (!e.currentTarget.contains(e.relatedTarget as globalThis.Node | null)) setOver(null);
+              }}
               onDrop={(e) => {
+                e.preventDefault();
                 setOver(null);
-                const p = e.dataTransfer.getData('text/x-gitscribe-doc');
+                const p = e.dataTransfer.getData('text/x-gitscribe-doc') || reviewDrag;
+                reviewDrag = null;
                 if (p && col !== 'No status') void setStatus(p, col);
               }}
             >
@@ -714,7 +721,12 @@ function ReviewBoard({ docs }: { docs: LinkDoc[] }) {
                     key={d.path}
                     className="card mini"
                     draggable
-                    onDragStart={(e) => e.dataTransfer.setData('text/x-gitscribe-doc', d.path)}
+                    onDragStart={(e) => {
+                      reviewDrag = d.path;
+                      e.dataTransfer.effectAllowed = 'move';
+                      e.dataTransfer.setData('text/x-gitscribe-doc', d.path);
+                    }}
+                    onDragEnd={() => (reviewDrag = null)}
                     onClick={() => open(d.path)}
                     title={d.path}
                   >

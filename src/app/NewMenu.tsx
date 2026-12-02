@@ -5,6 +5,12 @@ const GROUPS = ['Writing', 'Concept', 'Narrative', 'Characters', 'World', 'Dialo
 
 export function Popup({ x, y, onClose, className = '', children }: { x: number; y: number; onClose: () => void; className?: string; children: React.ReactNode }) {
   const ref = useRef<HTMLDivElement>(null);
+  // Parents pass a new onClose on every render; keep the latest in a ref so the listeners below
+  // are registered once per menu. (Re-registering on each render used to leak a mousedown
+  // listener when a render landed before the deferred add ran, and that stray listener then
+  // closed every later menu on mousedown, so its buttons never got their click.)
+  const closeRef = useRef(onClose);
+  closeRef.current = onClose;
   useEffect(() => {
     const el = ref.current;
     if (el) {
@@ -14,16 +20,18 @@ export function Popup({ x, y, onClose, className = '', children }: { x: number; 
       if (r.bottom > window.innerHeight - 8) el.style.top = `${Math.max(8, window.innerHeight - r.height - 8)}px`;
     }
     const close = (e: MouseEvent) => {
-      if (!ref.current?.contains(e.target as Node)) onClose();
+      if (ref.current && !ref.current.contains(e.target as Node)) closeRef.current();
     };
-    const esc = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
-    setTimeout(() => window.addEventListener('mousedown', close), 0);
+    const esc = (e: KeyboardEvent) => e.key === 'Escape' && closeRef.current();
+    // Deferred so the click that opened the menu doesn't immediately close it.
+    const timer = setTimeout(() => window.addEventListener('mousedown', close), 0);
     window.addEventListener('keydown', esc);
     return () => {
+      clearTimeout(timer);
       window.removeEventListener('mousedown', close);
       window.removeEventListener('keydown', esc);
     };
-  }, [onClose]);
+  }, []);
   return (
     <div ref={ref} className={`menu ${className}`} style={{ left: x, top: y }}>
       {children}

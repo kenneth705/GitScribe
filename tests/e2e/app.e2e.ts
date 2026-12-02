@@ -500,5 +500,39 @@ describe('GitScribe app', () => {
     expect(fs.existsSync(path.join(root, 'Characters'))).toBe(false);
     expect(await page.evaluate(() => (globalThis as any).__gitscribe.getState().doc.path)).toBe('Cast/mira-vale.md');
   });
+  it('keeps + New working after renames and files each type in its home folder', async () => {
+    // Regression: a re-render while the menu opened leaked a listener that closed every later
+    // menu on mousedown, so + New silently stopped working for the rest of the session.
+    const made: [string, string, string][] = [
+      ['Quest', 'Sunken Bell', 'Quests/sunken-bell.md'],
+      ['Lore Entry', 'Tide Calendar', 'World/Lore/tide-calendar.md'],
+      ['Story Beat', 'The Bell Rings', 'Narrative/the-bell-rings.md'],
+      ['Faction', 'Bellkeepers', 'World/Factions/bellkeepers.md'],
+    ];
+    for (const [type, title, file] of made) {
+      await page.click('.binder-head .btn.primary');
+      await page.click(`.menu button:has-text("${type}")`);
+      await page.waitForFunction((t) => (document.querySelector('.doc-title') as HTMLInputElement)?.value === `New ${t}`, type);
+      await page.fill('.doc-title', title);
+      await page.keyboard.press('Enter');
+      await expect.poll(() => fs.existsSync(path.join(root, file))).toBe(true);
+    }
+  });
+
+  it('drags a document into another folder in the binder', async () => {
+    const src = page.locator('.binder .node:has(.name:text-is("Tide Calendar"))');
+    const dst = page.locator('.binder .node:has(.name:text-is("Factions"))');
+    await dst.scrollIntoViewIfNeeded();
+    await src.scrollIntoViewIfNeeded();
+    await src.dragTo(dst);
+    await expect.poll(() => fs.existsSync(path.join(root, 'World/Factions/tide-calendar.md'))).toBe(true);
+  });
+
+  it('closes Settings with Escape', async () => {
+    await page.click('button[title="Settings"]');
+    await page.waitForSelector('.modal[aria-label="Settings"]');
+    await page.keyboard.press('Escape');
+    await page.waitForSelector('.modal[aria-label="Settings"]', { state: 'detached' });
+  });
 });
 

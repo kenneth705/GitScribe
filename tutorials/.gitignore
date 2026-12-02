@@ -2,3 +2,10 @@
 out/
 site/videos/
 site/posters/
+
+# Trailer: renders, preview artifacts and media are local only
+trailer/out/
+trailer/music/
+trailer/hf/.hyperframes/
+trailer/hf/node_modules/
+trailer/hf/assets/

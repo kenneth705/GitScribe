@@ -1,5 +1,42 @@
 # GitScribe dev blog
 
+## 2026-12-02 (evening): LinkedIn trailer, tester bug fixes
+
+**What changed:**
+- Removed the pushed media from this Mac (`tutorials/out/`, site videos/posters, the
+  gh-pages worktree; ~2.5 GB). `publish.mjs` recreates the worktree when needed.
+- 20 s 16:9 LinkedIn trailer as a HyperFrames project in `tutorials/trailer/hf/` (hook with
+  the GitHub/Markdown pitch, 8-shot feature montage, Early Access end card with the download
+  and course URLs). Music/SFX from fal (`elevenlabs/music/v2.5`, `elevenlabs/sound-effects/v3`).
+  Assets, music and renders are gitignored, so the MP4 (`tutorials/trailer/out/`) and its
+  clips exist only on this Mac.
+- Fixed the issues from an outside tester's report:
+  - **+ New silently failing** after a rename (for the rest of the session): `Popup`
+    re-registered its outside-click listener every render and could leak one, which then
+    closed every later menu on mousedown. Listeners now register once (`NewMenu.tsx`).
+  - Binder drag into a folder: drop position is computed from the drop event, not hover
+    state that could be cleared a render earlier; dragleave ignores child elements.
+  - Review board drag: preventDefault on drop, fallback to the dragged path, child-safe
+    dragleave.
+  - Esc closes Settings.
+  - `src/env.d.ts` references `astro/client`, so `tsc` passes on a fresh clone (before
+    `.astro/` exists).
+  - "+ New" files a doc in its type's home folder unless a folder is selected or the open
+    doc already sits inside that home folder.
+  - Null-safety: `safeRel` throws a clear "No … path" error, `serializeDoc` tolerates a null
+    body, comment file names use `String(docId)`. Main logs `[gitscribe] <call> failed:` with
+    the stack for every failed IPC call.
+  - 3 new e2e tests (+ New after renames for 4 types, binder drag, Esc on Settings).
+**State:** 63 unit + 31 e2e pass (e2e run twice, both green); `tsc` clean.
+**Where we left off:** tester's "Cannot read properties of null (reading 'replace')" toast
+was not reproduced; if it shows again, the main-process console now names the failing call.
+**Open / TODO:**
+- The trailer says "Free download", but the repo has **no GitHub release** yet; the 0.1.0
+  installers exist only in `release/`. Publish an early-access pre-release before posting.
+- Still no LICENSE.
+- Playwright `dragTo` to an off-screen binder target drags the wrong row (test artifact);
+  keep source and target on screen in tests.
+
 ## 2026-12-02 (later): fixed the 16 app bugs, re-recorded the course, went public
 
 **What changed:**

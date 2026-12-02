@@ -19,7 +19,7 @@ export type Comment = {
 };
 
 export const COMMENTS_DIR = '.gitscribe/comments';
-const file = (root: string, docId: string) => path.join(root, COMMENTS_DIR, `${docId.replace(/[^\w-]/g, '_')}.json`);
+const file = (root: string, docId: string) => path.join(root, COMMENTS_DIR, `${String(docId).replace(/[^\w-]/g, '_')}.json`);
 
 export async function readComments(root: string, docId: string): Promise<Comment[]> {
   try {

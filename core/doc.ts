@@ -43,7 +43,7 @@ export function serializeDoc(meta: DocMeta, body: string): string {
     ordered[k] = v;
   }
   const yaml = YAML.stringify(ordered, { lineWidth: 0 }).trimEnd();
-  const cleanBody = body.replace(/\s+$/, '');
+  const cleanBody = (body ?? '').replace(/\s+$/, '');
   return `---\n${yaml}\n---\n\n${cleanBody}\n`;
 }
 

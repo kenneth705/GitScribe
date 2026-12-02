@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { api } from './api';
 import { useStore } from './store';
 
@@ -14,6 +14,13 @@ export function Settings() {
   const [remote, setRemote] = useState(project?.remote ?? '');
   const [busy, setBusy] = useState(false);
   const s = useStore.getState;
+
+  // Esc closes the dialog like Cancel (nothing is saved).
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && close();
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
 
   const save = async () => {
     setBusy(true);
