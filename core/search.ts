@@ -23,8 +23,13 @@ export function parseQuery(q: string): { text: string; filters: Partial<Record<F
 }
 
 const lc = (v: unknown) => String(v ?? '').toLowerCase();
-const plain = (md: string) =>
+export const plainSearchText = (md: string) =>
   md
+    .replace(/<<[\s\S]*?>>/g, ' ')
+    .replace(/\\?\[\\?\[([^\]\n]+?)\\?\]\\?\]/g, (_match, target: string) => {
+      const [title, ...label] = target.split('|');
+      return (label.join('|').trim() || title.trim());
+    })
     .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
     .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
     .replace(/[#>*_`~]/g, '')
@@ -44,7 +49,7 @@ function passes(d: SearchDoc, f: Partial<Record<FilterKey, string[]>>) {
 }
 
 function snippet(body: string, terms: string[]): string {
-  const text = plain(body);
+  const text = plainSearchText(body);
   if (!text) return '';
   const lower = text.toLowerCase();
   let at = -1;
@@ -72,7 +77,7 @@ export class ProjectSearch {
         id: d.path,
         title: d.meta.title,
         synopsis: String(d.meta.synopsis ?? ''),
-        body: plain(d.body),
+        body: plainSearchText(d.body),
         tags: (Array.isArray(d.meta.tags) ? d.meta.tags : []).join(' '),
         notes: String(d.meta.notes ?? ''),
       })),
@@ -86,7 +91,7 @@ export class ProjectSearch {
       title: d.meta.title,
       type: d.meta.type,
       status: d.meta.status as string | undefined,
-      snippet: String(d.meta.synopsis ?? '') && !terms.length ? String(d.meta.synopsis) : snippet(d.body, terms),
+      snippet: String(d.meta.synopsis ?? '') && !terms.length ? plainSearchText(String(d.meta.synopsis)) : snippet(d.body, terms),
       score,
     });
     if (!text) {

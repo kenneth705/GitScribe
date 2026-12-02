@@ -21,7 +21,7 @@ function Highlight({ text, query }: { text: string; query: string }) {
   const re = new RegExp(`(${words.join('|')})`, 'gi');
   return (
     <>
-      {text.split(re).map((part, i) => (i % 2 ? <mark key={i}>{part}</mark> : <span key={i}>{part}</span>))}
+      {text.split(re).map((part, i) => (i % 2 ? <mark key={i}>{part}</mark> : part))}
     </>
   );
 }
@@ -60,7 +60,7 @@ export function SearchResults() {
         <button key={h.path} className={`hit ${selected?.path === h.path ? 'sel' : ''}`} onClick={() => void useStore.getState().select(h.path, 'doc')}>
           <div className="hit-title">
             <span>{DOC_TYPE_MAP[h.type]?.icon ?? '📄'}</span>
-            <Highlight text={h.title} query={query} />
+            <span><Highlight text={h.title} query={query} /></span>
           </div>
           {h.snippet && (
             <div className="hit-snip">

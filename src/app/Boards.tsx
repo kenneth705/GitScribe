@@ -2,7 +2,7 @@
 // All of them are views over the Markdown files; nothing here is stored separately.
 import { useEffect, useMemo, useState } from 'react';
 import { lintProject, referencedImages, type Problem } from '../../core/lint';
-import { ReactFlow, Background, Controls, MarkerType, Handle, Position, type Node, type Edge, type NodeProps } from '@xyflow/react';
+import { ReactFlow, Background, Controls, MarkerType, Handle, Position, BaseEdge, EdgeLabelRenderer, getBezierPath, type Node, type Edge, type NodeProps, type EdgeProps } from '@xyflow/react';
 import '@xyflow/react/dist/style.css';
 import { forceSimulation, forceLink, forceManyBody, forceCenter, forceCollide, type SimulationNodeDatum } from 'd3-force';
 import { api } from './api';
@@ -11,6 +11,7 @@ import { useProjectDocs, refreshDocs } from './useProjectDocs';
 import { DOC_TYPE_MAP, docType } from '../../core/doctypes';
 import { toDisplaySrc } from './paths';
 import type { LinkDoc, LinkIndex } from '../../core/links';
+import type { BinderNode } from '../../core/types';
 
 export const BOARDS: { id: BoardId; name: string; icon: string; hint: string }[] = [
   { id: 'review', name: 'Review', icon: '✅', hint: 'Every document by status. Drag a card to change its status' },
@@ -106,9 +107,17 @@ function DocNode({ data }: NodeProps<Node<{ doc: LinkDoc }>>) {
   const t = DOC_TYPE_MAP[d.meta.type];
   return (
     <div className={`gnode t-${d.meta.type}`} title={`${d.meta.title}: double-click to open`}>
-      {SIDES.map(([id, pos]) => (
-        <Handle key={'t' + id} id={'t' + id} type="target" position={pos} />
-      ))}
+      {SIDES.flatMap(([id, pos]) => [0, 1, 2, 3, 4].map((slot) => (
+        <Handle
+          key={`t${id}${slot}`}
+          id={`t${id}${slot}`}
+          type="target"
+          position={pos}
+          style={pos === Position.Left || pos === Position.Right
+            ? { top: `${20 + slot * 15}%`, opacity: slot === 2 ? 1 : 0 }
+            : { left: `${20 + slot * 15}%`, opacity: slot === 2 ? 1 : 0 }}
+        />
+      )))}
       {img ? <img src={img} alt="" /> : <span className="gico">{t?.icon ?? '📄'}</span>}
       <div>
         <div className="gt">{d.meta.title}</div>
@@ -121,6 +130,41 @@ function DocNode({ data }: NodeProps<Node<{ doc: LinkDoc }>>) {
   );
 }
 const nodeTypes = { doc: DocNode };
+type LabelledEdge = Edge<{ labelDx: number; labelDy: number }>;
+
+function LabelledGraphEdge({ id, sourceX, sourceY, targetX, targetY, sourcePosition, targetPosition, markerEnd, style, data, label }: EdgeProps<LabelledEdge>) {
+  const [path, labelX, labelY] = getBezierPath({ sourceX, sourceY, targetX, targetY, sourcePosition, targetPosition });
+  return (
+    <>
+      <BaseEdge id={id} path={path} markerEnd={markerEnd} style={style} />
+      {label && (
+        <EdgeLabelRenderer>
+          <div
+            className="nodrag nopan"
+            style={{
+              position: 'absolute',
+              transform: `translate(-50%, -50%) translate(${labelX + (data?.labelDx ?? 0)}px, ${labelY + (data?.labelDy ?? 0)}px)`,
+              padding: '3px 7px',
+              borderRadius: 6,
+              background: 'var(--panel-2)',
+              border: '1px solid var(--border)',
+              color: 'var(--text-2)',
+              fontSize: 11,
+              whiteSpace: 'nowrap',
+              pointerEvents: 'none',
+            }}
+          >
+            {label}
+          </div>
+        </EdgeLabelRenderer>
+      )}
+    </>
+  );
+}
+const edgeTypes = { labelled: LabelledGraphEdge };
+const TARGET_SLOTS: Record<number, number[]> = {
+  1: [2], 2: [1, 3], 3: [0, 2, 4], 4: [0, 1, 3, 4], 5: [0, 1, 2, 3, 4],
+};
 const SIDES: [string, Position][] = [
   ['l', Position.Left],
   ['r', Position.Right],
@@ -163,30 +207,90 @@ function layeredLayout(nodes: GNode[], edges: GEdge[]) {
     }
     if (!changed) break;
   }
-  const rows = new Map<number, number>();
-  const pos = new Map<string, { x: number; y: number }>();
-  for (const n of [...nodes].sort((a, b) => a.doc.meta.title.localeCompare(b.doc.meta.title))) {
+  const layers = new Map<number, GNode[]>();
+  for (const n of nodes) {
     const d = depth.get(n.id) ?? 0;
-    const r = rows.get(d) ?? 0;
-    rows.set(d, r + 1);
-    pos.set(n.id, { x: d * 300, y: r * 110 });
+    layers.set(d, [...(layers.get(d) ?? []), n]);
+  }
+  const pos = new Map<string, { x: number; y: number }>();
+  for (const [d, layer] of [...layers].sort(([a], [b]) => a - b)) {
+    // Center each layer so multiple prerequisites fan into their destination
+    // from distinct heights, rather than sharing a horizontal line.
+    layer.sort((a, b) => a.doc.meta.title.localeCompare(b.doc.meta.title));
+    for (let r = 0; r < layer.length; r++) {
+      pos.set(layer[r].id, { x: d * 340, y: (r - (layer.length - 1) / 2) * 190 });
+    }
   }
   return pos;
+}
+
+/** Reserve approximate label rectangles so parallel and nearby edges use different positions. */
+function labelOffsets(edges: GEdge[], positions: Map<string, { x: number; y: number }>) {
+  const occupied: { x: number; y: number; w: number; h: number }[] = [];
+  return edges.map((edge) => {
+    if (!edge.label) return { labelDx: 0, labelDy: 0 };
+    const a = positions.get(edge.source)!;
+    const b = positions.get(edge.target)!;
+    const x = (a.x + b.x) / 2 + 85;
+    const y = (a.y + b.y) / 2 + 25;
+    const length = Math.hypot(b.x - a.x, b.y - a.y) || 1;
+    const nx = -(b.y - a.y) / length;
+    const ny = (b.x - a.x) / length;
+    const tx = (b.x - a.x) / length;
+    const ty = (b.y - a.y) / length;
+    const w = Math.min(220, Math.max(46, edge.label.length * 6.5 + 18));
+    const h = 24;
+    const lanes = [0, 28, -28, 56, -56, 84, -84, 112, -112];
+    const shifts = [0, 40, -40, 80, -80];
+    let chosen = { labelDx: 0, labelDy: 0 };
+    let found = false;
+    for (const lane of lanes) {
+      for (const shift of shifts) {
+        const labelDx = nx * lane + tx * shift;
+        const labelDy = ny * lane + ty * shift;
+        const rect = { x: x + labelDx, y: y + labelDy, w, h };
+        if (occupied.every((other) => Math.abs(rect.x - other.x) >= (rect.w + other.w) / 2 + 5 || Math.abs(rect.y - other.y) >= (rect.h + other.h) / 2 + 5)) {
+          chosen = { labelDx, labelDy };
+          occupied.push(rect);
+          found = true;
+          break;
+        }
+      }
+      if (found) break;
+    }
+    if (!found) occupied.push({ x: x + chosen.labelDx, y: y + chosen.labelDy, w, h });
+    return chosen;
+  });
 }
 
 function Graph({ nodes, edges, layout, empty }: { nodes: GNode[]; edges: GEdge[]; layout: 'force' | 'layered'; empty: React.ReactNode }) {
   const flow = useMemo(() => {
     const pos = layout === 'force' ? forceLayout(nodes, edges) : layeredLayout(nodes, edges);
     const n: Node[] = nodes.map((g) => ({ id: g.id, type: 'doc', position: pos.get(g.id)!, data: { doc: g.doc } }));
+    const offsets = layout === 'force' ? labelOffsets(edges, pos) : [];
+    const sidesByEdge = edges.map((g) => sides(pos.get(g.source)!, pos.get(g.target)!));
+    const incoming = new Map<string, number>();
+    for (let i = 0; i < edges.length; i++) {
+      const key = `${edges[i].target}\0${sidesByEdge[i][1]}`;
+      incoming.set(key, (incoming.get(key) ?? 0) + 1);
+    }
+    const used = new Map<string, number>();
     const e: Edge[] = edges.map((g, i) => {
-      const [sh, th] = sides(pos.get(g.source)!, pos.get(g.target)!);
+      const [sh, th] = sidesByEdge[i];
+      const key = `${g.target}\0${th}`;
+      const index = used.get(key) ?? 0;
+      used.set(key, index + 1);
+      const count = incoming.get(key) ?? 1;
+      const slot = (TARGET_SLOTS[Math.min(count, 5)] ?? TARGET_SLOTS[1])[index % 5];
       return {
       id: `e${i}`,
       source: g.source,
       target: g.target,
       sourceHandle: 's' + sh,
-      targetHandle: 't' + th,
+      targetHandle: `t${th}${slot}`,
       label: g.label,
+      type: layout === 'force' ? 'labelled' : undefined,
+      data: layout === 'force' ? offsets[i] : undefined,
       animated: g.kind === 'text',
       className: `ge-${g.kind}`,
       markerEnd: { type: MarkerType.ArrowClosed, width: 16, height: 16 },
@@ -202,6 +306,7 @@ function Graph({ nodes, edges, layout, empty }: { nodes: GNode[]; edges: GEdge[]
         defaultNodes={flow.n}
         defaultEdges={flow.e}
         nodeTypes={nodeTypes}
+        edgeTypes={edgeTypes}
         fitView
         fitViewOptions={{ maxZoom: 1, padding: 0.25 }}
         minZoom={0.2}
@@ -319,6 +424,44 @@ function QuestBoard({ index }: { index: LinkIndex }) {
 
 // ---------- timeline & beats ----------
 
+const ACT_NUMBERS: Record<string, number> = {
+  one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10,
+  i: 1, ii: 2, iii: 3, iv: 4, v: 5, vi: 6, vii: 7, viii: 8, ix: 9, x: 10,
+};
+
+function actNumber(name: string): number | null {
+  const match = /^(?:act\s+)?(\d+|one|two|three|four|five|six|seven|eight|nine|ten|i|ii|iii|iv|v|vi|vii|viii|ix|x)(?:\b|$)/i.exec(name.trim());
+  if (!match) return null;
+  return /^\d+$/.test(match[1]) ? Number(match[1]) : ACT_NUMBERS[match[1].toLowerCase()] ?? null;
+}
+
+/** Use the binder's folder and document sequence, then numbered act names as fallback. */
+export function orderActs(beats: LinkDoc[], binder: BinderNode | null): string[] {
+  const acts = [...new Set(beats.map((b) => String(b.meta.act ?? '').trim() || 'No act'))];
+  const rank = new Map<string, number>();
+  const byPath = new Map(beats.map((beat) => [beat.path, String(beat.meta.act ?? '').trim() || 'No act']));
+  let order = 0;
+  const visit = (node: BinderNode) => {
+    const folderAct = node.kind === 'folder' ? acts.find((act) => act !== 'No act' && (node.title === act || node.name === act)) : undefined;
+    const act = folderAct ?? (node.kind === 'doc' ? byPath.get(node.path) : undefined);
+    if (act && act !== 'No act' && !rank.has(act)) rank.set(act, order);
+    order++;
+    for (const child of node.children ?? []) visit(child);
+  };
+  if (binder) visit(binder);
+  return acts.sort((a, b) => {
+    if (a === 'No act') return 1;
+    if (b === 'No act') return -1;
+    const ar = rank.get(a);
+    const br = rank.get(b);
+    if (ar !== undefined || br !== undefined) return ar === undefined ? 1 : br === undefined ? -1 : ar - br;
+    const an = actNumber(a);
+    const bn = actNumber(b);
+    if (an !== null || bn !== null) return an === null ? 1 : bn === null ? -1 : an - bn || a.localeCompare(b);
+    return a.localeCompare(b, undefined, { numeric: true });
+  });
+}
+
 function TimelineBoard({ docs }: { docs: LinkDoc[] }) {
   const events = docs
     .filter((d) => d.meta.type === 'event')
@@ -365,9 +508,8 @@ function TimelineBoard({ docs }: { docs: LinkDoc[] }) {
 
 function BeatsBoard({ docs }: { docs: LinkDoc[] }) {
   const beats = docs.filter((d) => d.meta.type === 'beat');
-  const acts = [...new Set(beats.map((b) => String(b.meta.act ?? '').trim() || 'No act'))].sort((a, b) =>
-    a === 'No act' ? 1 : b === 'No act' ? -1 : a.localeCompare(b, undefined, { numeric: true }),
-  );
+  const binder = useStore((s) => s.binder);
+  const acts = orderActs(beats, binder);
   const inAct = (act: string) =>
     beats.filter((b) => (String(b.meta.act ?? '').trim() || 'No act') === act).sort((a, b) => (Number(a.meta.order) || 0) - (Number(b.meta.order) || 0));
   return (

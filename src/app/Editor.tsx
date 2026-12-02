@@ -79,7 +79,7 @@ export function DropZone({ editor, docPath, children, className = '' }: { editor
       onDrop={(e) => {
         setDragging(false);
         const files = [...e.dataTransfer.files].filter((f) => IMAGE_TYPES.test(f.type));
-        if (files.length && editor && !(e.target as HTMLElement).closest('.ProseMirror')) {
+        if (files.length && editor && !(e.target as HTMLElement).closest('.ProseMirror, .mood')) {
           e.preventDefault();
           void insertImageFiles(editor, docPath, files, editor.state.doc.content.size);
         }
