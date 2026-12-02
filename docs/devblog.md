@@ -1,5 +1,23 @@
 # GitScribe dev blog
 
+## 2026-12-02 (night): v0.1.0 release, CI green on all three platforms
+
+**What changed:**
+- Published **v0.1.0 (Early Access)** as a GitHub pre-release with rebuilt installers (mac
+  arm64/x64 dmg, win x64 exe, linux x86_64 AppImage) and first-launch notes for unsigned builds.
+- The tag triggered the "Build installers" workflow for the first time; Windows failed because
+  `scripts/build-electron.mjs` compared `import.meta.url` with a hand-built `file://` URL that
+  never matches Windows paths (or paths with spaces), so nothing was bundled. Now uses
+  `pathToFileURL(argv[1]).href`. Manual re-run on main passed on macOS, Windows and Ubuntu,
+  with all three installer artifacts uploaded.
+- Test launch on the demo project: a copy of `tutorials/.cache/demo-template/Lanternfall` lives
+  at `~/Documents/GitScribe Test/Lanternfall` with its own settings folder (see CLAUDE.md Run).
+**State:** release live, CI green, 63 unit + 31 e2e green. Kenneth is trying the app on the demo.
+**Where we left off:** hands-on testing by Kenneth; act on whatever he finds.
+**Open / TODO:** LICENSE; launch-test the Windows/Linux installers on real machines; the
+tester's unreproduced "reading 'replace'" toast; Kirby bundle for the trailer is still pending
+(`.kirby/bundles/trailer-2026-12-02`, server import returned 400 though it validates locally).
+
 ## 2026-12-02 (evening): LinkedIn trailer, tester bug fixes
 
 **What changed:**

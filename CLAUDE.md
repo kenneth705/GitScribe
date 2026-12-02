@@ -23,6 +23,9 @@ Full plan: `docs/plan.md` · status: `docs/progress.md` · log: `docs/devblog.md
   `--linux AppImage --x64` also build from the Mac. CI: `.github/workflows/build.yml`.
 - Icon: edit `build/icon.svg`, then `node scripts/make-icon.mjs` → `build/icon.png`.
 - `scripts/dev-tools/probe*.mjs`: quick Playwright probes (window errors, packaged app).
+- Try it on the demo project: copy `tutorials/.cache/demo-template/Lanternfall` somewhere, write a
+  `gitscribe-config.json` (`recent`, `lastProject`, `author`) in a settings folder, then
+  `GITSCRIBE_USER_DATA=<that folder> ./run.sh`. Kenneth's copy: `~/Documents/GitScribe Test/`.
 
 ## Stack
 Electron 45 · Astro 7 (static, one page hosting a React 19 island `client:only`) · TipTap 3 +
@@ -123,7 +126,8 @@ arm64/x64, win x64, linux x86_64). Next release: bump `version`, `npm run dist` 
 Open items: LICENSE; the tester's unreproduced
 "reading 'replace'" toast (main now logs failing IPC calls with stacks); GitHub device-flow
 sign-in (needs an OAuth App client ID); Linux .deb (needs `homepage` in package.json);
-launch-testing Windows/Linux builds; running the CI workflow once.
+launch-testing Windows/Linux builds. CI ("Build installers", on `v*` tags or manual) is green
+on all three OSes since 2026-12-02.
 
 ## Gotchas
 - TypeScript 7 (native) — `npx tsc --noEmit` is fast; it does check src/core/electron.
@@ -155,4 +159,6 @@ launch-testing Windows/Linux builds; running the CI workflow once.
   onClose back in the effect deps (that leaked a mousedown listener and killed + New).
 - e2e: Playwright `dragTo` an off-screen binder row scrolls first and drags the wrong row;
   keep both rows on screen.
+- Node scripts that run only when invoked directly must compare `import.meta.url` with
+  `pathToFileURL(process.argv[1]).href`; a hand-built `file://` string breaks on Windows.
 - `tsc` relies on `src/env.d.ts` (astro/client) for CSS imports; `.astro/` is gitignored.
