@@ -20,7 +20,16 @@ export function WikiSuggest() {
       {items.map((t, i) => {
         const type = index?.resolve(t)?.meta.type;
         return (
-          <button key={t} className={i === s.index ? 'active' : ''} onClick={() => chooseSuggestion(t)}>
+          <button
+            key={t}
+            className={i === s.index ? 'active' : ''}
+            style={i === s.index ? undefined : { background: 'transparent', color: 'inherit' }}
+            onMouseEnter={() => {
+              const current = useWikiSuggest.getState().s;
+              if (current && current.index !== i) useWikiSuggest.setState({ s: { ...current, index: i } });
+            }}
+            onClick={() => chooseSuggestion(t)}
+          >
             <span>{DOC_TYPE_MAP[type ?? 'text']?.icon ?? '📄'}</span>
             {t}
           </button>

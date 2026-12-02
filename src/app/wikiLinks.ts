@@ -13,6 +13,12 @@ const LINK = /\[\[([^\]\n|]+)(?:\|([^\]\n]+))?\]\]/g;
 const OPEN = /\[\[([^\]\n|]*)$/;
 export const wikiKey = new PluginKey('wikiLinks');
 
+/** A query is active only when the caret is inside a link that has no closing brackets. */
+export function unfinishedWikiQuery(before: string, after: string): string | null {
+  const m = OPEN.exec(before);
+  return m && !after.split('[[')[0].includes(']]') ? m[1] : null;
+}
+
 export type Suggest = { query: string; from: number; to: number; left: number; top: number; index: number; view: EditorView };
 export const useWikiSuggest = create<{ s: Suggest | null }>(() => ({ s: null }));
 
@@ -75,21 +81,26 @@ export function chooseSuggestion(title: string) {
   useWikiSuggest.setState({ s: null });
 }
 
-function updateSuggest(view: EditorView) {
+function updateSuggest(view: EditorView, previous: EditorState) {
   const { state } = view;
   const sel = state.selection;
   if (!sel.empty || !view.hasFocus()) return useWikiSuggest.setState({ s: null });
   const $pos = sel.$from;
   const before = $pos.parent.textBetween(0, $pos.parentOffset, undefined, '￼');
-  const m = OPEN.exec(before);
-  if (!m) {
+  const after = $pos.parent.textBetween($pos.parentOffset, $pos.parent.content.size, undefined, '￼');
+  // A closing pair later in this text block means the cursor is inside a completed link.
+  const query = unfinishedWikiQuery(before, after);
+  if (query === null) {
     if (useWikiSuggest.getState().s) useWikiSuggest.setState({ s: null });
     return;
   }
-  const coords = view.coordsAtPos(sel.from);
+  // Selection changes (including a mouse down on a link) must not create a popup.
+  // Once typing has opened it, moving the caret can still update or close it.
   const prev = useWikiSuggest.getState().s;
+  if ((!prev || prev.view !== view) && state.doc === previous.doc) return;
+  const coords = view.coordsAtPos(sel.from);
   useWikiSuggest.setState({
-    s: { query: m[1], from: sel.from - m[1].length, to: sel.from, left: coords.left, top: coords.bottom + 4, index: prev?.query === m[1] ? prev.index : 0, view },
+    s: { query, from: sel.from - query.length, to: sel.from, left: coords.left, top: coords.bottom + 4, index: prev?.query === query ? prev.index : 0, view },
   });
 }
 
@@ -110,6 +121,7 @@ export const WikiLinks = Extension.create({
             const el = (event.target as HTMLElement).closest?.('.wikilink') as HTMLElement | null;
             if (!el || !(event.metaKey || event.ctrlKey)) return false;
             event.preventDefault();
+            useWikiSuggest.setState({ s: null });
             void openWikiTarget(el.dataset.target!);
             return true;
           },
@@ -135,7 +147,7 @@ export const WikiLinks = Extension.create({
           },
         },
         view: () => ({
-          update: (view) => updateSuggest(view),
+          update: (view, previous) => updateSuggest(view, previous),
           destroy: () => useWikiSuggest.setState({ s: null }),
         }),
       }),
