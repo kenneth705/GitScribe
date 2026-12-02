@@ -1,6 +1,6 @@
 # GitScribe UI map for Playwright tutorial scripts
 
-Every claim below comes from reading the source. Line refs are `file:line`; paths are relative to `/Users/kennethloebenberg/MetalMoon/GitScribe/`. The proven e2e selectors are from `tests/e2e/app.e2e.ts`, cited as "e2e:NN".
+Every claim below comes from reading the source. Line refs are `file:line`; paths are relative to the repo root. The proven e2e selectors are from `tests/e2e/app.e2e.ts`, cited as "e2e:NN".
 
 ## 0. Cross-cutting setup and gotchas (read first)
 
@@ -710,7 +710,7 @@ Auto-commit messages look like "Edited A, B, C (+n more) · N images", or "Organ
 
 **Electron default menu** (no custom menu is set): ⌘Q, ⌘W, ⌘R / ⇧⌘R reload, ⌥⌘I DevTools, ⌘+ / ⌘- / ⌘0 zoom, ⌃⌘F fullscreen, and the standard edit roles. Avoid ⌘R in scripts; it reloads the renderer.
 
-## Files referenced (all under /Users/kennethloebenberg/MetalMoon/GitScribe/)
+## Files referenced (all under the repo root)
 - `src/app/`: App.tsx, Welcome.tsx, TopBar.tsx, Binder.tsx, NewMenu.tsx, Editor.tsx, SplitPane.tsx, Scrivenings.tsx, FolderView.tsx, Inspector.tsx, Search.tsx, WikiSuggest.tsx, wikiLinks.ts, comments.ts, Boards.tsx, DocExtras.tsx, Compile.tsx, Settings.tsx, StatusBar.tsx, Prompt.tsx, StringTableView.tsx, store.ts, useMarkdownEditor.ts, dialogue/DialogueView.tsx, dialogue/ScriptEditor.tsx
 - `core/`: doctypes.ts, search.ts, git.ts, strings.ts, lint.ts, project.ts
 - `electron/`: main.ts, handlers.ts, config.ts

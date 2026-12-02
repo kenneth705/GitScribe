@@ -17,7 +17,7 @@ Full plan: `docs/plan.md` · status: `docs/progress.md` · log: `docs/devblog.md
   project (`tests/e2e/app.e2e.ts`); screenshots land in `test-results/`.
 - `npm run test:github`: real GitHub sync test (push to empty repo, clone, two writers editing
   the same doc, bad token, offline). Opt-in: `GITSCRIBE_TEST_REPO=<empty repo .git url>
-  GITSCRIBE_TEST_TOKEN=$(gh auth token --user psdwizzard)`. Needs a fresh EMPTY repo each run.
+  GITSCRIBE_TEST_TOKEN=$(gh auth token)`. Needs a fresh EMPTY repo each run.
 - `npm run dist`: installers via electron-builder into `release/` (use
   `CSC_IDENTITY_AUTO_DISCOVERY=false` on Mac without a signing cert). `--win nsis --x64` and
   `--linux AppImage --x64` also build from the Mac. CI: `.github/workflows/build.yml`.

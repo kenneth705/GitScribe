@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
+import { TUT } from '../lib/paths.mjs';
 // Course overview: one continuous working session on Lanternfall, one chapter per course area.
 const STAIR = 'Manuscript/Act One/the-flooded-stair.md';
 const node = (title) => `.binder-tree .node:has(.name:text-is("${title}"))`;
@@ -225,7 +226,7 @@ export default {
         await r.atWord('Paste');
         await r.editorEnd();
         await r.press('Enter');
-        await r.pasteFile('/Users/kennethloebenberg/MetalMoon/GitScribe/tutorials/demo/images/tide-lantern.jpg');
+        await r.pasteFile(`${TUT}/demo/images/tide-lantern.jpg`);
         await r.waitFor('.editor-row .ProseMirror img');
         await r.atWord('assets');
         await r.page.locator('.editor-row .ProseMirror img').last().scrollIntoViewIfNeeded();
@@ -846,7 +847,7 @@ export default {
     { say: 'The companion site has every video with chapters, a searchable transcript, key takeaways and a shortcut reference. Keep it open next to the app while you write.',
       do: async (r) => {
         await r.atWord('site');
-        await showPage(r, '/Users/kennethloebenberg/MetalMoon/GitScribe/tutorials/site/index.html');
+        await showPage(r, `${TUT}/site/index.html`);
         await r.move({ x: 640, y: 360 });
         await r.atWord('takeaways');
         await r.page.mouse.wheel(0, 500);
