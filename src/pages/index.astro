@@ -1,0 +1,18 @@
+---
+import App from '../app/App';
+import '../styles/app.css';
+---
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' app: project: data: blob: http://localhost:* ws://localhost:*; img-src 'self' app: project: data: blob: https:;" />
+    <title>GitScribe</title>
+  </head>
+  <body>
+    <div id="root">
+      <App client:only="react" />
+    </div>
+  </body>
+</html>

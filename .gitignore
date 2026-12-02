@@ -1,0 +1,10 @@
+*.log
+.DS_Store
+.astro/
+.env
+dist-electron/
+dist/
+node_modules/
+release/
+test-results/
+.kirby/

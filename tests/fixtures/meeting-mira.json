@@ -1,0 +1,192 @@
+{
+  "format": "gitscribe-dialogue",
+  "version": 1,
+  "title": "Meeting Mira",
+  "source": "Dialogue/meeting-mira.md",
+  "start": "intro",
+  "characters": [
+    "Mira Vale"
+  ],
+  "speakers": [
+    "MIRA",
+    "PLAYER"
+  ],
+  "variables": [
+    "met_mira",
+    "reputation"
+  ],
+  "nodes": [
+    {
+      "id": "intro",
+      "title": "intro",
+      "body": [
+        {
+          "type": "line",
+          "id": "intro.1",
+          "speaker": null,
+          "text": "The rain hammers the harbour roof.",
+          "tags": []
+        },
+        {
+          "type": "line",
+          "id": "intro.2",
+          "speaker": "MIRA",
+          "text": "You're late.",
+          "tags": [
+            "mood:annoyed"
+          ]
+        },
+        {
+          "type": "set",
+          "variable": "met_mira",
+          "value": "true"
+        },
+        {
+          "type": "if",
+          "branches": [
+            {
+              "condition": "$reputation > 2",
+              "body": [
+                {
+                  "type": "line",
+                  "id": "intro.3",
+                  "speaker": "MIRA",
+                  "text": "Still, I'm glad it's you.",
+                  "tags": []
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "type": "line",
+              "id": "intro.4",
+              "speaker": "MIRA",
+              "text": "Don't make a habit of it.",
+              "tags": []
+            }
+          ]
+        },
+        {
+          "type": "choices",
+          "options": [
+            {
+              "id": "intro.5",
+              "text": "I got lost.",
+              "condition": null,
+              "target": "lost",
+              "tags": [],
+              "body": []
+            },
+            {
+              "id": "intro.6",
+              "text": "None of your business.",
+              "condition": "$reputation > 2",
+              "target": null,
+              "tags": [
+                "rude"
+              ],
+              "body": [
+                {
+                  "type": "line",
+                  "id": "intro.7",
+                  "speaker": "PLAYER",
+                  "text": "None of your business.",
+                  "tags": []
+                },
+                {
+                  "type": "set",
+                  "variable": "reputation",
+                  "value": "$reputation - 1"
+                },
+                {
+                  "type": "jump",
+                  "target": "rude"
+                }
+              ]
+            },
+            {
+              "id": "intro.8",
+              "text": "Let's just go.",
+              "condition": null,
+              "target": null,
+              "tags": [],
+              "body": [
+                {
+                  "type": "line",
+                  "id": "intro.9",
+                  "speaker": "PLAYER",
+                  "text": "Let's just go.",
+                  "tags": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "id": "intro.10",
+          "speaker": "MIRA",
+          "text": "Fine. Follow me.",
+          "tags": []
+        },
+        {
+          "type": "command",
+          "name": "shake_camera",
+          "args": "0.5"
+        },
+        {
+          "type": "jump",
+          "target": "vault"
+        }
+      ]
+    },
+    {
+      "id": "lost",
+      "title": "lost",
+      "body": [
+        {
+          "type": "line",
+          "id": "lost.1",
+          "speaker": "MIRA",
+          "text": "In the drowned city? Everyone's lost.",
+          "tags": []
+        },
+        {
+          "type": "jump",
+          "target": "vault"
+        }
+      ]
+    },
+    {
+      "id": "rude",
+      "title": "rude",
+      "body": [
+        {
+          "type": "line",
+          "id": "rude.1",
+          "speaker": "MIRA",
+          "text": "Charming.",
+          "tags": []
+        },
+        {
+          "type": "jump",
+          "target": "vault"
+        }
+      ]
+    },
+    {
+      "id": "vault",
+      "title": "vault",
+      "body": [
+        {
+          "type": "line",
+          "id": "vault.1",
+          "speaker": "MIRA",
+          "text": "Here it is. The vault.",
+          "tags": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+import { _electron as electron } from 'playwright';
+const app = await electron.launch({ args: ['.'], cwd: process.argv[2], env: { ...process.env, GITSCRIBE_USER_DATA: '/private/tmp/claude-501/-Users-kennethloebenberg--claude-spares-spare-LaVSTJ/5ac64da9-6fb3-4495-86a1-e400dafbdd39/scratchpad/ud' } });
+app.process().stderr.on('data', d => console.log('[main err]', String(d).slice(0,500)));
+app.process().stdout.on('data', d => console.log('[main out]', String(d).slice(0,500)));
+const page = await app.firstWindow();
+page.on('console', m => console.log('[console]', m.type(), m.text().slice(0,400)));
+page.on('pageerror', e => console.log('[pageerror]', e.message));
+await page.waitForTimeout(4000);
+console.log('URL', page.url());
+console.log((await page.content()).slice(0, 1500));
+await app.close();

@@ -1,0 +1,10 @@
+{
+  "extends": "astro/tsconfigs/strict",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "types": ["node"],
+    "noUnusedLocals": false
+  },
+  "include": ["src", "core", "electron", "tests", ".astro/types.d.ts"],
+  "exclude": ["dist", "dist-electron", "node_modules"]
+}

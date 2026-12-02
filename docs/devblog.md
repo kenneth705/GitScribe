@@ -1,0 +1,163 @@
+# GitScribe dev blog
+
+## 2026-12-01: close-out, first push
+
+**What changed:** the whole app, phases 1–5, plus the data-safety fixes (see the entries
+below). Created the private repo kenneth705/GitScribe and made the first commit.
+**State:** 49 unit tests and 28 e2e steps pass. Mac/Windows/Linux installers build (the Mac
+one is launch-tested). Real-GitHub sync was tested before the merge rewrite.
+**Where we left off:** run the "Build installers" GitHub Action once and try the Windows/Linux
+builds on real machines; re-run `npm run test:github` against a fresh empty repo; have the
+writer try it.
+**Open / TODO:** GitHub device-flow sign-in (needs an OAuth App), Linux .deb (needs
+`homepage` in package.json; the repo URL works now), delete the two psdwizzard
+gitscribe-sync-test repos.
+
+## 2026-12-01 (late): data-safety review and fixes
+
+An independent review (Opus, fresh context) looked for ways the writer could lose work. All
+nine findings are fixed, and each has a test:
+- **Sync merge rewritten** (`mergeFetched`): a file-by-file three-way merge instead of
+  isomorphic-git's merge. Before the rewrite, renaming, moving or trashing a doc while a
+  teammate edited it made sync fail for good. Images were corrupted (decoded as text), and
+  teammate copies landed in the project root because the merge driver only gets the base
+  name. Now:
+  - renames, moves and deletes merge;
+  - binary files are kept byte for byte;
+  - copies land next to the original;
+  - comments and saved searches are combined.
+  Files changed on disk after the last commit are never overwritten. 8 scenario tests in
+  `tests/sync-scenarios.test.ts`.
+- **One git lock**: auto-commit, snapshots and sync never overlap.
+- **Autosave**: keystrokes typed while a save is running stay marked unsaved, saves run one
+  at a time, and temp files get unique names that git ignores. Clicking the doc that's
+  already open no longer reloads it from disk.
+- **Binder rename, move and trash** go through `relocate()`. Saves wait, then every open view
+  (including docs inside a moved folder) points at the new path. The editor is keyed by doc
+  ID, so a rename doesn't rebuild it.
+- **Quit** asks the window to save everything pending before the final commit.
+- **Locked** docs are read-only in the split pane and in Scrivenings too.
+- `_folder.md` is written atomically, so a planted symlink is replaced, not followed.
+- Tests: 49 unit tests and 28 e2e steps, with two clean e2e runs in a row. Installers rebuilt.
+
+## 2026-12-01: Phase 5, review and shipping (all planned phases done)
+
+- **Comments**: select text → 💬 (⌥⌘M). Stored in `.gitscribe/comments/<doc id>.json` so the
+  Markdown stays clean and comments survive renames. Each comment is anchored to its quoted
+  text (and which occurrence) and highlighted in the editor; the Comments tab handles
+  replies and resolving. Only the main editor shows them, not split or Scrivenings panes.
+- **Review board**: a kanban of every document by status; drag a card to change its status.
+  **Locked** makes a document read-only (rich text, dialogue and string tables) but still
+  exportable.
+- **Problems board** (`core/lint.ts`): broken links, dialogue errors and unknown speakers,
+  string-table issues, missing images, teammate conflict copies and open comments.
+- **Compile** (📦 in the top bar): PDF (HTML printed by a hidden Electron window), Word
+  (`docx`, built from marked's token stream, with images embedded), single-file HTML (images
+  inlined), Markdown (folder with images), **Lore Wiki** (static site: an index of cards,
+  a page per doc with infobox and "Mentioned in", search, light/dark; opens from file://),
+  and **Game data** (every dialogue as Yarn/Ink/JSON, every string table as CSV/JSON).
+  Template headings and prompts the writer never filled in are stripped from compiled output.
+- Deviation from the plan: the Lore Wiki is generated directly rather than through Astro.
+  Running Astro's build inside the packaged app would mean shipping its compiler and Vite.
+  The result is the same kind of static site.
+- **Shipping**: app icon (a page with a git branch and a gold quill; SVG source plus
+  `scripts/make-icon.mjs`), electron-builder config (DMG for arm64/x64, NSIS .exe, AppImage),
+  and `.github/workflows/build.yml`. All three installers build on this Mac. The .deb is off
+  until there's a homepage URL.
+- Not done: GitHub device-flow sign-in (needs an OAuth App registered on GitHub).
+- Docs: README.md and docs/writer-guide.md.
+- Tests: 41 unit tests and 27 e2e steps, including compiling every format and opening the
+  generated wiki in a window.
+
+## 2026-12-01: Phase 4, dialogue and in-game text
+
+- **Dialogue format** (`core/dialogue/`): a plain-text script that reads like a screenplay.
+  `## node`, `SPEAKER: line #tags`, narration, `- "choice" -> node <<if $x>>` with indented
+  bodies, `-> jump`, `<<set $x = …>>`, `<<if>>/<<elseif>>/<<else>>/<<endif>>`, and custom
+  `<<commands>>`. The parser reports problems by line number. `expr.ts` is a small, safe
+  expression language (no eval) used to evaluate, check and translate conditions.
+- **Exporters**: Yarn Spinner 2, Ink and JSON. Golden files live in `tests/fixtures/`. The Ink
+  output is compiled with inkjs in the tests and played through, and the results match
+  GitScribe's own runtime. This caught a bug where a gather (`- <>`) glued two lines together.
+- **Dialogue editor**: CodeMirror 6 (not TipTap, so the script is never rewritten as Markdown).
+  It has highlighting, autocomplete, a problems list with jump-to-line, a node list and a cheat
+  sheet. **Graph** tab: nodes laid out from the start node, with choice labels and 🔒 on
+  conditional choices. **Play test** tab: click through the dialogue, see locked choices, set
+  the starting variables, and restart from any node.
+- **String tables**: a spreadsheet-style editor stored as readable Markdown (`### ID`, text,
+  `- key: value`). Each row has a character count against its limit (or the table's default),
+  and duplicate IDs are flagged. Exports to CSV (all columns, UTF-8 BOM so Excel reads it
+  correctly) and JSON (ID → text).
+- Fixed from the e2e run: you couldn't type spaces in the string table (the Markdown round-trip
+  trimmed them), and pressing Space after "Add string" added another row (focus stayed on the
+  button).
+- Tests: 32 unit tests and 22 e2e steps. `GITSCRIBE_EXPORT_DIR` skips the save dialog in tests.
+
+## 2026-12-01: Phase 3, game-writing views
+
+- **Wiki links**: type `[[` anywhere to get a list of document titles. Links are highlighted, and
+  a link to a doc that doesn't exist yet shows in red. ⌘/Ctrl-click a link to open its doc, or
+  to create it in Ideas. Links stay plain `[[Title]]` text in the Markdown. The editor's
+  serializer escapes them as `\[\[`, so `unescapeWikiLinks` undoes that on save (there's a
+  regression test that runs a real TipTap round-trip in jsdom).
+- `core/links.ts` LinkIndex: links from text, from link-type fields (faction, quest giver,
+  prerequisites…) and from character relationships ("Name: how they're related"). Titles are
+  matched case-insensitively, and a character's speaker ID also resolves. The inspector's new
+  **Links** tab shows backlinks, outgoing links and missing targets.
+- **Boards** (top of the binder): Relationships graph (React Flow + d3-force; edges attach to
+  the facing sides), Quest flow (layered by prerequisites), Story beats (columns by act),
+  World timeline, Codex (image cards). All of them are views over the Markdown; nothing is
+  stored separately.
+- **Image pins** for environmental storytelling: click the image to drop a numbered pin, drag
+  to move it, and write a note for each clue. Pins are stored as `pins:` in front matter.
+  Locations with an image get pins too (maps).
+- **Mood boards** open as an image grid, with a lightbox and drag-to-add.
+- Fixed: reopening the doc that was already open left the toolbar with no editor attached.
+- Tests: 19 unit tests and 17 e2e steps. `window.__gitscribe` (the store) is exposed for tests.
+
+## 2026-12-01: Phase 2, Scrivener views
+
+- **Search (⌘K)**: full-text search across titles, synopses, bodies, tags and notes
+  (MiniSearch; prefix and light fuzzy matching). It understands filters such as
+  `type:quest status:draft tag:act1 label:"Main story" in:World`. Any search can be saved as a
+  **collection**, which is stored in `gitscribe.json` so the team shares it.
+- **Scrivenings**: a folder and its sub-folders open as one continuous page. Each section is
+  still its own file and saves on its own.
+- **Split editor**: right-click a doc and choose "Open in split" to edit two docs side by side.
+  There is one toolbar, and it formats whichever editor last had focus.
+- **Targets**: a word target per document (progress bar under the title) and a session goal in
+  the status bar.
+- **Compare versions**: History now shows a word diff between any old version and the current
+  text, with Markdown symbols stripped so it reads like prose.
+- Refactor: `useMarkdownEditor` (one TipTap editor per doc) and `useStandaloneSave` (debounced
+  saves for sections outside the main store). Loading a doc waits for those saves
+  (`standaloneSaves`) so it never shows stale text.
+- Electron doesn't support `window.prompt()`, so I added an in-app `ask()` dialog (`Prompt.tsx`).
+- Tests: 15 unit tests (4 new for search) and 11 Electron e2e steps covering every new feature.
+
+## 2026-12-01: Phase 1 foundation
+
+Planned the app (Electron + Astro, hidden git with one Sync button, GitHub with plain images,
+dialogue export to Yarn/Ink/JSON later) and built the foundation.
+
+- `core/` project format: Markdown + YAML front matter, binder order in per-folder
+  `_folder.md`, 22 game-writing document types with inspector fields and starter templates.
+- Git via isomorphic-git: auto-commits with readable messages, named snapshots, per-doc
+  history and restore. Sync merges with a custom driver that never shows conflict markers:
+  the teammate's version is saved next to the writer's as a separate doc.
+- UI: welcome screen, binder (drag/drop, context menu, typed New menu), TipTap editor with
+  image paste/drop, inspector (details, notes, history), corkboard, outliner, focus mode,
+  dark/light themes, settings with an encrypted GitHub token.
+- Tests: 11 unit tests (including a two-writer conflict merge) and a 7-step Playwright test
+  that drives the real Electron app. The Mac DMG builds, and the packaged app launches.
+- Bugs found through screenshots and fixed: folders displayed as "Untitled", a rename/save
+  race that dropped synopsis edits, and corkboard cards showing stale synopses.
+
+**Later the same day: real GitHub sync test.** Added `tests/github/sync.gh.ts`, which runs
+against a throwaway private repo on psdwizzard. It covers pushing a new project, a second
+writer downloading it, both writers editing the same doc (the teammate's copy is kept and both
+clones end up identical), and friendly messages for a bad token and for being offline. All 5 pass.
+It caught one bug: connecting a remote before the repo existed left a broken `.git`.
+
+Where we left off: Next up is the rest of
+Phase 2 (scrivenings, search, targets), then wiki links/backlinks and the dialogue editor.
